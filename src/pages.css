@@ -181,7 +181,7 @@
 .showcase.in .sc-float { animation: scIn 1.1s var(--ease) backwards; }
 .sc-glare, .sc-sheen { display: none; }
 
-.tn-photo { margin: 0 0 8px; border-radius: 14px; overflow: hidden; aspect-ratio: 2383 / 1046; background: var(--paper-2); box-shadow: 0 30px 60px -36px rgba(60, 40, 20, .5); }
+.tn-photo { margin: 0 0 8px; border-radius: 14px; overflow: hidden; aspect-ratio: 2000 / 800; background: var(--paper-2); box-shadow: 0 30px 60px -36px rgba(60, 40, 20, .5); }
 .tn-photo img { width: 100%; height: 100%; object-fit: contain; }
 
 .art-cover { aspect-ratio: auto; border-radius: 14px; }

@@ -19,12 +19,12 @@ const TS = {
         ],
         w: 1620, h: 800, tone: ["#E98DA8", "#8CC152"]
       },
-      /* Đầu trang chuyên mục Món ngon quê Việt: Táo Đỏ hạt chia */
-      "mon-ngon-que-viet": { img: UP + "2026/03/td.png", alt: "Nước giải khát Táo Đỏ hạt chia Thái Sơn", url: "https://shop.thaisonfoods.vn/", w: 2286, h: 1000, tone: ["#D6332A", "#7CC242"] },
+      /* Đầu mục Món ngon quê Việt: Sữa Bắp Nếp (ảnh riêng trong src/assets/images) */
+      "mon-ngon-que-viet": { img: new URL("./assets/images/sua-bap-nep-1100x440.jpg", import.meta.url).href, alt: "Sữa Bắp Nếp Thái Sơn", url: "https://shop.thaisonfoods.vn/", w: 1100, h: 440, tone: ["#F2C230", "#8CC63F"] },
       /* Đầu trang chuyên mục Trải nghiệm: video YouTube */
       "trai-nghiem": { video: "Pv2ftquzcp0", alt: "Video Thái Sơn", w: 16, h: 9, tone: ["#F2B544", "#7CC242"] },
-      /* Trang chủ, mục Trải nghiệm: Yoo */
-      "yoo": { img: UP + "2026/06/yoo-2286x1000-1.png", alt: "Yoo — sản phẩm của Thái Sơn Group", url: "https://yoomilk.vn/", w: 2286, h: 1000, tone: ["#7CC242", "#1E9B57"] }
+      /* Cuối mục Trải nghiệm: Sữa Hạt Sen (ảnh riêng trong src/assets/images) */
+      "yoo": { img: new URL("./assets/images/sua-hat-sen-1100x440.jpg", import.meta.url).href, alt: "Sữa Hạt Sen Thái Sơn", url: "https://shop.thaisonfoods.vn/", w: 1100, h: 440, tone: ["#7CC242", "#E98DA8"] }
     },
     logo: UP + "2018/12/logo_Th%E1%BB%B1c-ph%E1%BA%A9m-Th%C3%A1i-S%C6%A1n-_01.png",
     heroes: {
