@@ -1,6 +1,7 @@
 import { Fragment, useEffect, useRef } from "react";
 import TS from "../data.js";
 import { Img, order } from "./common.jsx";
+import suaHatSen from "../assets/images/sua-hat-sen-1100x440.jpg";
 
 const TITLE = "Món ngon quê Việt";
 
@@ -49,7 +50,7 @@ export default function Hero() {
           </div>
         </div>
         <div className="collage" ref={col}>
-          <figure className="field"><Img src={TS.heroes.field} alt="Đồng lúa" eager /></figure>
+          <figure className="field"><Img src={suaHatSen} alt="Sữa Hạt Sen Thái Sơn" eager /></figure>
           <figure className="side-a"><Img src={TS.heroes.food} alt="" eager /></figure>
           <figure className="side-b"><Img src={TS.heroes.road} alt="" eager /></figure>
         </div>
