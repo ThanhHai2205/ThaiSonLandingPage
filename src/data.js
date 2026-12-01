@@ -193,7 +193,8 @@ const SIDES = {
   "loi-song": [
     side("2026/02/hinh-website-doc-sgl-2026.jpg", 625, 958, "Sản phẩm Thái Sơn"),
     side("2026/02/hinh-website-doc-shs-2026.jpg", 625, 958, "Sữa hạt sen Thái Sơn"),
-    { ...side("2026/06/ciao-2286x1000-1.png", 2286, 1000, "Trà sữa Ciao", "https://trasuaciao.vn/"), crop: { w: 9, h: 10, pos: "50% 50%" } }
+    /* Xu hướng: Sữa Bắp Nếp chụp tự nhiên cạnh hoa vàng (cắt khung 9:10, đủ ba chai) */
+    { ...side("2026/12/con-lai-1.jpg", 2000, 800, "Sữa Bắp Nếp Thái Sơn"), crop: { w: 9, h: 10, pos: "61% 50%" } }
   ],
   "mon-ngon-que-viet": [
     side("2026/02/hinh-website-doc-shs-2026.jpg", 625, 958, "Sữa hạt sen Thái Sơn"),
