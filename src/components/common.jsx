@@ -1,0 +1,39 @@
+import { useEffect, useRef, useState } from "react";
+import TS from "../data.js";
+import { SocialIcon } from "./Icons.jsx";
+
+export const ext = { target: "_blank", rel: "noopener noreferrer" };
+
+export function Img({ src, alt = "", eager = false }) {
+  return <img src={src} alt={alt} loading={eager ? "eager" : "lazy"} referrerPolicy="no-referrer" />;
+}
+
+export function Socials() {
+  return (
+    <span className="soc">
+      {Object.entries(TS.social).map(([k, href]) => (
+        <a key={k} href={href} aria-label={k} {...ext}>{SocialIcon[k]}</a>
+      ))}
+    </span>
+  );
+}
+
+/* Hiện dần khi cuộn tới */
+export function Reveal({ as: Tag = "div", className = "", children, ...rest }) {
+  const ref = useRef(null);
+  const [shown, setShown] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || !("IntersectionObserver" in window)) { setShown(true); return; }
+    const io = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) { setShown(true); io.disconnect(); }
+    }, { threshold: 0.12 });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+  return (
+    <Tag ref={ref} className={`rv${shown ? " in" : ""} ${className}`.trim()} {...rest}>
+      {children}
+    </Tag>
+  );
+}

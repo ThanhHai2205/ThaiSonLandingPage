@@ -1,0 +1,171 @@
+/* Nội dung lấy nguyên văn từ https://thaisonfoods.vn — ảnh dùng trực tiếp từ máy chủ thaisonfoods.vn */
+const SITE = "https://thaisonfoods.vn";
+const UP = SITE + "/wp-content/uploads/";
+
+function p(title, slug, img, excerpt) {
+  return { title, url: SITE + slug, img: UP + img, excerpt };
+}
+
+const TS = {
+    shop: "https://shop.thaisonfoods.vn/",
+    logo: UP + "2018/12/logo_Th%E1%BB%B1c-ph%E1%BA%A9m-Th%C3%A1i-S%C6%A1n-_01.png",
+    heroes: {
+      field: UP + "2026/07/Bia-web-1600x800-1.png",
+      food: UP + "2022/05/bunchahanoi-2.jpg",
+      road: UP + "2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01.png",
+      travel: UP + "2026/02/Banner-trai-nghiem.jpg"
+    },
+    intro: "Đất nước mến yêu là nơi hiện hữu muôn ngàn giá trị tinh túy của nền ẩm thực cổ truyền. Cùng bạn khám phá những vẻ đẹp thuần khiết đó, Thái Sơn mong chia sẻ niềm hạnh phúc đích thực đến mọi gia đình Việt Nam.",
+    connect: "Thái Sơn mong muốn chia sẻ những trải nghiệm và đó là cách chúng tôi muốn bạn cùng đi qua những nẻo đường trên quê hương Việt Nam xinh đẹp. Hãy đến, bạn sẽ hiểu được những định hướng và sản phẩm của chúng tôi.",
+    contact: {
+      address: "2C Phổ Quang, Phường Tân Sơn Hòa, TP. Hồ Chí Minh",
+      email: "sbnts.htkd@tsf.com.vn",
+      hotline: "19006725",
+      policy: SITE + "/chinh-sach/"
+    },
+    social: {
+      facebook: "https://www.facebook.com/suabapnepthaison",
+      instagram: "https://instagram.com/suabapnepthaison",
+      pinterest: "https://www.pinterest.com/suabapnepthaison/",
+      youtube: "https://www.youtube.com/channel/UCiyHE1-nGSmHRaFb-OgZfMA"
+    },
+
+    sections: [
+      {
+        id: "loi-song",
+        name: "Lối sống",
+        url: SITE + "/loi-song/",
+        lead: "",
+        groups: [
+          {
+            name: "Cơm nhà",
+            url: SITE + "/category/loisong/comnha/",
+            desc: "Món ngon quê Việt từ ngàn đời nay luôn hướng tới nét hài hòa, từ cân bằng nóng lạnh của gia vị khi phối cùng nguyên liệu cho tới sự phong phú của món ăn.",
+            posts: [
+              p("Đặc sắc ẩm thực chay", "/dac-sac-am-thuc-chay/", "2020/04/Mon-Ngon-Que-Viet-–-Dac-Sac-Am-Thuc-Chay-01.png", "Rải rác trên phố phường Sài Gòn và các thành phố khác, thỉnh thoảng ta lại bắt gặp những tiệm cơm chay. Dù lớn dù nhỏ, gần chùa hay trong cụm dân cư, những tiệm cơm chay thường gợi nên cảm xúc nhẹ nhàng, bởi trong đó tất nhiên các món đều thuần rau củ và từ"),
+              p("Hạt gạo làng ta", "/hat-gao-lang-ta/", "2019/12/Sua-Gao-Lut-Mekong-Xanh-Hat-Gao-Lang-Ta-04-1.jpg", "Ai lớn lên mà không nhớ tới câu thơ đẹp như đồng dao của Trần Đăng Khoa: “Hạt gạo làng ta, có vị phù sa của sông Kinh Thầy…”. Những câu đồng dao đẹp như cổ tích đó đã vụt đưa ông trở thành nhà thơ sáng giá nhất trong những năm đất nước còn chìm trong lửa đạn,"),
+              p("Đậm đà vị mắm quê hương", "/nho-huong-mam-nhi-da-long-bang-khuang/", "2019/04/Sua-Bap-Nep-Thai-Son-Huong-Mam-Nhi-Da-Long-Bang-Khuan-02.jpg", "Từ xa xưa, nước mắm đã được biết đến như một món ăn quan trọng, không thể thiếu từ những buổi yến tiệc của vua quan chốn cung đình cho đến những bữa cơm rau dân dã. Cuốn sách đầu tiên đề cập đến nước mắm, có lẽ là cuốn Đại Việt sử ký toàn thư, với nội dung"),
+              p("Sợi bún ngon, thắm tình quê Việt", "/soi-bun-ngon-tham-tinh-que-viet/", "2019/04/Sua-Bap-Thai-Son-Soi-Bun-Ngon-Tham-Tinh-Que-Viet-01.jpg", "Để làm ra những sợi bún ngon, trắng ngần là cả một nghệ thuật bởi nhiều công đoạn khác nhau luôn đòi hỏi sự khéo léo, kiên nhẫn từ việc chọn gạo, ngâm, xay cho đến ủ bột, lọc bỏ nước chua rồi vắt, trụng, hong khô từng con bún. Chung một cái tên, ấy vậy mà")
+            ]
+          },
+          {
+            name: "Nét dân dã",
+            url: SITE + "/category/loisong/",
+            desc: "Từng bước chân trên thảm lá vàng để nghe tiếng lao xao, gợi cảm giác như đang được bước chân vào miền cổ tích, ghi dấu thêm một mùa sấu rụng đầy kỷ niệm.",
+            posts: [
+              p("Hương quê vương vấn níu chân ai", "/huong-que-vuong-van-niu-chan-ai/", "2026/07/Bia-web-1600x800-1.png", "Thời gian hình như ngày càng chảy nhanh hơn và thời cuộc thì cứ biến đổi từng giờ, từng phút. Bạn có nghĩ vậy không khi mỗi ngày hòa vào dòng người hối hả trên đường, lúc nào cũng thấy sự đổi thay của nơi mình sống và làm việc. Những con đường buôn bán"),
+              p("Vị ngon thanh mát từ thiên nhiên", "/vi-ngon-thanh-mat-tu-thien-nhien/", "2022/04/nha-dam-thanh-mat-giai-nhiet-ngay-he-tot-cho-suc-khoe-1.jpg", "Nha Đam là một loại cây dân dã, dễ trồng nhưng lại chứa nhiều thành phần có lợi cho sức khỏe. Cho đến hôm nay nhân loại vẫn không ngừng nghiên cứu, khám phá tác dụng của thứ cây này trong nhiều lĩnh vực như dược liệu, mỹ phẩm, ẩm thực…"),
+              p("Ngọt ngào cây trái miền Tây", "/ngot-ngao-cay-trai-mien-tay/", "2021/05/Sua-Bap-Nep-Thai-Son-Ngot-Ngao-Cay-Trai-Mien-Tay-01.png", "Trái ngon, quả ngọt ở miền Tây lúc nào cũng có. Tuy nhiên từ cuối tháng 5 cho đến tháng 9 mới là thời điểm chín rộ của nhiều loại cây ăn trái như lời hẹn ước với du khách gần xa:"),
+              p("Hương sen đất Việt", "/huong-sen-dat-viet/", "2019/12/03.jpg", "Được sinh ra và lớn lên trên dải đất Việt, mấy ai lại không biết đến Sen. Một loài hoa tuy bình dị, đơn sơ nhưng luôn ẩn chứa một vẻ đẹp thanh cao, thuần khiết. Dưới cái nắng hè chói chan đến cháy bỏng vậy mà Sen vẫn vươn mình lớn nhanh với những chiếc lá non")
+            ]
+          },
+          {
+            name: "Xu hướng",
+            url: SITE + "/category/loisong/",
+            desc: "",
+            posts: [
+              p("Ngon mãi món quà quê", "/ngon-mai-mon-qua-que/", "2026/07/1920x909-TRANG-CHU-TSG-1-1.png", "Bạn có thấy lòng mình dịu lại khi bắt gặp hình ảnh một đóa sen đá tỏa cánh tròn đều trên góc bàn làm việc, giữa văn phòng máy lạnh bọc kính? Trong tầng lớp bê tông đô thị, đôi khi chỉ một nhánh cây cảnh, một đóa hoa nhỏ cũng khiến tâm trí được mềm đi đôi chút,"),
+              p("Ngọt lắm tình quê", "/ngot-lam-tinh-que/", "2026/04/ANH-BAI-VIET.png", "Mỗi khi mùa hè đến, những cơn gió nóng bắt đầu thổi qua phố thị khiến lòng người dù sống ở đâu đôi khi cũng chợt thấy nao nao. Người thành phố, kẻ miền quê, cuộc sống dù có khác nhau ra sao nhưng mỗi khi nghe tiếng ve ngân hay thấy nắng chang chang trên tán"),
+              p("Cùng cỏ hoa thay màu áo mới", "/cung-co-hoa-thay-mau-ao-moi/", "2026/02/anh-2-2.png", "Khi những tờ lịch cuối cùng dần khẽ rơi, lòng người Việt lại thấy rộn ràng nao nức chờ mong. Dù biết rõ vòng thời gian của năm cứ đều đặn 365 ngày lặp lại, nhưng đã sinh sống trên dải đất này, ai chẳng mong ngóng Tết về. Bởi không chỉ là một dấu mốc thời gian"),
+              p("Ngọt ngào như lòng mẹ thiên nhiên", "/ngot-ngao-nhu-long-me-thien-nhien/", "2026/01/08.png", "Tình mẹ thương con chắc hẳn là điều huyền diệu nhất thế gian. Có ai không đau đáu nỗi lòng cho những đứa con mình rứt ruột đẻ ra, có bà mẹ nào mà không dõi theo từng bước chân trẻ đi dù xa xôi tới góc bể chân trời hay vẫn sống cận kề sớm trưa. Có thể sau hàng")
+            ]
+          }
+        ]
+      },
+      {
+        id: "mon-ngon-que-viet",
+        name: "Món ngon quê Việt",
+        url: SITE + "/mon-ngon-que-viet/",
+        lead: "",
+        groups: [
+          {
+            name: "Miền Bắc",
+            url: SITE + "/category/monngonqueviet/mienbac/",
+            desc: "Mỗi món ăn, từng phần, từng miếng cứ hòa quyện vào nhau, nâng đỡ nhau như chính bản giao hòa của trời đất, thơm ngát như làn gió thổi nhẹ qua cánh đồng nồng nàn hương lúa nếp, dịu ngọt như ánh trăng rằm soi xuống mặt nước giếng khơi…",
+            posts: [
+              p("Liệu ai đó có thể cầm lòng?", "/lieu-ai-do-co-cam-long/", "2022/05/bunchahanoi-2.jpg", "Trên những đường phố quen thuộc, có một điều dường như hơi sai so với tiêu chuẩn sống hiện đại nhưng chẳng ai phàn nàn, thậm chí còn thích thú, đó là làn khói thơm nức tỏa ra từ những chiếc bếp than kê bên vỉa hè. Rất khác với làn khói xe ngột ngạt, khác với"),
+              p("Món ngon giữa chốn Hà Thành", "/mon-ngon-giua-chon-ha-thanh/", "2019/05/Mon-Ngon-Giua-Chon-Ha-Thanh-Mon-Ngon-Que-Viet-001.jpg", "Vốn dĩ là một món ngon có tiếng từ xưa, thưởng thức bánh cuốn Thanh Trì không chỉ là thói quen ẩm thực với người Hà Nội mà còn phổ biến ngay cả với du khách gần xa mỗi dịp ghé qua:"),
+              p("Món ngon ngày Tết", "/mon-ngon-ngay-tet/", "2019/01/Sua-Bap-Nep-Thai-Son-Mon-Ngon-Ngay-Tet-001-1.jpg", "Trong suốt những ngày dài đằng đẵng của đời người, Tết chắc chắn là khoảng thời gian được mong chờ nhất và cũng để hồi tưởng nhiều nhất. Khi vòng quay của trời đất dần chạm tới khoảnh khắc giao thừa để chuyển tiếp giữa Đông và Xuân, khi tờ lịch mỏng manh báo"),
+              p("Món ăn huyền thoại", "/mon-an-huyen-thoai/", "2018/10/Sua-Bap-Thai-Son_Mon-Ngon-Que-Viet_01-2.jpg", "Chắc chắn rồi, chỉ có phở mới xứng được gọi là quốc hồn quốc túy, là món ăn đã vượt khỏi phạm trù ẩm thực thông thường để trở thành một định nghĩa về văn hóa, tinh thần. Khởi sinh từ đâu ít ai dám chắc, có lẽ là từ Nam Định vào thế kỷ 19, cũng có nhà")
+            ]
+          },
+          {
+            name: "Miền Trung",
+            url: SITE + "/category/monngonqueviet/mientrung/",
+            desc: "Ẩm thực Huế, chỉ ba từ ấy thôi mà gợi nên biết bao liên tưởng. Cố Đô, thành phố mộng mơ, nơi đó có những món ăn có gốc gác từ cung đình truyền ra dân gian, cũng có những món thuần túy đời thường nhưng đã nếm một lần chẳng thể nào quên.",
+            posts: [
+              p("Bún chả cá Quy Nhơn", "/bun-cha-ca-quy-nhon/", "2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01.jpg", "Quy Nhơn tuy không sầm uất như nhiều thành phố biển khác nhưng lại luôn thu hút du khách gần xa bởi vẻ đẹp bình dị, tự nhiên cùng nhiều đặc sản nổi tiếng như: nem, tré chợ Huyện, rượu Bàu Đá, bánh tráng nước cốt dừa, bánh ít lá gai… và đặc biệt là bún chả cá"),
+              p("Hương Tết miền thương", "/huong-tet-mien-thuong/", "2020/01/Mon-Ngon-Que-Viet-–-Huong-Tet-Mien-Thuong-01.jpg", "Khi làn gió lạnh mùa đông đã ngừng thổi qua Kỳ Đài và dòng sông Hương bừng lên màu xanh ngắt dưới nắng mùa xuân, cũng là lúc người Huế dâng lên ban thờ cúng kính Trời Đất, tổ tiên những món ăn được chuẩn bị cả tháng trời trước Tết. Trước là dâng cúng, sau là"),
+              p("Ẩm thực xứ Huế", "/am-thuc-xu-hue/", "2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1.png", "Từng trải qua mấy trăm là trung tâm của Đàng Trong thời các chúa Nguyễn, đến thế kỷ 19, Huế trở thành kinh đô nước Việt trong một thời gian dài, là nơi quy tụ biết những tầng lớp quý tộc, thượng lưu, quan lại, nho sĩ…Vì lẽ đó ẩm thực nơi đây không chỉ được"),
+              p("Món ngon xứ Quảng", "/mon-ngon-xu-quang/", "2019/02/Mon-Ngon-Que-Viet-Mon-Ngon-Xu-Quang-01.jpg", "Đến miền nắng cháy mưa nhiều, vùng đất của rượu hồng đào sóng sánh trong thi ca có biết bao điều khiến bước chân khách lãng du ngập ngừng không muốn quay về. Có phải chăng chỉ vì cảnh sắc nên thơ hay vì nụ cười của em gái xứ Quảng tươi như nắng sớm sau vành")
+            ]
+          },
+          {
+            name: "Miền Nam",
+            url: SITE + "/category/monngonqueviet/miennam/",
+            desc: "Có gì thú bằng khi được ngồi trong những tiệm nhỏ ven dòng sông Tiền, sông Hậu, phóng tầm mắt ra mênh mang sông nước, ngắm những con thuyền mảnh mai có dáng người con gái lưng thon đưa đầy mái chèo và thưởng thức những sản vật đặc thù miền Tây.",
+            posts: [
+              p("Hương vị ngày xuân đất phương Nam", "/huong-vi-ngay-xuan-dat-phuong-nam/", "2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01.jpg", "Mãi đến ngày nay, các món ăn ngày Tết ở Nam Bộ như vẫn còn dấu ấn của một thời khai hoang, mở cõi từ những lưu dân đầu tiên đặt chân đến đây. Tất cả được sáng tạo từ các nguyên liệu dễ tìm hoặc sẵn có với cách nấu nướng đơn giản, nhanh chóng."),
+              p("Độc đáo đặc sản vùng Tây Nguyên", "/doc-dao-dac-san-vung-tay-nguyen/", "2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01.jpg", "Vùng đất Tây Nguyên không chỉ thu hút du khách bởi những phong cảnh hùng vĩ mà còn là sự bất ngờ trong văn hóa ẩm thực. Những món ăn nơi đây luôn được sáng tạo, chế biến từ các nguyên liệu thiên nhiên, dân dã, tìm đâu cũng có. Trong số đó, muối kiến vàng có lẽ"),
+              p("Đặc sản bên dòng Sa Giang", "/dac-san-ben-dong-sa-giang/", "2019/07/Mon-Ngon-Que-Viet-Dac-San-Ben-Dong-Sa-Giang-01-1.jpg", "Nhắc đến Sa Đéc, không ít người nghĩ ngay đến món hủ tiếu Sa Đéc nổi tiếng khắp nơi bởi hương vị đậm đà, khá đặc trưng. Nơi đó còn có những câu chuyện lý thú liên quan đến món ăn đặc sản này."),
+              p("Ngát hương ẩm thực từ sen", "/mon-ngon-tu-sen-tinh-hoa-cua-am-thuc-viet/", "2019/07/Nha-Dam-Mu-Trom-Thai-Son-Ngat-Huong-Am-Thuc-Tu-Sen-01.jpg", "Không chỉ mang đến giá trị thẩm mỹ, sen còn là nguyên liệu để chế biến những Món ngon từ sen thanh khiết, bổ dưỡng, có lợi cho sức khỏe. Đồng thời là biểu trưng cho những tinh hoa của nền văn hóa ẩm thực của một dân tộc, một đất nước Việt Nam.")
+            ]
+          }
+        ]
+      },
+      {
+        id: "trai-nghiem",
+        name: "Trải nghiệm",
+        url: SITE + "/trai-nghiem/",
+        lead: "Những trải nghiệm thú vị luôn cần những người bạn đồng hành tuyệt vời.",
+        groups: [
+          {
+            name: "Ven đường",
+            url: SITE + "/category/trainghiem/",
+            desc: "Những miếng cà chua đỏ tươi, màu xanh nõn của rau ghém tô điểm cho miếng cá trắng ngần, đặt cạnh chén nước mắm có lát ớt đỏ ở giữa mâm càng khiến bữa ăn thêm ấm cúng.",
+            posts: [
+              p("Nơi bình yên giữa phố Hội", "/noi-binh-yen-giua-pho-hoi/", "2020/03/Nha-Dam-Thai-Son-–-Noi-Binh-Yen-Giua-Pho-Hoi-01.jpg", "Có một nơi vốn dĩ luôn yên bình như tách biệt khỏi những náo nhiệt của phố Hội với những luống rau xanh, lũy tre, con đò. Đó là làng rau Trà Quế, địa danh từng được nhật báo Le Fiago của Pháp đưa vào đầu danh sách 10 điểm không thể bỏ qua khi du lịch Việt Nam."),
+              p("Xuân về miền sơn cước", "/xuan-ve-mien-son-cuoc/", "2020/01/Sua-Bap-Nep-Thai-Son-Xuan-Ve-Tren-Mien-Son-Cuoc-01.jpg", "Không rõ khi cố nhạc sĩ Văn Cao sáng tác “Thiên Thai”, rồi Tô Hải viết bài hát “Nụ cười sơn cước”, các ông đã có một mối tình nào thật sự vấn vương khiến hồn ông như tan chảy vào những ca từ tuyệt đẹp đó hay không. Nhưng chắc chắn khi Vũ Bằng viết nên tuyệt"),
+              p("Rau rừng về phố", "/rau-rung-ve-pho/", "2018/06/Nha-Dam-Mu-Trom-Thai-Son_Rau-Rung-Ve-Pho_01.jpg", "Có lẽ chưa bao giờ cái thú hưởng thụ những cơn thống khoái của rau rừng lại dồi dào, dồn dập và phiêu linh đến thế. Ở miệt quê xa tận Gia Lai, Tây Ninh, những thứ rau rừng quê mùa, mộc mạc, xưng tên cả trăm lần vẫn khó nhớ, vậy mà lại chễm chệ ngự lên yến"),
+              p("Gia vị trăm miền", "/gia-vi-tram-mien/", "2018/05/Nha-Dam-Thai-Son-Gia-Vi-Tram-Mien-01-1.jpg", "Dù không tới mức tôn sùng tới mức cuồng nhiệt như ở Mexico có hẳn những lễ hội ớt, nhưng tại Việt Nam, có nơi nào mà con người không dùng ớt trong bữa ăn. Từ địa đầu Móng Cái tới Mũi Cà Mau, nơi đâu con người cũng có thói quen nhấm nháp chút ớt khi")
+            ]
+          },
+          {
+            name: "Nét xưa",
+            url: SITE + "/category/trainghiem/netxua/",
+            desc: "Chẳng cần tới những gì cầu kỳ như các món tiến Vua ngày xưa, cũng không phải nhất thiết là những mâm cao cỗ đầy, chính những món ăn chế biến từ sản vật quê nhà mới làm nên hồn phách Việt.",
+            posts: [
+              p("Đêm hội trăng rằm", "/dem-hoi-trang-ram/", "2019/09/banh-trung-thu-thuong-hieu-givral-a.jpg", "Là người lớn hay trẻ nhỏ, sống ở thành thị hay nông thôn, ai chẳng có những kỷ niệm tươi đẹp về rằm trung thu đầy thơ mộng. Đã từng có trong ký ức những đêm trăng sáng vằng vặc, người lớn sẽ truyền lại cho thế hệ con em những ấn tượng huyền diệu đó để tới"),
+              p("Đôi đũa mộc mạc tình quê", "/doi-dua-trong-van-hoa-am-thuc-viet/", "2019/04/Sua-Bap-Thai-Son-–-Doi-Dua-Trong-Van-Hoa-Am-Thuc-Viet-01-2-1.jpg", "Đã là người Việt thì từ làng quê cho đến phố thị, có mấy ai lại chưa từng biết đến những đôi đũa tre mộc mạc, thân thương. Đôi đũa tre dường như đã trở thành nét đặc trưng của văn hóa Việt Nam bên cạnh chiếc nón lá bài thơ, tà áo dài duyên dáng hay món canh"),
+              p("Đời đẹp tươi dưới nắng thu vàng", "/doi-dep-tuoi-duoi-nang-thu-vang/", "2018/10/Nha-Dam-Thai-Son-–-Doi-Dep-Tuoi-Duoi-Nang-Thu-Vang_01.jpg", "Trong các nhạc phẩm về mùa thu, có lẽ chỉ với bản nhạc Thu quyến rũ (Đoàn Chuẩn – Từ Linh) người ta mới thấy trọn vẹn vẻ đẹp của một mùa được mong chờ nhất trong năm, mùa của “trời đất kia ngả màu xanh lơ” để “dìu thế nhân dần vào chốn thiên thai”. Trong tiết"),
+              p("Duyên dáng những vạt áo xưa", "/duyen-dang-nhung-vat-ao-xua/", "2018/10/Nha-Dam-Thai-Son-Duyen-Dang-Nhung-Vat-Ao-Xua-01.jpg", "Ngày nay thì chẳng còn gặp trên phố những vạt áo mớ ba mớ bảy, có chăng chỉ còn trong những chương trình biểu diễn ca múa nhạc truyền thống, những dáng áo thướt tha, vành nón quai thao tròn xoe đã đi vào thơ ca, in vào tâm hồn người Bắc qua hàng nghìn năm nay")
+            ]
+          },
+          {
+            name: "Làng nghề",
+            url: SITE + "/category/trainghiem/langnghe/",
+            desc: "Sau hàng trăm năm tồn tại và phát triển, hồn phách của làng gốm Phù Lãng vẫn đậm thắm như xưa, vẫn những vật dụng của đời thôn dã...",
+            posts: [
+              p("Rực rỡ sắc màu làng cổ", "/ruc-ro-sac-mau-lang-co-lang-lua-van-phuc/", "2023/01/cover-lua.jpg", "Đã tới Hà Nội, du khách nhất thiết không thể bỏ qua hành trình thăm làng lụa Vạn Phúc, bởi ngôi làng cổ này được công nhận là nơi khởi sinh của nghề dệt lụa trên cả nước. Người miền Nam xưa tự hào với lãnh Mỹ Á, dải đất miền Trung nắng nóng mưa nhiều hào hứng"),
+              p("Nơi khởi lên cơn gió tình thương", "/noi-khoi-len-con-gio-tinh-thuong/", "2019/12/Nha-Dam-Thai-Son-–-Noi-Khoi-Len-Ngon-Gio-Tinh-Thuong-01.jpg", "Có ai trên đất nước này không từng biết tới những chiếc quạt tay, ngay cả trong thời hiện đại, khi mà máy lạnh ngự trị khắp nơi thì đâu đó, trên hẻm thành phố, trong làng mạc xa, trên những con thuyền bập bềnh sông nước vẫn thấp thoáng những chiếc quạt, vật"),
+              p("Nơi đất nở thành hoa", "/noi-dat-no-thanh-hoa/", "2019/08/Sua-Bap-Nep-Thai-Son-Noi-Dat-No-Thanh-Hoa-01-1.jpg", "Cách thành phố Phan Rang 10 km về phía Nam trên quốc lộ 1, Bàu Trúc được mệnh danh làng nghề gốm cổ nhất Đông Nam Á, không chỉ bởi những sản phẩm thủ công độc đáo mà còn là một bảo tàng sống động về nền văn hóa Chăm Pa."),
+              p("Làm nên tiếng vọng nghìn xưa", "/lam-nen-tieng-vong-nghin-xua/", "2018/09/Nha-Dam-Mu-Trom-Thai-Son-Lam-Nen-Tieng-Vong-Ngan-Xua-01.jpg", "Cùng với chiêng, khánh, trống có lẽ là nhạc cụ cổ xưa nhất của dân tộc. Lễ hội nào mà không vang tiếng trống. Buổi tế thần nào mà không có những bậc trưởng lão trang trọng gõ vào mặt trống để gửi lên bầu trời tiếng gọi thần linh. Đọc sử cũ người ta luôn thấy")
+            ]
+          },
+          {
+            name: "Du lịch",
+            url: SITE + "/category/trainghiem/thai-son-foods/",
+            desc: "",
+            posts: [
+              p("Phố núi cùng những mùa hoa", "/pho-nui-cung-nhung-mua-hoa/", "2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01.png", "Những mùa hoa đẹp giữa đất trời Cao Nguyên như nối tiếp nhau khoác cho Đà Lạt những chiếc áo hoa muôn màu, muôn vẻ suốt bốn mùa xuân, hạ, thu, đông. Dù tinh tế, sang trọng hay bình dị, đơn sơ, mỗi mùa hoa đều mang những nét đẹp rất riêng, độc đáo…"),
+              p("Trong nắng miền cao, mùa vàng đã đến!", "/trong-nang-mien-cao-mua-vang-da-den/", "2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2.jpg", "Nói tới Hà Giang, người ta nhớ ngay tới cao nguyên đá, nơi đá trập trùng, đá bao bọc thân phận con người, rồi những cánh đồng hoa tam giác mạch rải rác bên sườn núi. Cảnh sắc đó là ở Đồng Văn, nhưng ít ai biết tới một vùng trời đất hoang sơ, một miền cao"),
+              p("Thăm xứ hoa vàng với cỏ xanh", "/tham-xu-hoa-vang-voi-co-xanh/", "2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01.jpg", "Nằm trên cung đường ven biển được đánh giá đẹp nhất Việt Nam, vùng đất Phú Yên được thiên nhiên ưu đãi với những cảnh quan hùng vĩ và danh thắng độc đáo. Thật thú vị khi không ít người ví von Phú Yên như hình ảnh thu nhỏ của non sông Việt Nam bởi sự đa dạng"),
+              p("Về miền nắng gió thân thương", "/ve-mien-nang-gio-than-thuong/", "2020/03/Nha-Dam-Thai-Son-–-Ve-Mien-Nang-Gio-Than-Thuong-01.jpg", "Quảng Bình không chỉ được biết đến với hệ thống hang động kỳ vĩ mà còn nhiều điểm đến khác không kém phần thú vị, thích hợp cho những hành trình chinh phục thử thách, trải nghiệm cùng thiên nhiên. Thời điểm lý tưởng để đến với vùng đất này thường từ tháng 4")
+            ]
+          }
+        ]
+      }
+    ]
+};
+
+export default TS;
