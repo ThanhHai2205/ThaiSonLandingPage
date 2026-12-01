@@ -8,6 +8,23 @@ function p(title, slug, img, excerpt) {
 
 const TS = {
     shop: "https://shop.thaisonfoods.vn/",
+    /* Sản phẩm giới thiệu ở mỗi mục, giống trang chủ thaisonfoods.vn */
+    products: {
+      /* Đầu trang chuyên mục Lối sống: slider 2 ảnh */
+      "loi-song": {
+        slides: [
+          { img: UP + "2026/02/anh-2-2.png", url: SITE + "/cung-co-hoa-thay-mau-ao-moi/", alt: "Cùng cỏ hoa thay màu áo mới" },
+          { img: UP + "2019/12/03.jpg", url: SITE + "/huong-sen-dat-viet/", alt: "Hương sen đất Việt" }
+        ],
+        w: 1620, h: 800, tone: ["#E98DA8", "#8CC152"]
+      },
+      /* Đầu trang chuyên mục Món ngon quê Việt: Táo Đỏ hạt chia */
+      "mon-ngon-que-viet": { img: UP + "2026/03/td.png", alt: "Nước giải khát Táo Đỏ hạt chia Thái Sơn", url: "https://shop.thaisonfoods.vn/", w: 2286, h: 1000, tone: ["#D6332A", "#7CC242"] },
+      /* Đầu trang chuyên mục Trải nghiệm: video YouTube */
+      "trai-nghiem": { video: "Pv2ftquzcp0", alt: "Video Thái Sơn", w: 16, h: 9, tone: ["#F2B544", "#7CC242"] },
+      /* Trang chủ, mục Trải nghiệm: Yoo */
+      "yoo": { img: UP + "2026/06/yoo-2286x1000-1.png", alt: "Yoo — sản phẩm của Thái Sơn Group", url: "https://yoomilk.vn/", w: 2286, h: 1000, tone: ["#7CC242", "#1E9B57"] }
+    },
     logo: UP + "2018/12/logo_Th%E1%BB%B1c-ph%E1%BA%A9m-Th%C3%A1i-S%C6%A1n-_01.png",
     heroes: {
       field: UP + "2026/07/Bia-web-1600x800-1.png",
@@ -167,5 +184,27 @@ const TS = {
       }
     ]
 };
+
+/* Sản phẩm đặt cạnh từng danh mục con, theo các trang chuyên mục trên thaisonfoods.vn */
+const side = (img, w, h, alt, url = TS.shop) => ({ img: UP + img, w, h, alt, url });
+const SIDES = {
+  "loi-song": [
+    side("2026/02/hinh-website-doc-sgl-2026.jpg", 625, 958, "Sản phẩm Thái Sơn"),
+    side("2026/02/hinh-website-doc-shs-2026.jpg", 625, 958, "Sữa hạt sen Thái Sơn"),
+    side("2026/06/ciao-2286x1000-1.png", 2286, 1000, "Trà sữa Ciao", "https://trasuaciao.vn/")
+  ],
+  "mon-ngon-que-viet": [
+    side("2026/02/hinh-website-doc-shs-2026.jpg", 625, 958, "Sữa hạt sen Thái Sơn"),
+    side("2022/12/MNQV_BANNE-1600x700-SAM-LA-HAN-221202.png", 1600, 700, "Sâm la hán Thái Sơn"),
+    side("2026/02/hinh-website-doc-sgl-2026.jpg", 625, 958, "Sản phẩm Thái Sơn")
+  ],
+  "trai-nghiem": [
+    side("2026/03/td-625x958-1.png", 625, 958, "Sản phẩm Thái Sơn"),
+    { ...side("2023/10/Logo-Thai-Son-Group-NEW.png", 1181, 1181, "Thái Sơn Group", null), logo: true },
+    side("2026/02/hinh-website-doc-sgl-2026-1.jpg", 625, 958, "Sản phẩm Thái Sơn"),
+    side("2026/03/nd-625x958-1.png", 625, 958, "Sản phẩm Thái Sơn")
+  ]
+};
+TS.sections.forEach((s) => s.groups.forEach((g, i) => { g.product = SIDES[s.id]?.[i] || null; }));
 
 export default TS;

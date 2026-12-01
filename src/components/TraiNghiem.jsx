@@ -2,7 +2,8 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import TS from "../data.js";
 import { onPick } from "../nav.js";
 import { Arrow } from "./Icons.jsx";
-import { Img, Reveal, ext, order } from "./common.jsx";
+import Product from "./Product.jsx";
+import { Img, Reveal, Side, ext, order } from "./common.jsx";
 
 const REDUCED = typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -91,7 +92,7 @@ function Group({ g, index }) {
   const paused = REDUCED || hover || down || !inView;
 
   return (
-    <Reveal className={`tn-group${flash ? " flash" : ""}`} id={`tn-${index}`} onAnimationEnd={(e) => e.animationName === "glow" && setFlash(false)}>
+    <Reveal className={`tn-group${g.product ? " with-side" : ""}${flash ? " flash" : ""}`} id={`tn-${index}`} onAnimationEnd={(e) => e.animationName === "glow" && setFlash(false)}>
       <div className="lbl">
         <h3><a href={g.url} {...ext}>{g.name}</a></h3>
         {g.desc && <p>{g.desc}</p>}
@@ -131,6 +132,7 @@ function Group({ g, index }) {
           </div>
         )}
       </div>
+      <Side p={g.product} className="tn-side" />
     </Reveal>
   );
 }
@@ -148,7 +150,9 @@ export default function TraiNghiem() {
             <p style={order(2)}>{section.lead}</p>
           </div>
         </Reveal>
+        <Product id={section.id} />
         {section.groups.map((g, i) => <Group key={g.name} g={g} index={i} />)}
+        <Product id="yoo" />
       </div>
     </section>
   );

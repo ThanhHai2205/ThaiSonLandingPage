@@ -2,7 +2,8 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import TS from "../data.js";
 import { onPick } from "../nav.js";
 import SectionHead from "./SectionHead.jsx";
-import { Img, Reveal, ext, order } from "./common.jsx";
+import Product from "./Product.jsx";
+import { Img, Reveal, Side, ext, isTall, order } from "./common.jsx";
 
 export default function LoiSong() {
   const section = TS.sections[0];
@@ -32,13 +33,14 @@ export default function LoiSong() {
     <section className="block" id={section.id}>
       <div className="wrap">
         <SectionHead num="01" section={section} />
+        <Product id={section.id} />
         <Reveal className="tabs">
           {section.groups.map((grp, i) => (
             <button key={grp.name} className={i === idx ? "on" : ""} onClick={() => setIdx(i)}>{grp.name}</button>
           ))}
           <span className="tab-bar" ref={bar} />
         </Reveal>
-        <Reveal className="ls-panel stg" key={idx}>
+        <Reveal className={`ls-panel stg${isTall(g.product) ? " with-aside" : ""}`} key={idx}>
           <a className="feat" href={first.url} {...ext} style={order(0)}>
             <div className="ph"><Img src={first.img} alt={first.title} /></div>
             <span className="tag">{g.name}</span>
@@ -47,6 +49,7 @@ export default function LoiSong() {
           </a>
           <div className="side stg" style={order(1)}>
             {g.desc && <blockquote className="quote" style={order(1)}>“{g.desc}”</blockquote>}
+            {g.product && !isTall(g.product) && <Side p={g.product} style={order(1)} />}
             {rest.map((p, i) => (
               <a className="row" key={p.url} href={p.url} {...ext} style={order(i + 2)}>
                 <div className="ph"><Img src={p.img} alt={p.title} /></div>
@@ -57,6 +60,7 @@ export default function LoiSong() {
               </a>
             ))}
           </div>
+          {isTall(g.product) && <Side p={g.product} className="aside" style={order(2)} />}
         </Reveal>
       </div>
     </section>

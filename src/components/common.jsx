@@ -57,3 +57,15 @@ export function Reveal({ as: Tag = "div", className = "", children, ...rest }) {
 
 /* Thứ tự xuất hiện lần lượt cho các phần tử con */
 export const order = (i) => ({ "--i": i });
+
+/* Ảnh sản phẩm nhỏ đặt cạnh danh mục con */
+export const isTall = (p) => !!p && p.h >= p.w;
+export function Side({ p, className = "", style }) {
+  if (!p) return null;
+  const cls = `side-prod${isTall(p) ? " tall" : " wide"}${p.logo ? " logo" : ""} ${className}`.trim();
+  const st = { aspectRatio: `${p.w} / ${p.h}`, ...style };
+  const img = <Img src={p.img} alt={p.alt} />;
+  return p.url
+    ? <a className={cls} href={p.url} {...ext} style={st}>{img}</a>
+    : <div className={cls} style={st}>{img}</div>;
+}
