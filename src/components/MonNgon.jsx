@@ -27,16 +27,17 @@ export default function MonNgon() {
                 </button>
               ))}
             </div>
-            {g.product && <Side key={idx} p={g.product} className="pop-in" />}
           </div>
           <div className="mn-right">
-            <div className="dishes stg" key={idx}>
+            {/* Chai Thái Sơn ở ô đầu lưới, các món xếp quanh */}
+            <div className={`dishes stg${g.product ? " with-prod" : ""}`} key={idx}>
+              {g.product && <Side p={g.product} className="mn-prod" style={order(0)} />}
               {g.posts.map((p, i) => (
-                <a className={`dish${i === 0 ? " big" : ""}`} key={p.url} {...link(p.url)} style={order(i)}>
+                <a className={`dish${!g.product && i === 0 ? " big" : ""}`} key={p.url} {...link(p.url)} style={order(i + 1)}>
                   <div className="ph"><Img src={p.img} alt={p.title} /></div>
                   <div className="tx">
                     <h4>{p.title}</h4>
-                    <p className={i === 0 ? "clamp-4" : "clamp-2"}>{p.excerpt}</p>
+                    <p className={!g.product && i === 0 ? "clamp-4" : "clamp-3"}>{p.excerpt}</p>
                   </div>
                 </a>
               ))}

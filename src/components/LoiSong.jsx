@@ -3,14 +3,13 @@ import TS from "../data.js";
 import { onPick } from "../nav.js";
 import SectionHead from "./SectionHead.jsx";
 import Product from "./Product.jsx";
-import { Img, Reveal, Side, link, isTall, order } from "./common.jsx";
+import { Img, Reveal, Side, link, order } from "./common.jsx";
 
 export default function LoiSong() {
   const section = TS.sections[0];
   const [idx, setIdx] = useState(0);
   const bar = useRef(null);
   const g = section.groups[idx];
-  const [first, ...rest] = g.posts;
 
   useEffect(() => onPick(0, setIdx), []);
 
@@ -40,18 +39,13 @@ export default function LoiSong() {
           ))}
           <span className="tab-bar" ref={bar} />
         </Reveal>
-        <Reveal className={`ls-panel stg${isTall(g.product) ? " with-aside" : ""}`} key={idx}>
-          <a className="feat" {...link(first.url)} style={order(0)}>
-            <div className="ph"><Img src={first.img} alt={first.title} /></div>
-            <span className="tag">{g.name}</span>
-            <h3>{first.title}</h3>
-            <p className="clamp-3">{first.excerpt}</p>
-          </a>
+        {/* Chai Thái Sơn bên trái, 4 bài viết xếp thành 4 hàng bên phải */}
+        <Reveal className={`ls-panel stg${g.product ? " with-prod" : ""}`} key={idx}>
+          {g.product && <Side p={g.product} className="ls-prod" style={order(0)} />}
           <div className="side stg" style={order(1)}>
-            {g.desc && <blockquote className="quote" style={order(1)}>“{g.desc}”</blockquote>}
-            {g.product && !isTall(g.product) && <Side p={g.product} style={order(1)} />}
-            {rest.map((p, i) => (
-              <a className="row" key={p.url} {...link(p.url)} style={order(i + 2)}>
+            {g.desc && <blockquote className="quote" style={order(0)}>“{g.desc}”</blockquote>}
+            {g.posts.map((p, i) => (
+              <a className="row" key={p.url} {...link(p.url)} style={order(i + 1)}>
                 <div className="ph"><Img src={p.img} alt={p.title} /></div>
                 <div>
                   <h4>{p.title}</h4>
@@ -60,7 +54,6 @@ export default function LoiSong() {
               </a>
             ))}
           </div>
-          {isTall(g.product) && <Side p={g.product} className="aside" style={order(2)} />}
         </Reveal>
       </div>
     </section>

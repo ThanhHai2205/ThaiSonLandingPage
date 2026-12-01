@@ -547,8 +547,8 @@ a.side-prod:hover img { transform: scale(1.04); }
 .pop-in { animation: popIn .8s var(--ease) .15s backwards; }
 
 /* Lối sống: cột sản phẩm thứ ba */
-.ls-panel.with-aside { grid-template-columns: 1.1fr 1fr 210px; gap: 30px; }
-.ls-panel .aside { align-self: start; position: sticky; top: 100px; }
+.ls-panel.with-aside { grid-template-columns: 1.1fr 240px 1fr; gap: 32px; }
+.ls-panel .aside { align-self: center; }
 .side .side-prod.wide { margin-bottom: 18px; }
 
 /* Món ngon: sản phẩm dưới danh sách miền, hoặc ngang dưới lưới món */
