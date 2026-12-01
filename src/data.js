@@ -201,10 +201,12 @@ const SIDES = {
     side("2026/02/hinh-website-doc-sgl-2026.jpg", 625, 958, "Sản phẩm Thái Sơn")
   ],
   "trai-nghiem": [
-    { ...side("2026/03/td-625x958-1.png", 625, 958, "Sản phẩm Thái Sơn"), tone: "#D6332A" },
+    /* Ven đường: Sữa gạo lứt trên bàn gỗ giữa đồng lúa (ảnh tự nhiên, cắt khung dọc) */
+    { ...side("2026/12/sgl-1100x440-1.jpg", 1100, 440, "Sữa gạo lứt Mekong Xanh"), crop: { w: 4, h: 5, pos: "54% 50%" }, tone: "#A9B83A" },
     { ...side("2023/10/Logo-Thai-Son-Group-NEW.png", 1181, 1181, "Thái Sơn Group", null), logo: true, tone: "#1E9BD7" },
     { ...side("2026/02/hinh-website-doc-sgl-2026-1.jpg", 625, 958, "Sản phẩm Thái Sơn"), tone: "#E08AA4" },
-    { ...side("2026/03/nd-625x958-1.png", 625, 958, "Sản phẩm Thái Sơn"), tone: "#5BAF3C" }
+    /* Du lịch: Nha đam mủ trôm trên nền lá xanh (ảnh tự nhiên, cắt khung dọc) */
+    { ...side("2026/12/md-1100-x-440-1.jpg", 2000, 800, "Nha đam mủ trôm Thái Sơn"), crop: { w: 4, h: 5, pos: "59% 50%" }, tone: "#5BAF3C" }
   ]
 };
 TS.sections.forEach((s) => s.groups.forEach((g, i) => { g.product = SIDES[s.id]?.[i] || null; }));
