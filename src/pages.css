@@ -190,3 +190,6 @@
   .art-cover { aspect-ratio: auto; }
   .sc-card { border-radius: 10px; }
 }
+
+/* Ảnh sản phẩm được cắt lại khung (vd. Sâm la hán – Miền Trung) */
+.side-prod.cropped img { object-fit: cover; object-position: var(--pos, center); }

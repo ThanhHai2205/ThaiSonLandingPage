@@ -3,7 +3,7 @@ import TS from "../data.js";
 import { onPick } from "../nav.js";
 import SectionHead from "./SectionHead.jsx";
 import Product from "./Product.jsx";
-import { Img, Reveal, Side, link, isTall, order } from "./common.jsx";
+import { Img, Reveal, Side, link, order } from "./common.jsx";
 
 export default function MonNgon() {
   const section = TS.sections[1];
@@ -27,7 +27,7 @@ export default function MonNgon() {
                 </button>
               ))}
             </div>
-            {isTall(g.product) && <Side key={idx} p={g.product} className="pop-in" />}
+            {g.product && <Side key={idx} p={g.product} className="pop-in" />}
           </div>
           <div className="mn-right">
             <div className="dishes stg" key={idx}>
@@ -41,7 +41,6 @@ export default function MonNgon() {
                 </a>
               ))}
             </div>
-            {g.product && !isTall(g.product) && <Side key={`w${idx}`} p={g.product} className="pop-in" />}
           </div>
         </Reveal>
       </div>

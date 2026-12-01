@@ -196,7 +196,7 @@ const SIDES = {
   ],
   "mon-ngon-que-viet": [
     side("2026/02/hinh-website-doc-shs-2026.jpg", 625, 958, "Sữa hạt sen Thái Sơn"),
-    side("2022/12/MNQV_BANNE-1600x700-SAM-LA-HAN-221202.png", 1600, 700, "Sâm la hán Thái Sơn"),
+    { ...side("2022/12/MNQV_BANNE-1600x700-SAM-LA-HAN-221202.png", 1600, 700, "Sâm la hán Thái Sơn"), crop: { w: 3, h: 4, pos: "50% 50%" } },
     side("2026/02/hinh-website-doc-sgl-2026.jpg", 625, 958, "Sản phẩm Thái Sơn")
   ],
   "trai-nghiem": [

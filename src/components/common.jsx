@@ -59,11 +59,14 @@ export function Reveal({ as: Tag = "div", className = "", children, ...rest }) {
 export const order = (i) => ({ "--i": i });
 
 /* Ảnh sản phẩm nhỏ đặt cạnh danh mục con */
-export const isTall = (p) => !!p && p.h >= p.w;
+/* p.crop = { w, h, pos }: cắt ảnh theo khung mới (vd. banner ngang thành khung dọc) */
+const frame = (p) => p.crop || p;
+export const isTall = (p) => !!p && frame(p).h >= frame(p).w;
 export function Side({ p, className = "", style }) {
   if (!p) return null;
-  const cls = `side-prod${isTall(p) ? " tall" : " wide"}${p.logo ? " logo" : ""} ${className}`.trim();
-  const st = { aspectRatio: `${p.w} / ${p.h}`, ...style };
+  const f = frame(p);
+  const cls = `side-prod${isTall(p) ? " tall" : " wide"}${p.logo ? " logo" : ""}${p.crop ? " cropped" : ""} ${className}`.trim();
+  const st = { aspectRatio: `${f.w} / ${f.h}`, ...(p.crop?.pos && { "--pos": p.crop.pos }), ...style };
   const img = <Img src={p.img} alt={p.alt} />;
   return p.url
     ? <a className={cls} {...link(p.url)} style={st}>{img}</a>
