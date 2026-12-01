@@ -218,3 +218,58 @@
   .ls-panel.with-prod .row { grid-template-columns: 110px 1fr; }
   .dishes.with-prod .mn-prod { width: min(260px, 70%); justify-self: center; }
 }
+
+/* =========================================================
+   Trải nghiệm: chai Thái Sơn đứng trên "sân khấu" màu,
+   xen kẽ trái / phải giữa các nhóm
+   ========================================================= */
+@keyframes ringSpin { to { transform: rotate(360deg); } }
+@keyframes stageFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+@keyframes stageIn { from { opacity: 0; transform: translateY(30px) scale(.9); } to { opacity: 1; transform: none; } }
+
+.tn-group.with-stage { grid-template-columns: 300px minmax(0, 1fr); gap: 48px; align-items: center; padding: 44px 0; }
+.tn-group.with-stage.flip { grid-template-columns: minmax(0, 1fr) 300px; }
+.tn-group.with-stage.flip .tn-stage { order: 2; }
+.tn-body { min-width: 0; display: grid; gap: 18px; }
+.tn-group.with-stage .lbl { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 24px; align-items: end; }
+.tn-group.with-stage .lbl h3 { grid-column: 1; }
+.tn-group.with-stage .lbl p { grid-column: 1; margin-bottom: 0; max-width: 640px; }
+.tn-group.with-stage .lbl .rail-nav { grid-column: 2; grid-row: 1 / span 2; align-self: end; }
+.tn-group.with-stage .rail { grid-auto-columns: calc((100% - 40px) / 2.4); }
+
+.tn-stage { position: relative; isolation: isolate; display: grid; place-items: center; padding: 34px 26px 44px; }
+/* Vầng màu phía sau chai */
+.tn-stage::before {
+  content: ""; position: absolute; inset: 6% 2% 10%; z-index: -2; border-radius: 50% 50% 46% 46% / 44% 44% 56% 56%;
+  background:
+    radial-gradient(60% 55% at 50% 45%, color-mix(in srgb, var(--tone) 32%, transparent), transparent 72%),
+    radial-gradient(80% 70% at 50% 60%, color-mix(in srgb, var(--tone) 12%, var(--card)), transparent 75%);
+}
+/* Bóng đổ bầu dục dưới chân chai */
+.tn-stage::after {
+  content: ""; position: absolute; left: 20%; right: 20%; bottom: 18px; height: 22px; z-index: -1; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(40, 25, 10, .32), transparent); filter: blur(3px);
+}
+/* Vòng chấm xoay chậm quanh chai */
+.tn-ring {
+  position: absolute; z-index: -1; width: 92%; aspect-ratio: 1; top: 50%; left: 50%; margin: -46% 0 0 -46%; border-radius: 50%;
+  border: 2px dashed color-mix(in srgb, var(--tone) 45%, transparent);
+  animation: ringSpin 40s linear infinite;
+}
+.tn-stage .tn-prod { width: 100%; max-width: 236px; border-radius: 16px; box-shadow: 0 0 0 5px rgba(255, 255, 255, .9), 0 30px 50px -26px color-mix(in srgb, var(--tone) 75%, #2a1a0a); }
+.tn-group.in .tn-stage .tn-prod { animation: stageIn 1s var(--ease) .15s backwards, stageFloat 7s ease-in-out 1.3s infinite; }
+.tn-group:not(.in) .tn-stage .tn-prod { opacity: 0; }
+a.tn-prod:hover { box-shadow: 0 0 0 5px #fff, 0 36px 56px -24px color-mix(in srgb, var(--tone) 85%, #2a1a0a); }
+
+@media (max-width: 1000px) {
+  .tn-group.with-stage, .tn-group.with-stage.flip { grid-template-columns: 1fr; gap: 10px; }
+  .tn-group.with-stage.flip .tn-stage { order: 0; }
+  .tn-stage { width: min(300px, 80%); margin: 0 auto; }
+  .tn-group.with-stage .rail { grid-auto-columns: 70%; }
+}
+@media (max-width: 760px) {
+  .tn-group.with-stage .lbl { grid-template-columns: 1fr; }
+  .tn-group.with-stage .lbl .rail-nav { grid-column: 1; grid-row: auto; margin-top: 12px; }
+  .tn-group.with-stage .rail { grid-auto-columns: 82%; }
+  .tn-stage { width: min(240px, 70%); padding: 24px 18px 34px; }
+}

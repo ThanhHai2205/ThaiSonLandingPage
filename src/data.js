@@ -200,10 +200,10 @@ const SIDES = {
     side("2026/02/hinh-website-doc-sgl-2026.jpg", 625, 958, "Sản phẩm Thái Sơn")
   ],
   "trai-nghiem": [
-    side("2026/03/td-625x958-1.png", 625, 958, "Sản phẩm Thái Sơn"),
-    { ...side("2023/10/Logo-Thai-Son-Group-NEW.png", 1181, 1181, "Thái Sơn Group", null), logo: true },
-    side("2026/02/hinh-website-doc-sgl-2026-1.jpg", 625, 958, "Sản phẩm Thái Sơn"),
-    side("2026/03/nd-625x958-1.png", 625, 958, "Sản phẩm Thái Sơn")
+    { ...side("2026/03/td-625x958-1.png", 625, 958, "Sản phẩm Thái Sơn"), tone: "#D6332A" },
+    { ...side("2023/10/Logo-Thai-Son-Group-NEW.png", 1181, 1181, "Thái Sơn Group", null), logo: true, tone: "#1E9BD7" },
+    { ...side("2026/02/hinh-website-doc-sgl-2026-1.jpg", 625, 958, "Sản phẩm Thái Sơn"), tone: "#E08AA4" },
+    { ...side("2026/03/nd-625x958-1.png", 625, 958, "Sản phẩm Thái Sơn"), tone: "#5BAF3C" }
   ]
 };
 TS.sections.forEach((s) => s.groups.forEach((g, i) => { g.product = SIDES[s.id]?.[i] || null; }));

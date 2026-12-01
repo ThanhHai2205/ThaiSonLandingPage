@@ -93,7 +93,15 @@ function Group({ g, index }) {
   const paused = REDUCED || hover || down || !inView;
 
   return (
-    <Reveal className={`tn-group${g.product ? " with-side" : ""}${flash ? " flash" : ""}`} id={`tn-${index}`} onAnimationEnd={(e) => e.animationName === "glow" && setFlash(false)}>
+    <Reveal className={`tn-group${g.product ? " with-stage" : ""}${index % 2 ? " flip" : ""}${flash ? " flash" : ""}`} id={`tn-${index}`} onAnimationEnd={(e) => e.animationName === "glow" && setFlash(false)}>
+      {/* Chai Thái Sơn trên "sân khấu" màu, xen kẽ trái/phải giữa các nhóm */}
+      {g.product && (
+        <div className="tn-stage" style={{ "--tone": g.product.tone || "#7FB241" }}>
+          <span className="tn-ring" aria-hidden="true" />
+          <Side p={g.product} className="tn-prod" />
+        </div>
+      )}
+      <div className="tn-body">
       <div className="lbl">
         <h3><a {...link(g.url)}>{g.name}</a></h3>
         {g.desc && <p>{g.desc}</p>}
@@ -133,7 +141,7 @@ function Group({ g, index }) {
           </div>
         )}
       </div>
-      <Side p={g.product} className="tn-side" />
+      </div>
     </Reveal>
   );
 }
