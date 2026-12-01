@@ -1,5 +1,6 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import TS from "../data.js";
+import { onPick } from "../nav.js";
 import SectionHead from "./SectionHead.jsx";
 import { Img, Reveal, ext, order } from "./common.jsx";
 
@@ -7,6 +8,8 @@ export default function MonNgon() {
   const section = TS.sections[1];
   const [idx, setIdx] = useState(0);
   const g = section.groups[idx];
+
+  useEffect(() => onPick(1, setIdx), []);
 
   return (
     <section className="block" id={section.id}>

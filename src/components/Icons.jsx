@@ -13,6 +13,22 @@ export const SocialIcon = {
   ),
 };
 
+export function Chevron() {
+  return (
+    <svg className="chev" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M6 9l6 6 6-6" />
+    </svg>
+  );
+}
+
+export function Close() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M6 6l12 12M18 6L6 18" />
+    </svg>
+  );
+}
+
 export function Arrow({ dir = 1 }) {
   return (
     <svg viewBox="0 0 24 24">

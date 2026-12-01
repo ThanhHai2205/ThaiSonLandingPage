@@ -1,12 +1,21 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import TS from "../data.js";
+import { onPick } from "../nav.js";
 import { Arrow } from "./Icons.jsx";
 import { Img, Reveal, ext, order } from "./common.jsx";
 
-function Group({ g }) {
+function Group({ g, index }) {
   const rail = useRef(null);
   const drag = useRef(null);
   const [st, setSt] = useState({ p: 0, vis: 1, start: true, end: false });
+  const [flash, setFlash] = useState(false);
+
+  /* Nháy sáng nhẹ khi được chọn từ danh mục */
+  useEffect(() => onPick(2, (gi) => {
+    if (gi !== index) return;
+    setFlash(false);
+    requestAnimationFrame(() => setFlash(true));
+  }), [index]);
 
   const measure = useCallback(() => {
     const el = rail.current;
@@ -57,7 +66,7 @@ function Group({ g }) {
   };
 
   return (
-    <Reveal className="tn-group">
+    <Reveal className={`tn-group${flash ? " flash" : ""}`} id={`tn-${index}`} onAnimationEnd={(e) => e.animationName === "glow" && setFlash(false)}>
       <div className="lbl">
         <h3><a href={g.url} {...ext}>{g.name}</a></h3>
         {g.desc && <p>{g.desc}</p>}
@@ -109,7 +118,7 @@ export default function TraiNghiem() {
             <p style={order(2)}>{section.lead}</p>
           </div>
         </Reveal>
-        {section.groups.map((g) => <Group key={g.name} g={g} />)}
+        {section.groups.map((g, i) => <Group key={g.name} g={g} index={i} />)}
       </div>
     </section>
   );

@@ -1,5 +1,6 @@
-import { useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import TS from "../data.js";
+import { onPick } from "../nav.js";
 import SectionHead from "./SectionHead.jsx";
 import { Img, Reveal, ext, order } from "./common.jsx";
 
@@ -9,6 +10,8 @@ export default function LoiSong() {
   const bar = useRef(null);
   const g = section.groups[idx];
   const [first, ...rest] = g.posts;
+
+  useEffect(() => onPick(0, setIdx), []);
 
   /* Gạch chân trượt theo tab đang chọn */
   useLayoutEffect(() => {
