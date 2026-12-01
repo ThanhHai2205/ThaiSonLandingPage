@@ -4,10 +4,16 @@ import { onPick } from "../nav.js";
 import { Arrow } from "./Icons.jsx";
 import { Img, Reveal, ext, order } from "./common.jsx";
 
+const REDUCED = typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
 function Group({ g, index }) {
   const rail = useRef(null);
+  const wrap = useRef(null);
   const drag = useRef(null);
-  const [st, setSt] = useState({ p: 0, vis: 1, start: true, end: false });
+  const [pos, setPos] = useState({ n: 1, at: 0 });
+  const [hover, setHover] = useState(false);
+  const [down, setDown] = useState(false);
+  const [inView, setInView] = useState(false);
   const [flash, setFlash] = useState(false);
 
   /* Nháy sáng nhẹ khi được chọn từ danh mục */
@@ -17,28 +23,43 @@ function Group({ g, index }) {
     requestAnimationFrame(() => setFlash(true));
   }), [index]);
 
+  /* Số vị trí trượt và vị trí hiện tại */
+  const geo = () => {
+    const el = rail.current;
+    const kids = el.children;
+    const step = kids.length > 1 ? kids[1].offsetLeft - kids[0].offsetLeft : el.clientWidth;
+    const max = el.scrollWidth - el.clientWidth;
+    const n = max <= 2 ? 1 : Math.ceil(max / step - 0.05) + 1;
+    return { step, max, n };
+  };
   const measure = useCallback(() => {
     const el = rail.current;
     if (!el) return;
-    const max = el.scrollWidth - el.clientWidth;
-    setSt({
-      p: max > 0 ? el.scrollLeft / max : 0,
-      vis: el.scrollWidth ? Math.min(1, el.clientWidth / el.scrollWidth) : 1,
-      start: el.scrollLeft < 4,
-      end: el.scrollLeft > max - 4,
-    });
+    const { step, max, n } = geo();
+    const at = el.scrollLeft >= max - 4 ? n - 1 : Math.round(el.scrollLeft / step);
+    setPos((p) => (p.n === n && p.at === at ? p : { n, at }));
   }, []);
 
   useEffect(() => {
     measure();
     window.addEventListener("resize", measure);
-    return () => window.removeEventListener("resize", measure);
+    const io = new IntersectionObserver(([e]) => setInView(e.isIntersecting), { threshold: 0.35 });
+    io.observe(wrap.current);
+    return () => { window.removeEventListener("resize", measure); io.disconnect(); };
   }, [measure]);
 
-  const slide = (d) => rail.current?.scrollBy({ left: d * rail.current.clientWidth * 0.8, behavior: "smooth" });
+  const goIdx = (i) => {
+    const el = rail.current;
+    if (!el) return;
+    const { step, max, n } = geo();
+    const k = ((i % n) + n) % n;
+    el.scrollTo({ left: Math.min(k * step, max), behavior: "smooth" });
+  };
+  const slide = (d) => goIdx(pos.at + d);
 
   /* Kéo bằng chuột để lướt ngang */
   const onDown = (e) => {
+    setDown(true);
     if (e.pointerType !== "mouse" || e.button !== 0) return;
     drag.current = { x: e.clientX, left: rail.current.scrollLeft, moved: false };
   };
@@ -53,6 +74,7 @@ function Group({ g, index }) {
     if (d.moved) rail.current.scrollLeft = d.left - dx;
   };
   const onUp = () => {
+    setDown(false);
     const d = drag.current;
     drag.current = null;
     if (d?.moved) {
@@ -65,17 +87,20 @@ function Group({ g, index }) {
     if (rail.current?.dataset.justDragged) { e.preventDefault(); e.stopPropagation(); }
   };
 
+  /* Tự lướt: chấm đang chọn "nạp" đầy thì chuyển sang ảnh kế tiếp */
+  const paused = REDUCED || hover || down || !inView;
+
   return (
     <Reveal className={`tn-group${flash ? " flash" : ""}`} id={`tn-${index}`} onAnimationEnd={(e) => e.animationName === "glow" && setFlash(false)}>
       <div className="lbl">
         <h3><a href={g.url} {...ext}>{g.name}</a></h3>
         {g.desc && <p>{g.desc}</p>}
         <div className="rail-nav">
-          <button aria-label="Trước" onClick={() => slide(-1)} disabled={st.start}><Arrow dir={-1} /></button>
-          <button aria-label="Sau" onClick={() => slide(1)} disabled={st.end}><Arrow dir={1} /></button>
+          <button aria-label="Trước" onClick={() => slide(-1)}><Arrow dir={-1} /></button>
+          <button aria-label="Sau" onClick={() => slide(1)}><Arrow dir={1} /></button>
         </div>
       </div>
-      <div className="rail-wrap">
+      <div className="rail-wrap" ref={wrap} onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)}>
         <div
           className="rail stg"
           ref={rail}
@@ -83,6 +108,7 @@ function Group({ g, index }) {
           onPointerDown={onDown}
           onPointerMove={onMove}
           onPointerUp={onUp}
+          onPointerCancel={onUp}
           onPointerLeave={onUp}
           onClickCapture={onClickCapture}
           onDragStart={(e) => e.preventDefault()}
@@ -95,9 +121,13 @@ function Group({ g, index }) {
             </a>
           ))}
         </div>
-        {st.vis < 1 && (
-          <div className="rail-bar">
-            <i style={{ width: `${st.vis * 100}%`, transform: `translateX(${(st.p * (1 - st.vis) / st.vis) * 100}%)` }} />
+        {pos.n > 1 && (
+          <div className={`dots${paused ? " paused" : ""}`} style={{ "--dur": `${4.5 + index * 0.4}s` }}>
+            {Array.from({ length: pos.n }, (_, i) => (
+              <button key={i} className={i === pos.at ? "on" : ""} aria-label={`${i + 1}`} onClick={() => goIdx(i)}>
+                {i === pos.at && <i key={pos.at} onAnimationEnd={() => goIdx(pos.at + 1)} />}
+              </button>
+            ))}
           </div>
         )}
       </div>

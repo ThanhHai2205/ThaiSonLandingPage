@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import TS from "../data.js";
 import { goTo } from "../nav.js";
 import Drawer from "./Drawer.jsx";
@@ -10,7 +10,10 @@ export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [hidden, setHidden] = useState(false);
   const [active, setActive] = useState(null);
+  const [hover, setHover] = useState(null);
   const lastY = useRef(0);
+  const menu = useRef(null);
+  const pill = useRef(null);
 
   useEffect(() => {
     const onScroll = () => {
@@ -33,6 +36,25 @@ export default function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  /* Viên nền trượt theo mục đang rê chuột / đang xem */
+  useLayoutEffect(() => {
+    const place = () => {
+      const ul = menu.current, el = pill.current;
+      if (!ul || !el) return;
+      const ai = TS.sections.findIndex((s) => s.id === active);
+      const t = hover ?? (ai >= 0 ? ai : null);
+      const a = t == null ? null : ul.querySelectorAll(".has-sub > a")[t];
+      if (!a) { el.style.opacity = "0"; return; }
+      el.style.opacity = "1";
+      el.style.width = `${a.offsetWidth}px`;
+      el.style.transform = `translateX(${a.parentElement.offsetLeft}px)`;
+    };
+    place();
+    document.fonts?.ready.then(place);
+    window.addEventListener("resize", place);
+    return () => window.removeEventListener("resize", place);
+  }, [hover, active]);
+
   const pick = (si, gi) => (e) => {
     e.preventDefault();
     e.currentTarget.blur();
@@ -52,11 +74,13 @@ export default function Header() {
       <header className={cls}>
         <div className="wrap">
           <a className="logo" href="#top"><Img src={TS.logo} alt="Thái Sơn — Món ngon quê Việt" eager /></a>
-          <ul className="menu">
+          <div className="nav-r">
+          <ul className="menu" ref={menu} onMouseLeave={() => setHover(null)}>
+            <li className="pill" ref={pill} aria-hidden="true" />
             {TS.sections.map((s, si) => (
-              <li key={s.id} className="has-sub">
+              <li key={s.id} className="has-sub" onMouseEnter={() => setHover(si)}>
                 <a href={`#${s.id}`} className={active === s.id ? "active" : ""} onClick={pick(si, null)}>
-                  {s.name}<Chevron />
+                  <i>0{si + 1}</i>{s.name}<Chevron />
                 </a>
                 <div className="sub">
                   <div className="sub-in">
@@ -70,11 +94,15 @@ export default function Header() {
                 </div>
               </li>
             ))}
-            <li><a className="shop" href={TS.shop} {...ext}>Cửa hàng</a></li>
           </ul>
+          <a className="shop-btn" href={TS.shop} {...ext}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z" /><path d="M9 8V6a3 3 0 0 1 6 0v2" /></svg>
+            <span>Cửa hàng</span>
+          </a>
           <button className="burger" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}>
             <span /><span /><span />
           </button>
+          </div>
         </div>
       </header>
       <Drawer open={open} active={active} onClose={() => setOpen(false)} />
