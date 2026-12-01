@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
 import TS from "../data.js";
-import { Img, Reveal, ext } from "./common.jsx";
+import { Img, Reveal, link } from "./common.jsx";
 
 const REDUCED = typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -49,8 +49,7 @@ function Slides({ p, tilt }) {
       <a
         {...tilt}
         className="sc-card sc-slides"
-        href={cur.url}
-        {...ext}
+        {...link(cur.url)}
         style={{ aspectRatio: `${p.w} / ${p.h}` }}
         onMouseEnter={() => setHover(true)}
         onMouseLeave={(e) => { setHover(false); tilt.onMouseLeave(e); }}
@@ -111,7 +110,7 @@ export default function Product({ id }) {
   else if (p.video) body = <Video p={p} tilt={tilt} />;
   else
     body = (
-      <a {...tilt} className="sc-card" href={p.url} {...ext} style={{ aspectRatio: `${p.w} / ${p.h}` }}>
+      <a {...tilt} className="sc-card" {...link(p.url)} style={{ aspectRatio: `${p.w} / ${p.h}` }}>
         <Img src={p.img} alt={p.alt} />
         <Fx />
       </a>

@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import TS from "../data.js";
 import { goTo } from "../nav.js";
 import { Chevron, Close } from "./Icons.jsx";
-import { Img, Socials, ext } from "./common.jsx";
+import { Img, Socials, link } from "./common.jsx";
 
 /* Thanh danh mục trượt từ bên phải, dạng cây */
 export default function Drawer({ open, active, onClose }) {
@@ -63,7 +63,7 @@ export default function Drawer({ open, active, onClose }) {
         </nav>
 
         <div className="df">
-          <a className="shop" href={TS.shop} {...ext}>Cửa hàng</a>
+          <a className="shop" {...link(TS.shop)}>Cửa hàng</a>
           <a className="hot" href={`tel:${TS.contact.hotline}`}>Hotline: <b>{TS.contact.hotline}</b></a>
           <Socials />
         </div>

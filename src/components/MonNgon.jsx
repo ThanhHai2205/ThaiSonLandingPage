@@ -3,7 +3,7 @@ import TS from "../data.js";
 import { onPick } from "../nav.js";
 import SectionHead from "./SectionHead.jsx";
 import Product from "./Product.jsx";
-import { Img, Reveal, Side, ext, isTall, order } from "./common.jsx";
+import { Img, Reveal, Side, link, isTall, order } from "./common.jsx";
 
 export default function MonNgon() {
   const section = TS.sections[1];
@@ -32,7 +32,7 @@ export default function MonNgon() {
           <div className="mn-right">
             <div className="dishes stg" key={idx}>
               {g.posts.map((p, i) => (
-                <a className={`dish${i === 0 ? " big" : ""}`} key={p.url} href={p.url} {...ext} style={order(i)}>
+                <a className={`dish${i === 0 ? " big" : ""}`} key={p.url} {...link(p.url)} style={order(i)}>
                   <div className="ph"><Img src={p.img} alt={p.title} /></div>
                   <div className="tx">
                     <h4>{p.title}</h4>

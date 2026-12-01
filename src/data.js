@@ -3,7 +3,8 @@ const SITE = "https://thaisonfoods.vn";
 const UP = SITE + "/wp-content/uploads/";
 
 function p(title, slug, img, excerpt) {
-  return { title, url: SITE + slug, img: UP + img, excerpt };
+  const id = slug.split("/").filter(Boolean).join("/");
+  return { title, slug: id, url: `#/bai/${id}`, src: SITE + slug, img: UP + img, excerpt };
 }
 
 const TS = {
@@ -13,8 +14,8 @@ const TS = {
       /* Đầu trang chuyên mục Lối sống: slider 2 ảnh */
       "loi-song": {
         slides: [
-          { img: UP + "2026/02/anh-2-2.png", url: SITE + "/cung-co-hoa-thay-mau-ao-moi/", alt: "Cùng cỏ hoa thay màu áo mới" },
-          { img: UP + "2019/12/03.jpg", url: SITE + "/huong-sen-dat-viet/", alt: "Hương sen đất Việt" }
+          { img: UP + "2026/02/anh-2-2.png", url: "#/bai/cung-co-hoa-thay-mau-ao-moi", alt: "Cùng cỏ hoa thay màu áo mới" },
+          { img: UP + "2019/12/03.jpg", url: "#/bai/huong-sen-dat-viet", alt: "Hương sen đất Việt" }
         ],
         w: 1620, h: 800, tone: ["#E98DA8", "#8CC152"]
       },
@@ -38,7 +39,7 @@ const TS = {
       address: "2C Phổ Quang, Phường Tân Sơn Hòa, TP. Hồ Chí Minh",
       email: "sbnts.htkd@tsf.com.vn",
       hotline: "19006725",
-      policy: SITE + "/chinh-sach/"
+      policy: "#/chinh-sach"
     },
     social: {
       facebook: "https://www.facebook.com/suabapnepthaison",
@@ -206,5 +207,26 @@ const SIDES = {
   ]
 };
 TS.sections.forEach((s) => s.groups.forEach((g, i) => { g.product = SIDES[s.id]?.[i] || null; }));
+
+/* Đường dẫn nội bộ cho chuyên mục và danh mục con (thay vì mở thaisonfoods.vn) */
+export const slugify = (str) => str.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+TS.sections.forEach((s) => {
+  s.src = s.url;
+  s.url = `#/chuyen-muc/${s.id}`;
+  s.groups.forEach((g) => {
+    g.src = g.url;
+    g.slug = slugify(g.name);
+    g.url = `#/chuyen-muc/${s.id}/${g.slug}`;
+  });
+});
+
+/* Tìm chuyên mục / danh mục con chứa một bài viết */
+export function findPost(slug) {
+  for (const s of TS.sections) for (const g of s.groups) {
+    const i = g.posts.findIndex((p) => p.slug === slug);
+    if (i >= 0) return { section: s, group: g, post: g.posts[i], index: i };
+  }
+  return null;
+}
 
 export default TS;

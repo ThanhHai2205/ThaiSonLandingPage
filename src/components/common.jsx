@@ -66,6 +66,9 @@ export function Side({ p, className = "", style }) {
   const st = { aspectRatio: `${p.w} / ${p.h}`, ...style };
   const img = <Img src={p.img} alt={p.alt} />;
   return p.url
-    ? <a className={cls} href={p.url} {...ext} style={st}>{img}</a>
+    ? <a className={cls} {...link(p.url)} style={st}>{img}</a>
     : <div className={cls} style={st}>{img}</div>;
 }
+
+/* Liên kết: trang nội bộ (#/...) mở tại chỗ, liên kết ngoài mở tab mới */
+export const link = (url) => (url && !url.startsWith("#") ? { href: url, ...ext } : { href: url });

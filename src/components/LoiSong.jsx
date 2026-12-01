@@ -3,7 +3,7 @@ import TS from "../data.js";
 import { onPick } from "../nav.js";
 import SectionHead from "./SectionHead.jsx";
 import Product from "./Product.jsx";
-import { Img, Reveal, Side, ext, isTall, order } from "./common.jsx";
+import { Img, Reveal, Side, link, isTall, order } from "./common.jsx";
 
 export default function LoiSong() {
   const section = TS.sections[0];
@@ -41,7 +41,7 @@ export default function LoiSong() {
           <span className="tab-bar" ref={bar} />
         </Reveal>
         <Reveal className={`ls-panel stg${isTall(g.product) ? " with-aside" : ""}`} key={idx}>
-          <a className="feat" href={first.url} {...ext} style={order(0)}>
+          <a className="feat" {...link(first.url)} style={order(0)}>
             <div className="ph"><Img src={first.img} alt={first.title} /></div>
             <span className="tag">{g.name}</span>
             <h3>{first.title}</h3>
@@ -51,7 +51,7 @@ export default function LoiSong() {
             {g.desc && <blockquote className="quote" style={order(1)}>“{g.desc}”</blockquote>}
             {g.product && !isTall(g.product) && <Side p={g.product} style={order(1)} />}
             {rest.map((p, i) => (
-              <a className="row" key={p.url} href={p.url} {...ext} style={order(i + 2)}>
+              <a className="row" key={p.url} {...link(p.url)} style={order(i + 2)}>
                 <div className="ph"><Img src={p.img} alt={p.title} /></div>
                 <div>
                   <h4>{p.title}</h4>

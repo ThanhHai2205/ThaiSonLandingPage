@@ -3,13 +3,14 @@ import TS from "../data.js";
 import { goTo } from "../nav.js";
 import Drawer from "./Drawer.jsx";
 import { Chevron } from "./Icons.jsx";
-import { Img, Socials, ext } from "./common.jsx";
+import { Img, Socials, link } from "./common.jsx";
 
-export default function Header() {
+export default function Header({ routeSection = null }) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [hidden, setHidden] = useState(false);
-  const [active, setActive] = useState(null);
+  const [scrollActive, setActive] = useState(null);
+  const active = routeSection ?? scrollActive;
   const [hover, setHover] = useState(null);
   const lastY = useRef(0);
   const menu = useRef(null);
@@ -95,7 +96,7 @@ export default function Header() {
               </li>
             ))}
           </ul>
-          <a className="shop-btn" href={TS.shop} {...ext}>
+          <a className="shop-btn" {...link(TS.shop)}>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z" /><path d="M9 8V6a3 3 0 0 1 6 0v2" /></svg>
             <span>Cửa hàng</span>
           </a>

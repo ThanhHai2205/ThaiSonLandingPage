@@ -3,7 +3,7 @@ import TS from "../data.js";
 import { onPick } from "../nav.js";
 import { Arrow } from "./Icons.jsx";
 import Product from "./Product.jsx";
-import { Img, Reveal, Side, ext, order } from "./common.jsx";
+import { Img, Reveal, Side, link, order } from "./common.jsx";
 
 const REDUCED = typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -94,7 +94,7 @@ function Group({ g, index }) {
   return (
     <Reveal className={`tn-group${g.product ? " with-side" : ""}${flash ? " flash" : ""}`} id={`tn-${index}`} onAnimationEnd={(e) => e.animationName === "glow" && setFlash(false)}>
       <div className="lbl">
-        <h3><a href={g.url} {...ext}>{g.name}</a></h3>
+        <h3><a {...link(g.url)}>{g.name}</a></h3>
         {g.desc && <p>{g.desc}</p>}
         <div className="rail-nav">
           <button aria-label="Trước" onClick={() => slide(-1)}><Arrow dir={-1} /></button>
@@ -115,7 +115,7 @@ function Group({ g, index }) {
           onDragStart={(e) => e.preventDefault()}
         >
           {g.posts.map((p, i) => (
-            <a className="postcard" key={p.url} href={p.url} {...ext} style={order(i)}>
+            <a className="postcard" key={p.url} {...link(p.url)} style={order(i)}>
               <div className="ph"><Img src={p.img} alt={p.title} /></div>
               <h4>{p.title}</h4>
               <p className="clamp-2">{p.excerpt}</p>
@@ -146,7 +146,7 @@ export default function TraiNghiem() {
           <Img src={TS.heroes.travel} alt={section.name} />
           <div className="tn-text stg">
             <div className="num" style={order(0)}>03</div>
-            <h2 style={order(1)}><a href={section.url} {...ext}>{section.name}</a></h2>
+            <h2 style={order(1)}><a {...link(section.url)}>{section.name}</a></h2>
             <p style={order(2)}>{section.lead}</p>
           </div>
         </Reveal>
