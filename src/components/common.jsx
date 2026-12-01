@@ -4,8 +4,25 @@ import { SocialIcon } from "./Icons.jsx";
 
 export const ext = { target: "_blank", rel: "noopener noreferrer" };
 
+/* Ảnh hiện dần khi tải xong (nền nhấp nháy nhẹ trong lúc chờ) */
 export function Img({ src, alt = "", eager = false }) {
-  return <img src={src} alt={alt} loading={eager ? "eager" : "lazy"} referrerPolicy="no-referrer" />;
+  const ref = useRef(null);
+  const [ok, setOk] = useState(false);
+  useEffect(() => {
+    if (ref.current?.complete && ref.current.naturalWidth) setOk(true);
+  }, [src]);
+  return (
+    <img
+      ref={ref}
+      src={src}
+      alt={alt}
+      loading={eager ? "eager" : "lazy"}
+      referrerPolicy="no-referrer"
+      className={`fx${ok ? " ok" : ""}`}
+      onLoad={() => setOk(true)}
+      onError={() => setOk(true)}
+    />
+  );
 }
 
 export function Socials() {
@@ -27,7 +44,7 @@ export function Reveal({ as: Tag = "div", className = "", children, ...rest }) {
     if (!el || !("IntersectionObserver" in window)) { setShown(true); return; }
     const io = new IntersectionObserver(([e]) => {
       if (e.isIntersecting) { setShown(true); io.disconnect(); }
-    }, { threshold: 0.12 });
+    }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
     io.observe(el);
     return () => io.disconnect();
   }, []);
@@ -37,3 +54,6 @@ export function Reveal({ as: Tag = "div", className = "", children, ...rest }) {
     </Tag>
   );
 }
+
+/* Thứ tự xuất hiện lần lượt cho các phần tử con */
+export const order = (i) => ({ "--i": i });

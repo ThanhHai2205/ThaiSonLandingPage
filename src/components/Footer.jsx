@@ -1,18 +1,18 @@
 import TS from "../data.js";
-import { Socials, ext } from "./common.jsx";
+import { Reveal, Socials, ext, order } from "./common.jsx";
 
 export default function Footer() {
   const c = TS.contact;
   return (
     <footer className="connect">
       <div className="wrap">
-        <div className="grid">
-          <div>
+        <Reveal className="grid stg">
+          <div style={order(0)}>
             <h2>Kết nối</h2>
             <p>{TS.connect}</p>
             <a className="btn" href={TS.shop} {...ext}>Cửa hàng</a>
           </div>
-          <div>
+          <div style={order(1)}>
             <h5>Văn phòng kinh doanh</h5>
             <ul>
               <li>{c.address}</li>
@@ -21,14 +21,14 @@ export default function Footer() {
               <li><a href={c.policy} {...ext}>Chính sách bán hàng</a></li>
             </ul>
           </div>
-          <div>
+          <div style={order(2)}>
             <ul>
               {TS.sections.map((s) => <li key={s.id}><a href={`#${s.id}`}>{s.name}</a></li>)}
               <li><a href={TS.shop} {...ext}>Cửa hàng</a></li>
             </ul>
             <Socials />
           </div>
-        </div>
+        </Reveal>
         <div className="copy">© Thái Sơn Foods</div>
       </div>
     </footer>

@@ -4,6 +4,7 @@ import LoiSong from "./components/LoiSong.jsx";
 import MonNgon from "./components/MonNgon.jsx";
 import TraiNghiem from "./components/TraiNghiem.jsx";
 import Footer from "./components/Footer.jsx";
+import ToTop from "./components/ToTop.jsx";
 
 export default function App() {
   return (
@@ -16,6 +17,7 @@ export default function App() {
         <TraiNghiem />
       </main>
       <Footer />
+      <ToTop />
     </>
   );
 }
