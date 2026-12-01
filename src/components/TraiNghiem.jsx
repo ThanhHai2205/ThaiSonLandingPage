@@ -3,6 +3,7 @@ import TS from "../data.js";
 import { onPick } from "../nav.js";
 import { Arrow } from "./Icons.jsx";
 import Product from "./Product.jsx";
+import SectionHead from "./SectionHead.jsx";
 import { Img, Reveal, Side, link, order } from "./common.jsx";
 
 const REDUCED = typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -142,13 +143,10 @@ export default function TraiNghiem() {
   return (
     <section className="block" id={section.id}>
       <div className="wrap">
-        <Reveal className="tn-banner">
+        <SectionHead num="03" section={section} />
+        {/* Ảnh lớn giữ nguyên khung gốc, không cắt */}
+        <Reveal className="tn-photo">
           <Img src={TS.heroes.travel} alt={section.name} />
-          <div className="tn-text stg">
-            <div className="num" style={order(0)}>03</div>
-            <h2 style={order(1)}><a {...link(section.url)}>{section.name}</a></h2>
-            <p style={order(2)}>{section.lead}</p>
-          </div>
         </Reveal>
         <Product id={section.id} />
         {section.groups.map((g, i) => <Group key={g.name} g={g} index={i} />)}

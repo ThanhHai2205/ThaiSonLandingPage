@@ -1,40 +1,11 @@
-import { useRef, useState } from "react";
+import { useState } from "react";
 import TS from "../data.js";
 import { Img, Reveal, link } from "./common.jsx";
 
 const REDUCED = typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/* Nghiêng 3D theo chuột */
-function useTilt() {
-  const ref = useRef(null);
-  const fine = () => window.matchMedia("(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)").matches;
-  const onMouseMove = (e) => {
-    const el = ref.current;
-    if (!el || !fine() || el.classList.contains("playing")) return;
-    const r = el.getBoundingClientRect();
-    const x = (e.clientX - r.left) / r.width;
-    const y = (e.clientY - r.top) / r.height;
-    el.style.setProperty("--rx", `${((0.5 - y) * 7).toFixed(2)}deg`);
-    el.style.setProperty("--ry", `${((x - 0.5) * 9).toFixed(2)}deg`);
-    el.style.setProperty("--mx", `${(x * 100).toFixed(1)}%`);
-    el.style.setProperty("--my", `${(y * 100).toFixed(1)}%`);
-  };
-  const onMouseLeave = () => {
-    const el = ref.current;
-    if (el) ["--rx", "--ry", "--mx", "--my"].forEach((k) => el.style.removeProperty(k));
-  };
-  return { ref, onMouseMove, onMouseLeave };
-}
-
-const Fx = () => (
-  <>
-    <span className="sc-glare" aria-hidden="true" />
-    <span className="sc-sheen" aria-hidden="true" />
-  </>
-);
-
-/* Slider nhiều ảnh: chuyển mờ dần, ảnh chỉ tải khi tới lượt */
-function Slides({ p, tilt }) {
+/* Slider nhiều ảnh: chuyển mờ dần, ảnh giữ nguyên khung gốc, chỉ tải khi tới lượt */
+function Slides({ p }) {
   const [at, setAt] = useState(0);
   const [seen, setSeen] = useState([0]);
   const [hover, setHover] = useState(false);
@@ -47,19 +18,17 @@ function Slides({ p, tilt }) {
   return (
     <>
       <a
-        {...tilt}
         className="sc-card sc-slides"
         {...link(cur.url)}
         style={{ aspectRatio: `${p.w} / ${p.h}` }}
         onMouseEnter={() => setHover(true)}
-        onMouseLeave={(e) => { setHover(false); tilt.onMouseLeave(e); }}
+        onMouseLeave={() => setHover(false)}
       >
         {p.slides.map((s, i) => (
           <span key={s.img} className={`sc-slide${i === at ? " on" : ""}`}>
             {seen.includes(i) && <Img src={s.img} alt={s.alt} />}
           </span>
         ))}
-        <Fx />
       </a>
       <div className={`dots sc-dots${hover || REDUCED ? " paused" : ""}`} style={{ "--dur": "5.5s" }}>
         {p.slides.map((s, i) => (
@@ -73,11 +42,11 @@ function Slides({ p, tilt }) {
 }
 
 /* Video YouTube: hiện ảnh bìa trước, bấm mới tải trình phát */
-function Video({ p, tilt }) {
+function Video({ p }) {
   const [play, setPlay] = useState(false);
   const thumb = `https://i.ytimg.com/vi/${p.video}/maxresdefault.jpg`;
   return (
-    <div {...tilt} className={`sc-card sc-video${play ? " playing" : ""}`} style={{ aspectRatio: `${p.w} / ${p.h}` }}>
+    <div className={`sc-card sc-video${play ? " playing" : ""}`} style={{ aspectRatio: `${p.w} / ${p.h}` }}>
       {play ? (
         <iframe
           src={`https://www.youtube-nocookie.com/embed/${p.video}?autoplay=1&rel=0&playlist=${p.video}&loop=1`}
@@ -92,27 +61,24 @@ function Video({ p, tilt }) {
           <span className="sc-play-btn" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" /></svg>
           </span>
-          <Fx />
         </button>
       )}
     </div>
   );
 }
 
-/* Ảnh / slider / video nổi bật ở đầu mỗi mục */
+/* Ảnh / slider / video lớn ở đầu mỗi mục — giữ nguyên khung ảnh gốc */
 export default function Product({ id }) {
   const p = TS.products[id];
-  const tilt = useTilt();
   if (!p) return null;
 
   let body;
-  if (p.slides) body = <Slides p={p} tilt={tilt} />;
-  else if (p.video) body = <Video p={p} tilt={tilt} />;
+  if (p.slides) body = <Slides p={p} />;
+  else if (p.video) body = <Video p={p} />;
   else
     body = (
-      <a {...tilt} className="sc-card" {...link(p.url)} style={{ aspectRatio: `${p.w} / ${p.h}` }}>
+      <a className="sc-card" {...link(p.url)} style={{ aspectRatio: `${p.w} / ${p.h}` }}>
         <Img src={p.img} alt={p.alt} />
-        <Fx />
       </a>
     );
 
