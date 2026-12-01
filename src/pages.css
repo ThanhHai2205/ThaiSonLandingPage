@@ -285,8 +285,8 @@ a.tn-prod:hover { box-shadow: 0 0 0 5px #fff, 0 36px 56px -24px color-mix(in srg
   .showcase .sc-dots { margin-top: 12px; }
 }
 
-/* Ảnh lớn đầu trang (Sữa Hạt Sen): giữ chai ở giữa khung vòm */
-.collage .field img { object-position: 52% 50%; }
+/* Ảnh đồng lúa đầu trang: lệch trái để thấy nhiều ruộng, tránh logo góc phải */
+.collage .field img { object-position: 18% 62%; }
 
 /* Khung vòm đầu trang rộng và thấp hơn để thấy được nhiều ảnh Sữa Hạt Sen hơn;
    hai ảnh nhỏ xuống dưới chân khung */

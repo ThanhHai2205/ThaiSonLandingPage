@@ -28,7 +28,8 @@ const TS = {
     },
     logo: UP + "2018/12/logo_Th%E1%BB%B1c-ph%E1%BA%A9m-Th%C3%A1i-S%C6%A1n-_01.png",
     heroes: {
-      field: UP + "2026/07/Bia-web-1600x800-1.png",
+      /* Đồng lúa vàng, ảnh gốc 2000×988 nét hơn (bài "Nơi bình yên giữa phố Hội") */
+      field: UP + "2020/03/Nha-Dam-Thai-Son-–-Noi-Binh-Yen-Giua-Pho-Hoi-01.jpg",
       food: UP + "2022/05/bunchahanoi-2.jpg",
       road: UP + "2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01.png",
       travel: UP + "2026/02/Banner-trai-nghiem.jpg"
