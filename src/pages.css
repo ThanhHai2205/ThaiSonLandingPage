@@ -273,3 +273,14 @@ a.tn-prod:hover { box-shadow: 0 0 0 5px #fff, 0 36px 56px -24px color-mix(in srg
   .tn-group.with-stage .rail { grid-auto-columns: 82%; }
   .tn-stage { width: min(240px, 70%); padding: 24px 18px 34px; }
 }
+
+/* Ảnh đầu mục gần lấp đầy khung nền */
+.showcase { padding: 22px 0 26px; }
+.showcase .sc-float { width: calc(100% - 44px); }
+.showcase .sc-dots { margin-top: 16px; }
+.sc-float::after { bottom: -14px; left: 8%; right: 8%; }
+@media (max-width: 760px) {
+  .showcase { padding: 12px 0 16px; }
+  .showcase .sc-float { width: calc(100% - 24px); }
+  .showcase .sc-dots { margin-top: 12px; }
+}
