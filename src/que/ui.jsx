@@ -4,6 +4,8 @@ import { Img, link } from "../components/common.jsx";
 /* Thành phần dùng chung cho giao diện theo mẫu "Trang chủ" & "Trang bài viết" */
 
 export const SHOP = TS.shop;
+/* Logo chữ "Thái Sơn – món ngon quê Việt" (bản lưu trong src/assets/images/web) */
+export const LOGO = new URL("../assets/images/web/logo-thai-son.png", import.meta.url).href;
 export const HOTLINE = "1900 6725";
 /* Ảnh chai Sữa Bắp Nếp (banner ngang, cắt về phía chai khi đặt trong khung vuông) */
 /* Ảnh riêng trong src/assets/images/web (bản nén từ ảnh gốc cùng thư mục cha) */
@@ -59,13 +61,14 @@ export function ArrowR() {
 }
 
 /* Biểu tượng bắp (theo file mẫu) */
+/* Bông lúa: biểu tượng nét mảnh giữa huy hiệu xoay */
 export function CornMark() {
   return (
     <svg className="q-corn" viewBox="0 0 40 40" aria-hidden="true">
-      <path d="M20 5c-4 3-6 9-6 16s2 11 6 12c4-1 6-5 6-12S24 8 20 5z" />
-      <path d="M17 13h6M16 18h8M16 23h8M17 28h6" />
-      <path d="M14 21c-4 2-6 8-5 14 4-1 8-4 10-8" />
-      <path d="M26 21c4 2 6 8 5 14-4-1-8-4-10-8" />
+      <path d="M17 37c0-9 2-19 9-30" />
+      <path d="M18 27c-4 0-7-2-8-6 4 0 7 2 8 6z" />
+      <path d="M21 19c3-2 6-2 8 0-2 2-5 2-8 0zM19.5 24c3-2 6-2 8 0-2 2-5 2-8 0zM23 14c3-2 6-2 8-.5-2 2-5 2.5-8 .5zM25 9.5c2.5-2 5-2.5 7-1.5-1.5 2-4.5 3-7 1.5z" />
+      <path d="M15 33c-3-1-6-1-8 1" />
     </svg>
   );
 }

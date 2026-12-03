@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import TS from "../data.js";
 import { link } from "../components/common.jsx";
 import { goTo } from "../nav.js";
-import { CornMark, HOTLINE, SHOP, SearchIcon } from "./ui.jsx";
+import { HOTLINE, LOGO, SHOP, SearchIcon } from "./ui.jsx";
 
 /* Thanh thông báo + đầu trang (logo, menu chính, tìm kiếm, đăng nhập) */
 export default function Header({ routeSection = null }) {
@@ -52,12 +52,8 @@ export default function Header({ routeSection = null }) {
 
       <header className={`q-header${scrolled ? " scrolled" : ""}${open ? " open" : ""}`} id="top">
         <div className="q-wrap q-header-in">
-          <a className="q-brand" href="#top">
-            <CornMark />
-            <span>
-              <b>Thái Sơn Foods</b>
-              <small>Món ngon quê Việt</small>
-            </span>
+          <a className="q-brand" href="#top" aria-label="Thái Sơn Foods – Món ngon quê Việt, về trang chủ">
+            <img className="q-logo" src={LOGO} alt="Thái Sơn – món ngon quê Việt" width="271" height="81" />
           </a>
 
           <nav className="q-nav" aria-label="Menu chính">

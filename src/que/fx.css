@@ -7,12 +7,9 @@
 .q-scrollbar i { display: block; height: 100%; background: linear-gradient(90deg, var(--q-accent), #C9A227); transform: scaleX(0); transform-origin: left; }
 
 /* ---------- Logo: bắp tự vẽ nét, lắc nhẹ khi rê chuột ---------- */
-.q-brand .q-corn path { stroke-dasharray: 90; stroke-dashoffset: 90; animation: qDraw 1.6s .15s var(--q-ease) forwards; }
-.q-brand .q-corn path:nth-child(2) { animation-delay: .45s; }
-.q-brand .q-corn path:nth-child(3), .q-brand .q-corn path:nth-child(4) { animation-delay: .7s; }
+.q-brand .q-logo { animation: qUp .8s .1s var(--q-ease) both; transition: transform .4s var(--q-ease); }
 @keyframes qDraw { to { stroke-dashoffset: 0; } }
-.q-brand:hover .q-corn { animation: qSway 1.2s ease-in-out; transform-origin: 50% 90%; }
-@keyframes qSway { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-8deg); } 60% { transform: rotate(6deg); } }
+.q-brand:hover .q-logo { transform: scale(1.04); }
 
 /* ---------- Nút: vệt sáng lướt qua ---------- */
 .q-btn { position: relative; overflow: hidden; isolation: isolate; }
@@ -140,8 +137,8 @@ a:hover .q-read { gap: 12px; }
 /* ---------- Giảm chuyển động ---------- */
 @media (prefers-reduced-motion: reduce) {
   .q-in, .q-w > span, .q-hl path, .q-hero-back, .q-sun, .q-ring-badge > svg, .q-hero-ring, .q-hero-ring .q-corn,
-  .q-leaf, .q-leaf svg, .q-band::before, .q-band::after, .q-about::before, .q-about-mark .q-about-logo, .q-brand .q-corn path { animation: none !important; }
-  .q-hl path, .q-brand .q-corn path { stroke-dashoffset: 0; }
+  .q-leaf, .q-leaf svg, .q-band::before, .q-band::after, .q-about::before, .q-about-mark .q-about-logo, .q-brand .q-logo { animation: none !important; }
+  .q-hl path { stroke-dashoffset: 0; }
   .rv:not(.in) .q-photo { clip-path: none; }
   .q-photo[data-parallax] img { transform: none; }
 }
