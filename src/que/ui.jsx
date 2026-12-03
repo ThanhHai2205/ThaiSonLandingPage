@@ -9,10 +9,10 @@ export const HOTLINE = "1900 6725";
 /* Ảnh riêng trong src/assets/images/web (bản nén từ ảnh gốc cùng thư mục cha) */
 const asset = (name) => new URL(`../assets/images/web/${name}`, import.meta.url).href;
 
-/* Đầu trang: đồng lúa xanh (ảnh 2000×988 từ bài "Nơi bình yên giữa phố Hội").
-   Lệch khung sang trái để không lộ logo ở góc phải ảnh gốc. */
-export const HERO_IMG = "https://thaisonfoods.vn/wp-content/uploads/2020/03/Nha-Dam-Thai-Son-%E2%80%93-Noi-Binh-Yen-Giua-Pho-Hoi-01.jpg";
-export const HERO_POS = "12% 50%";
+/* Ảnh nền đầu trang: đồng lúa xanh (từ bài "Nơi bình yên giữa phố Hội"),
+   đã cắt bỏ mép phải có logo in sẵn; bản nén trong src/assets/images/web */
+export const HERO_IMG = asset("hero-dong-lua.jpg");
+export const HERO_POS = "50% 62%";
 
 
 /* Thức uống cho thẻ sản phẩm tự chuyển (ảnh dọc, hiện trọn chai) */

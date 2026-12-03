@@ -38,12 +38,10 @@
 .q-hl svg { position: absolute; left: 0; right: 0; bottom: -.02em; width: 100%; height: .28em; overflow: visible; }
 .q-hl path { fill: none; stroke: #C9A227; stroke-width: 5; stroke-linecap: round; stroke-dasharray: 300; stroke-dashoffset: 300; animation: qDraw 1.1s 1.1s var(--q-ease) forwards; }
 
-/* Khung ảnh mở ra, ảnh thu dần, nắng sớm lấp lánh */
-.q-hero-frame { position: relative; border-radius: 24px; overflow: hidden; transform: perspective(1200px) rotateX(calc(var(--my, 0) * -2deg)) rotateY(calc(var(--mx, 0) * 3deg)); transition: transform .6s var(--q-ease); animation: qFrame 1.5s .1s var(--q-ease) both; }
-@keyframes qFrame { from { clip-path: inset(14% 10% 14% 10% round 24px); } to { clip-path: inset(0 round 24px); } }
-.q-hero-frame .q-hero-img { border-radius: 0; animation: qSettle 2.2s .1s var(--q-ease) both; }
-@keyframes qSettle { from { transform: scale(1.22); } to { transform: none; } }
-.q-sun { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: soft-light; background: radial-gradient(circle at calc(78% + var(--mx, 0) * 6%) calc(16% + var(--my, 0) * 6%), rgba(255, 236, 170, .95), rgba(255, 236, 170, 0) 45%); animation: qGlow 6s ease-in-out infinite alternate; }
+/* Ảnh nền thu dần về khung, nắng sớm lấp lánh */
+.q-hero-back { animation: qSettle 2.4s .05s var(--q-ease) both; }
+@keyframes qSettle { from { transform: scale(1.12); } to { transform: none; } }
+.q-sun { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: soft-light; background: radial-gradient(circle at calc(78% + var(--mx, 0) * 6%) calc(16% + var(--my, 0) * 6%), rgba(255, 228, 150, .7), rgba(255, 228, 150, 0) 42%); animation: qGlow 6s ease-in-out infinite alternate; }
 @keyframes qGlow { from { opacity: .55; } to { opacity: 1; } }
 
 /* Huy hiệu chữ xoay */
@@ -52,7 +50,7 @@
 .q-ring-badge text { font-family: var(--q-sans); font-size: 8.6px; font-weight: 600; letter-spacing: .5px; fill: currentColor; }
 @keyframes qSpin { to { transform: rotate(360deg); } }
 .q-ring-in { display: grid; place-items: center; }
-.q-hero-ring { position: absolute; left: -38px; bottom: -34px; z-index: 3; background: var(--q-card); border: 1px solid var(--q-line); border-radius: 50%; color: var(--q-accent-d); box-shadow: 0 18px 36px -24px rgba(58, 46, 36, .7); animation: qPop .9s 1.2s var(--q-ease) both; }
+.q-hero-ring { position: absolute; right: var(--q-pad); bottom: 56px; z-index: 3; background: var(--q-card); border: 1px solid var(--q-line); border-radius: 50%; color: var(--q-accent-d); box-shadow: 0 18px 36px -24px rgba(58, 46, 36, .7); animation: qPop .9s 1.2s var(--q-ease) both; }
 .q-hero-ring .q-corn { width: 44px; height: 44px; animation: qBob 3.2s ease-in-out infinite; }
 @keyframes qPop { from { opacity: 0; transform: scale(.6) rotate(-40deg); } to { opacity: 1; transform: none; } }
 @keyframes qBob { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-4px) rotate(4deg); } }
@@ -61,9 +59,9 @@
 .q-leaf { position: absolute; z-index: 2; pointer-events: none; transform: translate(calc(var(--mx, 0) * var(--k, 14px)), calc(var(--my, 0) * var(--k, 14px))); transition: transform .8s var(--q-ease); }
 .q-leaf svg { display: block; width: 100%; height: 100%; filter: drop-shadow(0 8px 10px rgba(60, 70, 30, .25)); animation: qFloat var(--t, 7s) ease-in-out infinite alternate; }
 @keyframes qFloat { from { transform: translateY(-8px) rotate(-10deg); } to { transform: translateY(10px) rotate(14deg); } }
-.q-leaf.l1 { width: 46px; height: 46px; right: -18px; top: 8%; --k: 22px; --t: 6.5s; }
-.q-leaf.l2 { width: 30px; height: 30px; left: 46%; top: -18px; --k: -16px; --t: 8s; }
-.q-leaf.l3 { width: 36px; height: 36px; right: 14%; bottom: -16px; --k: 18px; --t: 7.2s; }
+.q-leaf.l1 { width: 46px; height: 46px; right: 9%; top: 16%; --k: 22px; --t: 6.5s; }
+.q-leaf.l2 { width: 30px; height: 30px; left: 54%; top: 12%; --k: -16px; --t: 8s; }
+.q-leaf.l3 { width: 36px; height: 36px; right: 28%; bottom: 20%; --k: 18px; --t: 7.2s; }
 .q-leaf { animation: qFade 1.2s 1s ease both; }
 @keyframes qFade { from { opacity: 0; } to { opacity: 1; } }
 
@@ -130,9 +128,10 @@ a:hover .q-read { gap: 12px; }
 
 /* ---------- Màn hình nhỏ ---------- */
 @media (max-width: 720px) {
-  .q-hero-ring { width: 96px !important; height: 96px !important; left: -6px; bottom: -30px; }
+  .q-hero-ring { width: 96px !important; height: 96px !important; right: 16px; bottom: 24px; }
   .q-hero-ring .q-corn { width: 32px; height: 32px; }
-  .q-leaf.l1 { right: -6px; }
+  .q-leaf.l1 { right: 6%; top: 6%; }
+  .q-leaf.l2 { display: none; }
   .q-about-mark { flex-basis: 170px; height: 170px; }
   .q-about-ring { transform: scale(.81); }
   .q-about-mark .q-about-logo { width: 120px; height: 120px; }
@@ -140,7 +139,7 @@ a:hover .q-read { gap: 12px; }
 
 /* ---------- Giảm chuyển động ---------- */
 @media (prefers-reduced-motion: reduce) {
-  .q-in, .q-w > span, .q-hl path, .q-hero-frame, .q-hero-frame .q-hero-img, .q-sun, .q-ring-badge > svg, .q-hero-ring, .q-hero-ring .q-corn,
+  .q-in, .q-w > span, .q-hl path, .q-hero-back, .q-sun, .q-ring-badge > svg, .q-hero-ring, .q-hero-ring .q-corn,
   .q-leaf, .q-leaf svg, .q-band::before, .q-band::after, .q-about::before, .q-about-mark .q-about-logo, .q-brand .q-corn path { animation: none !important; }
   .q-hl path, .q-brand .q-corn path { stroke-dashoffset: 0; }
   .rv:not(.in) .q-photo { clip-path: none; }

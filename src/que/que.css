@@ -113,13 +113,23 @@ a:hover > .q-photo img { transform: scale(1.04); }
 .q-mnav .q-btns { margin-top: 18px; }
 
 /* ---------- Hero ---------- */
-.q-hero { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding-top: 56px; padding-bottom: 80px; }
-.q-hero-tx { flex: 1 1 420px; min-width: 0; }
+.q-hero-bg { position: relative; overflow: hidden; isolation: isolate; }
+.q-hero-back { position: absolute; inset: 0; z-index: -1; }
+.q-hero-back .q-photo { position: absolute; inset: 0; }
+/* Lớp phủ be ấm, nhẹ: đủ để chữ dễ đọc mà đồng lúa vẫn lộ rõ, không chói */
+.q-hero-back .q-photo img { filter: saturate(1.12) contrast(1.06) brightness(.97); }
+.q-hero-veil { position: absolute; inset: 0; pointer-events: none; background:
+  linear-gradient(90deg, rgba(236, 227, 204, .86) 0%, rgba(236, 227, 204, .66) 30%, rgba(236, 227, 204, .22) 52%, rgba(236, 227, 204, 0) 64%),
+  linear-gradient(180deg, rgba(246, 241, 228, 0) 86%, var(--q-bg) 100%); }
+.q-hero h1, .q-hero .q-lead { text-shadow: 0 1px 14px rgba(246, 241, 228, .75); }
+.q-hero .q-btn.ghost { background: rgba(251, 248, 240, .72); border-color: rgba(205, 191, 159, .9); backdrop-filter: blur(6px); }
+.q-hero .q-btn.ghost:hover { background: rgba(251, 248, 240, .92); }
+.q-hero { position: relative; display: flex; align-items: center; min-height: clamp(520px, calc(100vh - 160px), 680px); padding-top: 56px; padding-bottom: 80px; }
+.q-hero-tx { flex: 0 1 600px; min-width: 0; }
 .q-hero-tx .q-eyebrow { margin-bottom: 16px; }
 .q-hero h1 { font-family: var(--q-serif); font-weight: 500; font-size: clamp(38px, 4.6vw, 60px); line-height: 1.12; color: var(--q-ink); }
 .q-lead { margin: 20px 0 32px; font-size: 18px; color: var(--q-text); max-width: 520px; }
-.q-hero-media { flex: 1 1 440px; min-width: 0; position: relative; }
-.q-hero-img { aspect-ratio: 5 / 4; border-radius: 24px; background: #CFD4B5; }
+.q-hero-img { background: #CFD4B5; }
 
 /* ---------- Đầu mục ---------- */
 .q-sec { padding-top: 32px; padding-bottom: 88px; }
@@ -337,7 +347,8 @@ a:hover > .q-photo img { transform: scale(1.04); }
   .q-topbar .q-wrap { justify-content: center; }
   .q-brand b { font-size: 21px; }
   .q-corn { width: 34px; height: 34px; }
-  .q-hero { padding-top: 32px; gap: 36px; }
+  .q-hero { min-height: 0; padding-top: 40px; padding-bottom: 150px; }
+  .q-hero-veil { background: linear-gradient(180deg, rgba(236, 227, 204, .86) 0%, rgba(236, 227, 204, .74) 55%, rgba(236, 227, 204, .12) 80%, rgba(246, 241, 228, .5) 100%); }
   .q-lead { font-size: 17px; }
   .q-ls-item .q-photo { flex-basis: 116px; height: 92px; }
   .q-ls-item h3 { font-size: 19px; }

@@ -9,10 +9,16 @@ const ADDR = TS.contact.address;
 
 const HERO_WORDS = ["Trở", "về", "với", "giá", "trị"];
 
-/* Đầu trang: chữ hiện từng từ, ảnh mở khung, lá bay theo con trỏ, huy hiệu xoay */
+/* Đầu trang: ảnh đồng lúa làm nền, chữ hiện từng từ, lá bay theo con trỏ, huy hiệu xoay */
 function Hero() {
   return (
-    <section className="q-hero q-wrap" data-mouse>
+    <section className="q-hero-bg" data-mouse>
+      <div className="q-hero-back" aria-hidden="true">
+        <Photo src={HERO_IMG} alt="" className="q-hero-img" pos={HERO_POS} eager data-parallax />
+        <span className="q-sun" />
+        <span className="q-hero-veil" />
+      </div>
+      <div className="q-wrap q-hero">
       <div className="q-hero-tx">
         <p className="q-eyebrow q-in" style={{ "--d": 0 }}>Món ngon quê Việt</p>
         <h1 aria-label="Trở về với giá trị thuần khiết">
@@ -35,15 +41,10 @@ function Hero() {
           <a className="q-btn ghost" {...link(SHOP)}>Ghé cửa hàng</a>
         </div>
       </div>
-      <div className="q-hero-media">
-        <div className="q-hero-frame">
-          <Photo src={HERO_IMG} alt="Cánh đồng lúa xanh mướt dưới nắng sớm" className="q-hero-img" pos={HERO_POS} eager data-parallax />
-          <span className="q-sun" aria-hidden="true" />
-        </div>
-        <Ring text="MÓN NGON QUÊ VIỆT • THÁI SƠN FOODS • " className="q-hero-ring"><CornMark /></Ring>
-        <Leaf className="l1" />
-        <Leaf className="l2" tone="#C9A227" />
-        <Leaf className="l3" tone="#9DB067" />
+      <Ring text="MÓN NGON QUÊ VIỆT • THÁI SƠN FOODS • " className="q-hero-ring"><CornMark /></Ring>
+      <Leaf className="l1" />
+      <Leaf className="l2" tone="#C9A227" />
+      <Leaf className="l3" tone="#9DB067" />
       </div>
     </section>
   );
