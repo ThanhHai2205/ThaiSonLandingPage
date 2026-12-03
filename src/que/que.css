@@ -120,17 +120,6 @@ a:hover > .q-photo img { transform: scale(1.04); }
 .q-lead { margin: 20px 0 32px; font-size: 18px; color: var(--q-text); max-width: 520px; }
 .q-hero-media { flex: 1 1 440px; min-width: 0; position: relative; }
 .q-hero-img { aspect-ratio: 5 / 4; border-radius: 24px; background: #CFD4B5; }
-.q-chip {
-  position: absolute; left: -16px; bottom: -28px; display: flex; align-items: center; gap: 14px;
-  background: var(--q-card); border: 1px solid var(--q-line); border-radius: 16px; padding: 12px 18px 12px 12px; color: var(--q-ink);
-  box-shadow: 0 16px 32px -26px rgba(58, 46, 36, .8); transition: transform .3s var(--q-ease);
-}
-.q-chip:hover { transform: translateY(-3px); }
-.q-chip .q-photo { width: 52px; height: 52px; border-radius: 12px; background: #EBD9AE; flex: none; }
-.q-chip > span { display: flex; flex-direction: column; line-height: 1.35; }
-.q-chip small { font-size: 12px; color: var(--q-muted); }
-.q-chip b { font-family: var(--q-serif); font-size: 16px; font-weight: 500; }
-.q-chip em { font-style: normal; font-size: 14px; font-weight: 600; }
 
 /* ---------- Đầu mục ---------- */
 .q-sec { padding-top: 32px; padding-bottom: 88px; }
@@ -282,13 +271,15 @@ a:hover > .q-photo img { transform: scale(1.04); }
 .q-prog-tags .q-tag { font-size: 12px; padding: 2px 10px; }
 
 .q-slide { --tone: var(--q-accent); background: var(--q-card); border: 1px solid var(--q-line); border-radius: 20px; overflow: hidden; }
-.q-slide-media { position: relative; aspect-ratio: 16 / 10; background: #E9D9AC; overflow: hidden; }
+/* Khung cao theo màn hình để cả cột bám vẫn vừa; ảnh dọc hiện trọn chai trên nền mờ của chính nó */
+.q-slide-media { position: relative; height: clamp(260px, calc(100vh - 470px), 420px); background: #DDE6C4; overflow: hidden; }
 .q-slide-img { position: absolute; inset: 0; opacity: 0; transition: opacity .8s ease; }
 .q-slide-img.on { opacity: 1; z-index: 1; }
-.q-slide-img .q-photo { width: 100%; height: 100%; }
-.q-slide-img.on .q-photo img { animation: qZoom 6s ease-out both; }
-@keyframes qZoom { from { transform: scale(1.1); } to { transform: scale(1); } }
-.q-slide.paused .q-slide-img.on .q-photo img { animation-play-state: paused; }
+.q-slide-blur { position: absolute; inset: -24px; background-size: cover; background-position: center; filter: blur(18px) saturate(1.1); transform: scale(1.1); }
+.q-slide-img img { position: relative; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 18px 22px rgba(40, 50, 20, .28)); }
+.q-slide-img.on img { animation: qZoom 6s ease-out both; }
+@keyframes qZoom { from { transform: scale(1.06); } to { transform: scale(1); } }
+.q-slide.paused .q-slide-img.on img { animation-play-state: paused; }
 .q-slide-badge { position: absolute; z-index: 2; left: 12px; top: 12px; padding: 3px 10px; border-radius: 999px; background: rgba(251, 248, 240, .92); font-size: 11.5px; font-weight: 600; color: var(--q-accent-d); backdrop-filter: blur(4px); }
 .q-slide-ar { position: absolute; z-index: 2; top: 50%; width: 34px; height: 34px; margin-top: -17px; border: 0; border-radius: 50%; background: rgba(251, 248, 240, .9); color: var(--q-ink); display: grid; place-items: center; cursor: pointer; opacity: 0; transition: opacity .25s, transform .25s; }
 .q-slide-ar svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
@@ -311,7 +302,7 @@ a:hover > .q-photo img { transform: scale(1.04); }
 .q-slide.paused .q-dots i { animation-play-state: paused; }
 .q-slide .q-btn { background: var(--tone); border-color: var(--tone); transition: background .4s, border-color .4s, filter .2s; }
 .q-slide .q-btn:hover { filter: brightness(.9); }
-@media (prefers-reduced-motion: reduce) { .q-slide-img.on .q-photo img, .q-slide-copy { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .q-slide-img.on img, .q-slide-copy { animation: none; } }
 
 .q-related { padding: 72px 0 88px; }
 .q-related h2 { margin-bottom: 32px; }
@@ -350,7 +341,6 @@ a:hover > .q-photo img { transform: scale(1.04); }
   .q-corn { width: 34px; height: 34px; }
   .q-hero { padding-top: 32px; gap: 36px; }
   .q-lead { font-size: 17px; }
-  .q-chip { left: 12px; bottom: -24px; }
   .q-ls-item .q-photo { flex-basis: 116px; height: 92px; }
   .q-ls-item h3 { font-size: 19px; }
   .q-rel-grid { grid-template-columns: minmax(0, 1fr); }

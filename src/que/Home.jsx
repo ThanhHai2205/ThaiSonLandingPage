@@ -1,6 +1,6 @@
 import TS from "../data.js";
 import { Reveal, ext, link, order } from "../components/common.jsx";
-import { ArrowR, BAP_NEP, HOTLINE, Photo, SHOP, SecHead, Tag, post } from "./ui.jsx";
+import { ArrowR, HERO_IMG, HERO_POS, HOTLINE, LS_THUMBS, Photo, SHOP, SecHead, Tag, post } from "./ui.jsx";
 
 const [LS, MN, TN] = TS.sections;
 const ADDR = TS.contact.address;
@@ -21,15 +21,7 @@ function Hero() {
         </div>
       </div>
       <div className="q-hero-media">
-        <Photo src={TS.heroes.field} alt="Đồng quê mùa thu hoạch" className="q-hero-img" eager />
-        <a className="q-chip" {...link(SHOP)}>
-          <Photo src={BAP_NEP} alt="Sữa Bắp Nếp Thái Sơn" pos="61% 50%" eager />
-          <span>
-            <small>Bán chạy</small>
-            <b>Sữa Bắp Nếp Thái Sơn</b>
-            <em>18.000₫</em>
-          </span>
-        </a>
+        <Photo src={HERO_IMG} alt="Cánh đồng lúa xanh mướt dưới nắng sớm" className="q-hero-img" pos={HERO_POS} eager />
       </div>
     </section>
   );
@@ -56,7 +48,7 @@ function LoiSong() {
         <div className="q-ls-list stg">
           {side.map((p, i) => (
             <a key={p.slug} className="q-ls-item" {...link(p.url)} style={order(i)}>
-              <Photo src={p.img} alt={p.title} />
+              <Photo src={LS_THUMBS[p.slug] || p.img} alt={p.title} />
               <span>
                 <Tag name={LS.name} />
                 <h3>{p.title}</h3>

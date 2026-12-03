@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Img, link } from "../components/common.jsx";
-import { PRODUCTS, Photo, SHOP, Tag } from "./ui.jsx";
+import { PRODUCTS, SHOP, Tag } from "./ui.jsx";
 
 /* ---------- Đọc tiếp: các bài khác cùng danh mục ---------- */
 export function ReadNext({ s, g, slug }) {
@@ -101,7 +101,8 @@ export function ProductSlider() {
       <div className="q-slide-media">
         {PRODUCTS.map((x, k) => (
           <a key={x.name} className={`q-slide-img${k === i ? " on" : ""}`} {...link(SHOP)} tabIndex={k === i ? 0 : -1} aria-hidden={k !== i}>
-            <Photo src={x.img} alt={x.name} pos={x.pos} />
+            <span className="q-slide-blur" style={{ backgroundImage: `url("${x.img}")` }} aria-hidden="true" />
+            <Img src={x.img} alt={x.name} />
           </a>
         ))}
         <span className="q-slide-badge">Thức uống Thái Sơn</span>

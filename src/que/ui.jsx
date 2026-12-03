@@ -6,14 +6,28 @@ import { Img, link } from "../components/common.jsx";
 export const SHOP = TS.shop;
 export const HOTLINE = "1900 6725";
 /* Ảnh chai Sữa Bắp Nếp (banner ngang, cắt về phía chai khi đặt trong khung vuông) */
-const UP = "https://thaisonfoods.vn/wp-content/uploads/";
-export const BAP_NEP = UP + "2026/12/con-lai-1.jpg";
+/* Ảnh riêng trong src/assets/images/web (bản nén từ ảnh gốc cùng thư mục cha) */
+const asset = (name) => new URL(`../assets/images/web/${name}`, import.meta.url).href;
 
-/* Thức uống Thái Sơn cho thẻ sản phẩm tự chuyển (ảnh chụp tự nhiên, cắt về phía chai) */
+/* Đầu trang: đồng lúa xanh (ảnh 2000×988 từ bài "Nơi bình yên giữa phố Hội").
+   Lệch khung sang trái để không lộ logo ở góc phải ảnh gốc. */
+export const HERO_IMG = "https://thaisonfoods.vn/wp-content/uploads/2020/03/Nha-Dam-Thai-Son-%E2%80%93-Noi-Binh-Yen-Giua-Pho-Hoi-01.jpg";
+export const HERO_POS = "12% 50%";
+
+/* Ảnh nhỏ 4:3 cho 3 bài phụ mục Lối sống (ảnh gốc của bài là banner nhiều chữ, bị cắt khi thu nhỏ) */
+export const LS_THUMBS = {
+  "ngon-mai-mon-qua-que": asset("ls-bap-nep.jpg"),
+  "ngot-lam-tinh-que": asset("ls-nha-dam.jpg"),
+  "cung-co-hoa-thay-mau-ao-moi": asset("ls-hoa-dao.jpg"),
+};
+
+/* Thức uống cho thẻ sản phẩm tự chuyển (ảnh dọc, hiện trọn chai) */
 export const PRODUCTS = [
-  { name: "Sữa Bắp Nếp Thái Sơn", tag: "Vị quê trong từng chai", img: BAP_NEP, pos: "61% 50%", price: "18.000₫", tone: "#C9A227" },
-  { name: "Sữa Gạo Lứt Mekong Xanh", tag: "Hạt gạo từ đồng bằng sông Cửu Long", img: UP + "2026/12/sgl-1100x440-1.jpg", pos: "54% 50%", tone: "#8A9A2E" },
-  { name: "Nha Đam Mủ Trôm Thái Sơn", tag: "Mát lành từ thiên nhiên", img: UP + "2026/12/md-1100-x-440-1.jpg", pos: "59% 50%", tone: "#4E9A36" },
+  { name: "Sữa Bắp Nếp Thái Sơn", tag: "Vị quê trong từng chai", img: asset("sp-bap-nep.jpg"), price: "18.000₫", tone: "#C9A227" },
+  { name: "Sữa Hạt Sen Mekong Xanh", tag: "Ăn sạch, sống lành", img: asset("sp-hat-sen.jpg"), tone: "#B98A3E" },
+  { name: "Sữa Gạo Lứt Mekong Xanh", tag: "Hạt gạo từ đồng bằng sông Cửu Long", img: asset("sp-gao-lut.jpg"), tone: "#A0563F" },
+  { name: "Nha Đam Mủ Trôm Thái Sơn", tag: "Mát lành từ thiên nhiên", img: asset("sp-nha-dam.jpg"), tone: "#4E9A36" },
+  { name: "Táo Đỏ Hạt Chia Thái Sơn", tag: "Nước giải khát thanh mát", img: asset("sp-tao-do.jpg"), tone: "#C8352B" },
 ];
 
 /* Màu nhãn theo tên danh mục / chuyên mục */
