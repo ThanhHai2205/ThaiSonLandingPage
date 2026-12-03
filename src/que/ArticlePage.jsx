@@ -1,8 +1,9 @@
-import { Fragment, useEffect, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import { findPost } from "../data.js";
 import { Img, Reveal, ext, link, order } from "../components/common.jsx";
 import { Close } from "../components/Icons.jsx";
-import { BAP_NEP, Photo, SHOP, Tag } from "./ui.jsx";
+import { Photo, Tag } from "./ui.jsx";
+import { ProductSlider, ReadNext, ReadProgress } from "./ArticleAside.jsx";
 
 const loaders = import.meta.glob("../articles/*.json");
 
@@ -101,6 +102,7 @@ export default function ArticlePage({ slug, page = false }) {
   const [a, setA] = useState(null);
   const [missing, setMissing] = useState(false);
   const [zoom, setZoom] = useState(null);
+  const body = useRef(null);
   const ctx = findPost(slug);
 
   useEffect(() => {
@@ -150,29 +152,17 @@ export default function ArticlePage({ slug, page = false }) {
       )}
 
       <div className={`q-wrap q-art-grid${page || !g ? " solo" : ""}`}>
-        <div className="q-prose">
+        <div className="q-prose" ref={body}>
           {a.blocks.map((b, i) => <Block key={i} b={b} onZoom={setZoom} />)}
           {!page && <Share title={title} />}
         </div>
 
         {!page && g && (
           <aside className="q-art-aside">
-            <div className="q-info">
-              <h2>Thông tin bài viết</h2>
-              <dl>
-                <div><dt>Chuyên mục</dt><dd><a {...link(s.url)}>{s.name}</a></dd></div>
-                <div><dt>Danh mục</dt><dd><a {...link(g.url)}>{g.name}</a></dd></div>
-                <div><dt>Thời gian đọc</dt><dd>Khoảng {minutes(a.blocks)} phút</dd></div>
-              </dl>
-            </div>
-            <div className="q-prod">
-              <Photo src={BAP_NEP} alt="Sữa Bắp Nếp Thái Sơn" pos="61% 50%" />
-              <div>
-                <small>Vị quê trong từng chai</small>
-                <h2>Sữa Bắp Nếp Thái Sơn</h2>
-                <b>18.000₫</b>
-                <a className="q-btn block sm" {...link(SHOP)}>Mua tại cửa hàng</a>
-              </div>
+            <ReadNext s={s} g={g} slug={slug} />
+            <div className="q-aside-stick">
+              <ReadProgress target={body} total={minutes(a.blocks)} s={s} g={g} />
+              <ProductSlider />
             </div>
           </aside>
         )}

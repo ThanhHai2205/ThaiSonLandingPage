@@ -6,7 +6,15 @@ import { Img, link } from "../components/common.jsx";
 export const SHOP = TS.shop;
 export const HOTLINE = "1900 6725";
 /* Ảnh chai Sữa Bắp Nếp (banner ngang, cắt về phía chai khi đặt trong khung vuông) */
-export const BAP_NEP = "https://thaisonfoods.vn/wp-content/uploads/2026/12/con-lai-1.jpg";
+const UP = "https://thaisonfoods.vn/wp-content/uploads/";
+export const BAP_NEP = UP + "2026/12/con-lai-1.jpg";
+
+/* Thức uống Thái Sơn cho thẻ sản phẩm tự chuyển (ảnh chụp tự nhiên, cắt về phía chai) */
+export const PRODUCTS = [
+  { name: "Sữa Bắp Nếp Thái Sơn", tag: "Vị quê trong từng chai", img: BAP_NEP, pos: "61% 50%", price: "18.000₫", tone: "#C9A227" },
+  { name: "Sữa Gạo Lứt Mekong Xanh", tag: "Hạt gạo từ đồng bằng sông Cửu Long", img: UP + "2026/12/sgl-1100x440-1.jpg", pos: "54% 50%", tone: "#8A9A2E" },
+  { name: "Nha Đam Mủ Trôm Thái Sơn", tag: "Mát lành từ thiên nhiên", img: UP + "2026/12/md-1100-x-440-1.jpg", pos: "59% 50%", tone: "#4E9A36" },
+];
 
 /* Màu nhãn theo tên danh mục / chuyên mục */
 const TONES = {
