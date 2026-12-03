@@ -1,27 +1,43 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { Img, link } from "../components/common.jsx";
-import { PRODUCTS, SHOP, Tag } from "./ui.jsx";
+import { ArrowR, Tag } from "./ui.jsx";
 
-/* ---------- Đọc tiếp: các bài khác cùng danh mục ---------- */
+/* Các bài để đọc tiếp: cùng danh mục trước, thiếu thì lấy từ danh mục khác cùng chuyên mục */
+export function nextPosts(s, g, slug, n = 3) {
+  const list = g.posts.filter((p) => p.slug !== slug).map((p) => ({ ...p, gname: g.name }));
+  s.groups.filter((x) => x !== g).forEach((x) => x.posts.forEach((p) => list.push({ ...p, gname: x.name })));
+  return list.slice(0, n);
+}
+
+/* ---------- Đọc tiếp ---------- */
 export function ReadNext({ s, g, slug }) {
-  const list = g.posts.filter((p) => p.slug !== slug);
-  /* Thiếu thì lấy thêm bài từ các danh mục khác cùng chuyên mục */
-  s.groups.filter((x) => x !== g).forEach((x) => x.posts.forEach((p) => list.push(p)));
+  const list = nextPosts(s, g, slug);
   return (
     <div className="q-next">
+      <svg className="q-next-leaf" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M6 34C6 18 16 6 34 6c0 18-12 28-28 28z" />
+        <path className="v" d="M8 32C15 24 22 17 31 9" />
+      </svg>
       <p className="q-side-k">Đọc tiếp trong</p>
       <h2><a {...link(g.url)}>{g.name}</a></h2>
       <ol>
-        {list.slice(0, 3).map((p, i) => (
-          <li key={p.slug}>
+        {list.map((p, i) => (
+          <li key={p.slug} style={{ "--i": i }}>
             <a {...link(p.url)}>
-              <span className="q-next-n">{String(i + 1).padStart(2, "0")}</span>
-              <span className="q-next-ph"><Img src={p.img} alt="" /></span>
-              <span className="q-next-t">{p.title}</span>
+              <span className="q-next-ph">
+                <Img src={p.img} alt="" />
+                <span className="q-next-n">{String(i + 1).padStart(2, "0")}</span>
+              </span>
+              <span className="q-next-tx">
+                <small>{p.gname}</small>
+                <span className="q-next-t">{p.title}</span>
+              </span>
+              <span className="q-next-go" aria-hidden="true"><ArrowR /></span>
             </a>
           </li>
         ))}
       </ol>
+      <a className="q-next-all" {...link(g.url)}>Xem tất cả bài {g.name} <ArrowR /></a>
     </div>
   );
 }
@@ -30,7 +46,7 @@ export function ReadNext({ s, g, slug }) {
 const R = 26;
 const C = 2 * Math.PI * R;
 
-export function ReadProgress({ target, total, s, g }) {
+export function ReadProgress({ target, total, s, g, slug }) {
   const [pct, setPct] = useState(0);
   useEffect(() => {
     let raf = 0;
@@ -51,10 +67,17 @@ export function ReadProgress({ target, total, s, g }) {
 
   const left = Math.max(1, Math.ceil(total * (1 - pct / 100)));
   const done = pct >= 98;
+  const next = nextPosts(s, g, slug, 1)[0];
   return (
-    <div className={`q-prog${done ? " done" : ""}`}>
+    <div className={`q-prog${done ? " done" : ""}`} style={{ "--pct": pct / 100 }}>
       <div className="q-prog-row">
         <svg className="q-ring" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="q-ring-g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stopColor="#C9A227" />
+              <stop offset="1" stopColor="#56653A" />
+            </linearGradient>
+          </defs>
           <circle className="trk" cx="32" cy="32" r={R} />
           <circle className="bar" cx="32" cy="32" r={R} style={{ strokeDasharray: C, strokeDashoffset: C * (1 - pct / 100) }} />
           {done
@@ -67,75 +90,19 @@ export function ReadProgress({ target, total, s, g }) {
           <span>Cả bài khoảng {total} phút</span>
         </div>
       </div>
-      <div className="q-prog-tags">
-        <Tag name={s.name} href={s.url} />
-        <Tag name={g.name} href={g.url} />
-      </div>
-    </div>
-  );
-}
-
-/* ---------- Thức uống Thái Sơn: thẻ sản phẩm tự chuyển ---------- */
-const DELAY = 5000;
-
-export function ProductSlider() {
-  const [i, setI] = useState(0);
-  const [paused, setPaused] = useState(false);
-  const still = useRef(typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)").matches);
-  const n = PRODUCTS.length;
-  const go = (k) => setI((k + n) % n);
-
-  /* Tự chuyển khi vạch thời gian dưới chấm chạy hết (dừng theo khi rê chuột) */
-  const p = PRODUCTS[i];
-  return (
-    <div
-      className={`q-slide${paused ? " paused" : ""}`}
-      style={{ "--tone": p.tone }}
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-      onFocus={() => setPaused(true)}
-      onBlur={() => setPaused(false)}
-      aria-roledescription="carousel"
-      aria-label="Thức uống Thái Sơn"
-    >
-      <div className="q-slide-media">
-        {PRODUCTS.map((x, k) => (
-          <a key={x.name} className={`q-slide-img${k === i ? " on" : ""}`} {...link(SHOP)} tabIndex={k === i ? 0 : -1} aria-hidden={k !== i}>
-            <span className="q-slide-blur" style={{ backgroundImage: `url("${x.img}")` }} aria-hidden="true" />
-            <Img src={x.img} alt={x.name} />
-          </a>
-        ))}
-        <span className="q-slide-badge">Thức uống Thái Sơn</span>
-        <button className="q-slide-ar prev" type="button" aria-label="Sản phẩm trước" onClick={() => go(i - 1)}>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg>
-        </button>
-        <button className="q-slide-ar next" type="button" aria-label="Sản phẩm sau" onClick={() => go(i + 1)}>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg>
-        </button>
-      </div>
-      <div className="q-slide-tx">
-        <div className="q-slide-copy" key={i} aria-live="polite">
-          <small>{p.tag}</small>
-          <h2>{p.name}</h2>
-          {p.price && <b>{p.price}</b>}
+      <div className="q-prog-line" aria-hidden="true"><i /></div>
+      {done && next ? (
+        <a className="q-prog-next" {...link(next.url)}>
+          <small>Bài tiếp theo</small>
+          <span>{next.title}</span>
+          <ArrowR />
+        </a>
+      ) : (
+        <div className="q-prog-tags">
+          <Tag name={s.name} href={s.url} />
+          <Tag name={g.name} href={g.url} />
         </div>
-        <div className="q-dots" role="tablist" aria-label="Chọn sản phẩm">
-          {PRODUCTS.map((x, k) => (
-            <button
-              key={x.name}
-              type="button"
-              role="tab"
-              aria-selected={k === i}
-              aria-label={x.name}
-              className={k === i ? "on" : undefined}
-              onClick={() => go(k)}
-            >
-              {k === i && !still.current && <i key={i} style={{ animationDuration: `${DELAY}ms` }} onAnimationEnd={() => go(i + 1)} />}
-            </button>
-          ))}
-        </div>
-        <a className="q-btn block sm" {...link(SHOP)}>Mua tại cửa hàng</a>
-      </div>
+      )}
     </div>
   );
 }

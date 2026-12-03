@@ -8,9 +8,10 @@ import { ScrollBar, useFx } from "./que/fx.jsx";
 import { findPost } from "./data.js";
 import { flushPending } from "./nav.js";
 import { useRoute } from "./router.js";
+import { loadChunk } from "./chunk.js";
 
-const Article = lazy(() => import("./que/ArticlePage.jsx"));
-const Category = lazy(() => import("./que/CategoryPage.jsx"));
+const Article = lazy(loadChunk(() => import("./que/ArticlePage.jsx")));
+const Category = lazy(loadChunk(() => import("./que/CategoryPage.jsx")));
 
 const HOME_TITLE = "Thái Sơn Foods | Món ngon quê Việt";
 

@@ -1,9 +1,10 @@
 import { Fragment, useEffect, useRef, useState } from "react";
 import { findPost } from "../data.js";
+import { reloadOnce } from "../chunk.js";
 import { Img, Reveal, ext, link, order } from "../components/common.jsx";
 import { Close } from "../components/Icons.jsx";
 import { Photo, Tag } from "./ui.jsx";
-import { ProductSlider, ReadNext, ReadProgress } from "./ArticleAside.jsx";
+import { ReadNext, ReadProgress } from "./ArticleAside.jsx";
 
 const loaders = import.meta.glob("../articles/*.json");
 
@@ -111,7 +112,7 @@ export default function ArticlePage({ slug, page = false }) {
     setMissing(false);
     const load = loaders[`../articles/${slug}.json`];
     if (!load) { setMissing(true); return; }
-    load().then((m) => alive && setA(m.default || m));
+    load().catch(reloadOnce).then((m) => alive && setA(m.default || m)).catch(() => alive && setMissing(true));
     return () => { alive = false; };
   }, [slug]);
 
@@ -161,8 +162,7 @@ export default function ArticlePage({ slug, page = false }) {
           <aside className="q-art-aside">
             <ReadNext s={s} g={g} slug={slug} />
             <div className="q-aside-stick">
-              <ReadProgress target={body} total={minutes(a.blocks)} s={s} g={g} />
-              <ProductSlider />
+              <ReadProgress target={body} total={minutes(a.blocks)} s={s} g={g} slug={slug} />
             </div>
           </aside>
         )}
