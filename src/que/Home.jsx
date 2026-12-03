@@ -1,0 +1,182 @@
+import TS from "../data.js";
+import { Reveal, ext, link, order } from "../components/common.jsx";
+import { ArrowR, BAP_NEP, HOTLINE, Photo, SHOP, SecHead, Tag, post } from "./ui.jsx";
+
+const [LS, MN, TN] = TS.sections;
+const ADDR = TS.contact.address;
+
+function Hero() {
+  return (
+    <section className="q-hero q-wrap">
+      <div className="q-hero-tx">
+        <p className="q-eyebrow">Món ngon quê Việt</p>
+        <h1>Trở về với giá trị thuần khiết</h1>
+        <p className="q-lead">
+          Những câu chuyện về đồng quê, ẩm thực ba miền và con người Việt Nam, cùng các thức uống
+          Thái Sơn làm từ nguyên liệu thiên nhiên.
+        </p>
+        <div className="q-btns">
+          <a className="q-btn" href="#loi-song">Đọc câu chuyện quê</a>
+          <a className="q-btn ghost" {...link(SHOP)}>Ghé cửa hàng</a>
+        </div>
+      </div>
+      <div className="q-hero-media">
+        <Photo src={TS.heroes.field} alt="Đồng quê mùa thu hoạch" className="q-hero-img" eager />
+        <a className="q-chip" {...link(SHOP)}>
+          <Photo src={BAP_NEP} alt="Sữa Bắp Nếp Thái Sơn" pos="61% 50%" eager />
+          <span>
+            <small>Bán chạy</small>
+            <b>Sữa Bắp Nếp Thái Sơn</b>
+            <em>18.000₫</em>
+          </span>
+        </a>
+      </div>
+    </section>
+  );
+}
+
+function LoiSong() {
+  const main = post("huong-que-vuong-van-niu-chan-ai");
+  const side = ["ngon-mai-mon-qua-que", "ngot-lam-tinh-que", "cung-co-hoa-thay-mau-ao-moi"].map(post);
+  return (
+    <Reveal as="section" className="q-sec q-wrap" id={LS.id}>
+      <SecHead
+        eyebrow="Bài viết mới nhất"
+        title={LS.name}
+        desc="Đất nước mến yêu là nơi hiện hữu muôn ngàn giá trị tinh túy của nền ẩm thực cổ truyền."
+        right={<a className="q-more" {...link(LS.url)}>Xem tất cả bài viết <ArrowR /></a>}
+      />
+      <div className="q-ls">
+        <a className="q-ls-main" {...link(main.url)}>
+          <Photo src={main.img} alt={main.title} />
+          <Tag name={LS.name} />
+          <h3>{main.title}</h3>
+          <span className="q-read">Đọc bài viết <ArrowR /></span>
+        </a>
+        <div className="q-ls-list stg">
+          {side.map((p, i) => (
+            <a key={p.slug} className="q-ls-item" {...link(p.url)} style={order(i)}>
+              <Photo src={p.img} alt={p.title} />
+              <span>
+                <Tag name={LS.name} />
+                <h3>{p.title}</h3>
+              </span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </Reveal>
+  );
+}
+
+function MonNgon() {
+  return (
+    <section className="q-band" id={MN.id}>
+      <Reveal className="q-wrap">
+        <SecHead
+          eyebrow="Ẩm thực ba miền"
+          title={MN.name}
+          desc="Mỗi miền một khẩu vị, một cách nêm nếm và một câu chuyện riêng."
+          right={<div className="q-tags">{MN.groups.map((g) => <Tag key={g.slug} name={g.name} href={g.url} big />)}</div>}
+        />
+        <div className="q-cards stg">
+          {MN.groups.map((g, i) => {
+            const p = g.posts[0];
+            return (
+              <a key={p.slug} className="q-card" {...link(p.url)} style={order(i)}>
+                <Photo src={p.img} alt={p.title} />
+                <span className="q-card-tx">
+                  <Tag name={g.name} />
+                  <h3>{p.title}</h3>
+                  <span className="q-read">Đọc tiếp</span>
+                </span>
+              </a>
+            );
+          })}
+        </div>
+      </Reveal>
+    </section>
+  );
+}
+
+function TraiNghiem() {
+  const big = post("ruc-ro-sac-mau-lang-co-lang-lua-van-phuc");
+  const two = ["pho-nui-cung-nhung-mua-hoa", "trong-nang-mien-cao-mua-vang-da-den"].map(post);
+  const Item = ({ p, cls }) => (
+    <a className={`q-tn-item ${cls}`} {...link(p.url)}>
+      <Photo src={p.img} alt={p.title} />
+      <Tag name={p.group.name} />
+      <h3>{p.title}</h3>
+    </a>
+  );
+  return (
+    <Reveal as="section" className="q-sec q-wrap" id={TN.id}>
+      <SecHead
+        eyebrow={TN.name}
+        title="Làng nghề và những chuyến đi"
+        right={<a className="q-partner" href="https://yoomilk.vn" {...ext}>Đối tác: yoomilk.vn</a>}
+      />
+      <div className="q-tn">
+        <Item p={big} cls="big" />
+        <div className="q-tn-col">
+          {two.map((p) => <Item key={p.slug} p={p} cls="sm" />)}
+        </div>
+      </div>
+    </Reveal>
+  );
+}
+
+function About() {
+  return (
+    <Reveal as="section" className="q-wrap q-about-wrap">
+      <div className="q-about">
+        <span className="q-about-logo"><img src={TS.logo} alt="Thái Sơn Foods" referrerPolicy="no-referrer" /></span>
+        <div>
+          <p className="q-about-k">Về Thái Sơn Foods</p>
+          <p className="q-about-q">Thái Sơn mong muốn chia sẻ những trải nghiệm và cùng bạn rong ruổi khắp các miền quê Việt Nam.</p>
+          <p className="q-about-s">
+            Hãy đến, bạn sẽ hiểu được những định hướng và sản phẩm của chúng tôi.{" "}
+            <a href="https://thaisonfoods.vn/" {...ext}>Tìm hiểu về Thái Sơn</a>
+          </p>
+        </div>
+      </div>
+    </Reveal>
+  );
+}
+
+function Contact() {
+  const map = `https://www.google.com/maps?q=${encodeURIComponent(ADDR)}&output=embed`;
+  return (
+    <Reveal as="section" className="q-wrap q-contact" id="ket-noi">
+      <div className="q-contact-tx">
+        <p className="q-eyebrow">Kết nối</p>
+        <h2>Ghé thăm Thái Sơn</h2>
+        <dl>
+          <div><dt>Văn phòng kinh doanh</dt><dd>{ADDR}</dd></div>
+          <div><dt>Hotline</dt><dd>{HOTLINE}</dd></div>
+          <div><dt>Email</dt><dd><a href={`mailto:${TS.contact.email}`}>{TS.contact.email}</a></dd></div>
+        </dl>
+        <div className="q-btns">
+          <a className="q-btn" href={`tel:${TS.contact.hotline}`}>Gọi hotline</a>
+          <a className="q-btn ghost" {...link(SHOP)}>Mua hàng trực tuyến</a>
+        </div>
+      </div>
+      <div className="q-map">
+        <iframe title="Bản đồ: 2C Phổ Quang" src={map} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+      </div>
+    </Reveal>
+  );
+}
+
+export default function Home() {
+  return (
+    <>
+      <Hero />
+      <LoiSong />
+      <MonNgon />
+      <TraiNghiem />
+      <About />
+      <Contact />
+    </>
+  );
+}

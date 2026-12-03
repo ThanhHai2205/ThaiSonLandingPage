@@ -1,17 +1,15 @@
 import { Suspense, lazy, useEffect, useLayoutEffect, useRef } from "react";
-import Header from "./components/Header.jsx";
-import Hero from "./components/Hero.jsx";
-import LoiSong from "./components/LoiSong.jsx";
-import MonNgon from "./components/MonNgon.jsx";
-import TraiNghiem from "./components/TraiNghiem.jsx";
-import Footer from "./components/Footer.jsx";
+/* Giao diện theo bản mẫu "Trang chủ" & "Trang bài viết" */
+import Header from "./que/Header.jsx";
+import Home from "./que/Home.jsx";
+import Footer, { FooterSlim } from "./que/Footer.jsx";
 import ToTop from "./components/ToTop.jsx";
 import { findPost } from "./data.js";
 import { flushPending } from "./nav.js";
 import { useRoute } from "./router.js";
 
-const Article = lazy(() => import("./pages/Article.jsx"));
-const Category = lazy(() => import("./pages/Category.jsx"));
+const Article = lazy(() => import("./que/ArticlePage.jsx"));
+const Category = lazy(() => import("./que/CategoryPage.jsx"));
 
 const HOME_TITLE = "Thái Sơn Foods | Món ngon quê Việt";
 
@@ -61,15 +59,10 @@ export default function App() {
         {page ? (
           <Suspense fallback={<div className="art-loading"><span /></div>}>{page}</Suspense>
         ) : (
-          <>
-            <Hero />
-            <LoiSong />
-            <MonNgon />
-            <TraiNghiem />
-          </>
+          <Home />
         )}
       </main>
-      <Footer />
+      {route.name === "article" ? <FooterSlim /> : <Footer />}
       <ToTop />
     </>
   );
