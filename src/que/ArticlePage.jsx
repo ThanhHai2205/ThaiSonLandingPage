@@ -160,8 +160,9 @@ export default function ArticlePage({ slug, page = false }) {
 
         {!page && g && (
           <aside className="q-art-aside">
-            <ReadNext s={s} g={g} slug={slug} />
+            {/* Cả cột (đọc tiếp + tiến độ) bám theo khi cuộn */}
             <div className="q-aside-stick">
+              <ReadNext s={s} g={g} slug={slug} />
               <ReadProgress target={body} total={minutes(a.blocks)} s={s} g={g} slug={slug} />
             </div>
           </aside>
