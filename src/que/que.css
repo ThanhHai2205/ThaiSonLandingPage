@@ -119,8 +119,8 @@ a:hover > .q-photo img { transform: scale(1.04); }
 /* Lớp phủ be ấm, nhẹ: đủ để chữ dễ đọc mà đồng lúa vẫn lộ rõ, không chói */
 .q-hero-back .q-photo img { filter: saturate(1.12) contrast(1.06) brightness(.97); }
 .q-hero-veil { position: absolute; inset: 0; pointer-events: none; background:
-  linear-gradient(90deg, rgba(236, 227, 204, .86) 0%, rgba(236, 227, 204, .66) 30%, rgba(236, 227, 204, .22) 52%, rgba(236, 227, 204, 0) 64%),
-  linear-gradient(180deg, rgba(246, 241, 228, 0) 86%, var(--q-bg) 100%); }
+  linear-gradient(90deg, rgba(236, 227, 204, .78) 0%, rgba(236, 227, 204, .58) 30%, rgba(236, 227, 204, .18) 52%, rgba(236, 227, 204, 0) 64%),
+  linear-gradient(180deg, rgba(246, 241, 228, 0) 90%, rgba(246, 241, 228, .85) 100%); }
 .q-hero h1, .q-hero .q-lead { text-shadow: 0 1px 14px rgba(246, 241, 228, .75); }
 .q-hero .q-btn.ghost { background: rgba(251, 248, 240, .72); border-color: rgba(205, 191, 159, .9); backdrop-filter: blur(6px); }
 .q-hero .q-btn.ghost:hover { background: rgba(251, 248, 240, .92); }
