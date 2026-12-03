@@ -14,12 +14,6 @@ const asset = (name) => new URL(`../assets/images/web/${name}`, import.meta.url)
 export const HERO_IMG = "https://thaisonfoods.vn/wp-content/uploads/2020/03/Nha-Dam-Thai-Son-%E2%80%93-Noi-Binh-Yen-Giua-Pho-Hoi-01.jpg";
 export const HERO_POS = "12% 50%";
 
-/* Ảnh nhỏ 4:3 cho 3 bài phụ mục Lối sống (ảnh gốc của bài là banner nhiều chữ, bị cắt khi thu nhỏ) */
-export const LS_THUMBS = {
-  "ngon-mai-mon-qua-que": asset("ls-bap-nep.jpg"),
-  "ngot-lam-tinh-que": asset("ls-nha-dam.jpg"),
-  "cung-co-hoa-thay-mau-ao-moi": asset("ls-hoa-dao.jpg"),
-};
 
 /* Thức uống cho thẻ sản phẩm tự chuyển (ảnh dọc, hiện trọn chai) */
 export const PRODUCTS = [
@@ -48,9 +42,9 @@ export function Tag({ name, href, big }) {
 }
 
 /* Ảnh trong khung bo góc, có nền màu trong lúc tải */
-export function Photo({ src, alt, className = "", eager, pos }) {
+export function Photo({ src, alt, className = "", eager, pos, ...rest }) {
   return (
-    <span className={`q-photo ${className}`.trim()} style={pos ? { "--pos": pos } : undefined}>
+    <span className={`q-photo ${className}`.trim()} style={pos ? { "--pos": pos } : undefined} {...rest}>
       <Img src={src} alt={alt} eager={eager} />
     </span>
   );

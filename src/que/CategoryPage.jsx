@@ -39,7 +39,7 @@ export default function CategoryPage({ sectionId, groupSlug }) {
           {x.desc && <p className="q-desc">{x.desc}</p>}
           <div className="q-cards stg">
             {x.posts.map((p, i) => (
-              <a key={p.slug} className="q-card" {...link(p.url)} style={order(i)}>
+              <a key={p.slug} className="q-card" {...link(p.url)} style={order(i)} data-tilt>
                 <Photo src={p.img} alt={p.title} />
                 <span className="q-card-tx">
                   <Tag name={x.name} />

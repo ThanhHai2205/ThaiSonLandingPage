@@ -4,6 +4,7 @@ import Header from "./que/Header.jsx";
 import Home from "./que/Home.jsx";
 import Footer, { FooterSlim } from "./que/Footer.jsx";
 import ToTop from "./components/ToTop.jsx";
+import { ScrollBar, useFx } from "./que/fx.jsx";
 import { findPost } from "./data.js";
 import { flushPending } from "./nav.js";
 import { useRoute } from "./router.js";
@@ -17,6 +18,7 @@ export default function App() {
   const route = useRoute();
   const prev = useRef(null);
   const homeY = useRef(0);
+  useFx();
 
   /* Ghi nhớ vị trí cuộn trên trang chủ để quay lại đúng chỗ */
   useEffect(() => {
@@ -54,6 +56,7 @@ export default function App() {
 
   return (
     <>
+      <ScrollBar />
       <Header routeSection={sectionId} />
       <main>
         {page ? (

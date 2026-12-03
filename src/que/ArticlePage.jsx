@@ -25,7 +25,7 @@ function Block({ b, onZoom }) {
     case "h": { const H = `h${Math.min(Math.max(b.level, 2), 4)}`; return <H><Rich segs={b.text} /></H>; }
     case "img":
       return (
-        <figure>
+        <figure data-fx>
           <button className="q-zoom" onClick={() => onZoom(b)} aria-label={b.alt || "Phóng to ảnh"}><Img src={b.src} alt={b.alt} /></button>
           {b.caption?.length > 0 && <figcaption><Rich segs={b.caption} /></figcaption>}
         </figure>
@@ -147,7 +147,7 @@ export default function ArticlePage({ slug, page = false }) {
 
       {!page && a.cover && (
         <div className="q-wrap">
-          <Photo src={a.cover} alt={title} className="q-art-cover" eager />
+          <Photo src={a.cover} alt={title} className="q-art-cover" eager data-parallax />
         </div>
       )}
 
@@ -174,7 +174,7 @@ export default function ArticlePage({ slug, page = false }) {
             <h2>Bài viết cùng chuyên mục</h2>
             <div className="q-rel-grid stg">
               {related.slice(0, 3).map(({ p, g: rg }, i) => (
-                <a key={p.slug} className="q-rel" {...link(p.url)} style={order(i)}>
+                <a key={p.slug} className="q-rel" {...link(p.url)} style={order(i)} data-tilt>
                   <Photo src={p.img} alt={p.title} />
                   <Tag name={rg.name} />
                   <h3>{p.title}</h3>

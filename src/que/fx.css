@@ -1,0 +1,151 @@
+/* ==========================================================
+   Hiệu ứng chuyển động (nạp sau que.css)
+   ========================================================== */
+
+/* ---------- Thanh tiến độ cuộn ---------- */
+.q-scrollbar { position: fixed; inset: 0 0 auto; height: 3px; z-index: 120; pointer-events: none; }
+.q-scrollbar i { display: block; height: 100%; background: linear-gradient(90deg, var(--q-accent), #C9A227); transform: scaleX(0); transform-origin: left; }
+
+/* ---------- Logo: bắp tự vẽ nét, lắc nhẹ khi rê chuột ---------- */
+.q-brand .q-corn path { stroke-dasharray: 90; stroke-dashoffset: 90; animation: qDraw 1.6s .15s var(--q-ease) forwards; }
+.q-brand .q-corn path:nth-child(2) { animation-delay: .45s; }
+.q-brand .q-corn path:nth-child(3), .q-brand .q-corn path:nth-child(4) { animation-delay: .7s; }
+@keyframes qDraw { to { stroke-dashoffset: 0; } }
+.q-brand:hover .q-corn { animation: qSway 1.2s ease-in-out; transform-origin: 50% 90%; }
+@keyframes qSway { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-8deg); } 60% { transform: rotate(6deg); } }
+
+/* ---------- Nút: vệt sáng lướt qua ---------- */
+.q-btn { position: relative; overflow: hidden; isolation: isolate; }
+.q-btn::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, .35) 50%, transparent 70%);
+  transform: translateX(-120%); transition: transform .8s var(--q-ease);
+}
+.q-btn:hover::after { transform: translateX(120%); }
+.q-btn .q-ar { margin-right: -4px; }
+.q-btn:hover .q-ar { transform: translateX(4px); }
+.q-btn:active { transform: scale(.97); }
+
+/* ---------- Hero: xuất hiện khi tải trang ---------- */
+.q-in { animation: qUp .9s var(--q-ease) calc(.15s + var(--d, 0) * 80ms) both; }
+@keyframes qUp { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+/* Chừa chỗ trên/dưới để dấu tiếng Việt không bị cắt */
+.q-w { display: inline-block; overflow: hidden; vertical-align: top; padding: .16em 0 .1em; margin: -.16em 0 -.1em; }
+.q-w > span { display: inline-block; animation: qWord 1s var(--q-ease) calc(.2s + var(--d, 0) * 90ms) both; }
+@keyframes qWord { from { transform: translateY(105%) rotate(4deg); } to { transform: none; } }
+.q-hl { position: relative; overflow: visible; }
+.q-hl > span { font-style: italic; color: var(--q-accent); }
+.q-hl svg { position: absolute; left: 0; right: 0; bottom: -.02em; width: 100%; height: .28em; overflow: visible; }
+.q-hl path { fill: none; stroke: #C9A227; stroke-width: 5; stroke-linecap: round; stroke-dasharray: 300; stroke-dashoffset: 300; animation: qDraw 1.1s 1.1s var(--q-ease) forwards; }
+
+/* Khung ảnh mở ra, ảnh thu dần, nắng sớm lấp lánh */
+.q-hero-frame { position: relative; border-radius: 24px; overflow: hidden; transform: perspective(1200px) rotateX(calc(var(--my, 0) * -2deg)) rotateY(calc(var(--mx, 0) * 3deg)); transition: transform .6s var(--q-ease); animation: qFrame 1.5s .1s var(--q-ease) both; }
+@keyframes qFrame { from { clip-path: inset(14% 10% 14% 10% round 24px); } to { clip-path: inset(0 round 24px); } }
+.q-hero-frame .q-hero-img { border-radius: 0; animation: qSettle 2.2s .1s var(--q-ease) both; }
+@keyframes qSettle { from { transform: scale(1.22); } to { transform: none; } }
+.q-sun { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: soft-light; background: radial-gradient(circle at calc(78% + var(--mx, 0) * 6%) calc(16% + var(--my, 0) * 6%), rgba(255, 236, 170, .95), rgba(255, 236, 170, 0) 45%); animation: qGlow 6s ease-in-out infinite alternate; }
+@keyframes qGlow { from { opacity: .55; } to { opacity: 1; } }
+
+/* Huy hiệu chữ xoay */
+.q-ring-badge { position: relative; display: grid; place-items: center; flex: none; }
+.q-ring-badge > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; animation: qSpin 22s linear infinite; }
+.q-ring-badge text { font-family: var(--q-sans); font-size: 8.6px; font-weight: 600; letter-spacing: .5px; fill: currentColor; }
+@keyframes qSpin { to { transform: rotate(360deg); } }
+.q-ring-in { display: grid; place-items: center; }
+.q-hero-ring { position: absolute; left: -38px; bottom: -34px; z-index: 3; background: var(--q-card); border: 1px solid var(--q-line); border-radius: 50%; color: var(--q-accent-d); box-shadow: 0 18px 36px -24px rgba(58, 46, 36, .7); animation: qPop .9s 1.2s var(--q-ease) both; }
+.q-hero-ring .q-corn { width: 44px; height: 44px; animation: qBob 3.2s ease-in-out infinite; }
+@keyframes qPop { from { opacity: 0; transform: scale(.6) rotate(-40deg); } to { opacity: 1; transform: none; } }
+@keyframes qBob { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-4px) rotate(4deg); } }
+
+/* Lá bay lơ lửng, trôi theo con trỏ */
+.q-leaf { position: absolute; z-index: 2; pointer-events: none; transform: translate(calc(var(--mx, 0) * var(--k, 14px)), calc(var(--my, 0) * var(--k, 14px))); transition: transform .8s var(--q-ease); }
+.q-leaf svg { display: block; width: 100%; height: 100%; filter: drop-shadow(0 8px 10px rgba(60, 70, 30, .25)); animation: qFloat var(--t, 7s) ease-in-out infinite alternate; }
+@keyframes qFloat { from { transform: translateY(-8px) rotate(-10deg); } to { transform: translateY(10px) rotate(14deg); } }
+.q-leaf.l1 { width: 46px; height: 46px; right: -18px; top: 8%; --k: 22px; --t: 6.5s; }
+.q-leaf.l2 { width: 30px; height: 30px; left: 46%; top: -18px; --k: -16px; --t: 8s; }
+.q-leaf.l3 { width: 36px; height: 36px; right: 14%; bottom: -16px; --k: 18px; --t: 7.2s; }
+.q-leaf { animation: qFade 1.2s 1s ease both; }
+@keyframes qFade { from { opacity: 0; } to { opacity: 1; } }
+
+
+/* ---------- Mục khi cuộn tới ---------- */
+/* Dòng nhỏ có gạch dẫn mọc ra */
+.q-eyebrow::before { content: ""; display: inline-block; width: 0; height: 1.5px; margin-right: 0; background: currentColor; vertical-align: middle; transition: width .8s .2s var(--q-ease), margin .8s .2s var(--q-ease); }
+.rv.in .q-eyebrow::before, .fx-in .q-eyebrow::before { width: 26px; margin-right: 10px; }
+.q-eyebrow.q-in::before { animation: qLine .8s .7s var(--q-ease) both; }
+@keyframes qLine { from { width: 0; margin-right: 0; } to { width: 26px; margin-right: 10px; } }
+/* Tiêu đề trượt lên */
+.rv .q-sechead h2, .rv.q-contact h2 { transition: opacity .9s .15s var(--q-ease), transform .9s .15s var(--q-ease); }
+.rv:not(.in) .q-sechead h2, .rv.q-contact:not(.in) h2 { opacity: 0; transform: translateY(26px); }
+/* Ảnh mở dần từ dưới lên */
+.rv .q-photo { transition: clip-path 1.2s var(--q-ease); clip-path: inset(0 round 0); }
+.rv:not(.in) .q-photo { clip-path: inset(100% 0 0 0); }
+.rv:not(.in) .q-photo img { transform: scale(1.18); }
+
+/* Thị sai: ảnh cao hơn khung và trôi theo cuộn */
+.q-photo[data-parallax] img { position: absolute; left: 0; top: -8%; height: 116%; transform: translate3d(0, var(--py, 0), 0) scale(var(--zs, 1)); transition: transform .7s var(--q-ease), opacity .9s, filter .9s; will-change: transform; }
+a:hover > .q-photo[data-parallax] img { transform: translate3d(0, var(--py, 0), 0) scale(1.04); }
+
+/* Nghiêng 3D + vệt sáng theo con trỏ */
+[data-tilt] { transform-style: preserve-3d; will-change: transform; }
+[data-tilt].tilting { transform: perspective(900px) rotateX(var(--rx, 0)) rotateY(var(--ry, 0)) translateY(-4px); transition: transform .15s ease-out, box-shadow .35s; }
+.q-card, .q-rel { position: relative; }
+.q-card::after, .q-rel::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .35s; background: radial-gradient(circle at var(--gx, 50%) var(--gy, 0%), rgba(255, 255, 255, .45), transparent 55%); mix-blend-mode: soft-light; }
+.q-card.tilting::after, .q-rel.tilting::after { opacity: 1; }
+
+/* Nhãn nảy nhẹ khi rê chuột vào thẻ */
+.q-card:hover .q-tag, .q-ls-main:hover .q-tag, .q-tn-item:hover .q-tag, .q-ls-item:hover .q-tag { transform: translateY(-2px); }
+.q-tag { transition: transform .3s var(--q-ease), filter .2s, background .2s, color .2s; }
+.q-read { transition: gap .3s var(--q-ease), color .2s; }
+a:hover .q-read { gap: 12px; }
+
+/* Ảnh trong bài hiện dần */
+.q-prose figure[data-fx] { transition: opacity 1s var(--q-ease), transform 1s var(--q-ease); }
+.q-prose figure[data-fx]:not(.fx-in) { opacity: 0; transform: translateY(28px) scale(.98); }
+
+/* ---------- Dải nền Món ngon: đốm màu trôi ---------- */
+.q-band { position: relative; overflow: hidden; isolation: isolate; }
+.q-band::before, .q-band::after { content: ""; position: absolute; z-index: -1; width: 520px; height: 520px; border-radius: 50%; filter: blur(70px); opacity: .55; pointer-events: none; }
+.q-band::before { background: #E3D59C; left: -160px; top: -200px; animation: qDrift 18s ease-in-out infinite alternate; }
+.q-band::after { background: #CBD5A6; right: -180px; bottom: -240px; animation: qDrift 22s ease-in-out infinite alternate-reverse; }
+@keyframes qDrift { from { transform: translate(0, 0) scale(1); } to { transform: translate(120px, 60px) scale(1.15); } }
+
+/* ---------- Về Thái Sơn: logo với vòng chữ xoay ---------- */
+.q-about { position: relative; overflow: hidden; isolation: isolate; }
+.q-about::before { content: ""; position: absolute; z-index: -1; inset: -40% -10% auto auto; width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(circle, rgba(201, 162, 39, .35), transparent 65%); animation: qDrift 16s ease-in-out infinite alternate; }
+.q-about-mark { position: relative; flex: 0 0 210px; height: 210px; display: grid; place-items: center; }
+.q-about-ring { position: absolute; inset: 0; color: #E9E2C8; }
+.q-about-ring > svg { animation-duration: 30s; }
+.q-about-mark .q-about-logo { flex: none; width: 150px; height: 150px; box-shadow: 0 0 0 8px var(--q-accent-dd); animation: qBob 5s ease-in-out infinite; }
+.rv .q-about-q { transition: opacity 1s .25s var(--q-ease), transform 1s .25s var(--q-ease); }
+.rv:not(.in) .q-about-q { opacity: 0; transform: translateY(18px); }
+
+/* Bản đồ nổi nhẹ khi rê chuột */
+.q-map { transition: transform .5s var(--q-ease), box-shadow .5s; }
+.q-map:hover { transform: translateY(-4px); box-shadow: 0 26px 40px -30px rgba(58, 46, 36, .7); }
+
+/* Chân trang: liên kết trượt nhẹ */
+.q-foot-grid nav a { transition: transform .3s var(--q-ease), color .2s; }
+.q-foot-grid nav a:hover { transform: translateX(4px); }
+
+/* ---------- Màn hình nhỏ ---------- */
+@media (max-width: 720px) {
+  .q-hero-ring { width: 96px !important; height: 96px !important; left: -6px; bottom: -30px; }
+  .q-hero-ring .q-corn { width: 32px; height: 32px; }
+  .q-leaf.l1 { right: -6px; }
+  .q-about-mark { flex-basis: 170px; height: 170px; }
+  .q-about-ring { transform: scale(.81); }
+  .q-about-mark .q-about-logo { width: 120px; height: 120px; }
+}
+
+/* ---------- Giảm chuyển động ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .q-in, .q-w > span, .q-hl path, .q-hero-frame, .q-hero-frame .q-hero-img, .q-sun, .q-ring-badge > svg, .q-hero-ring, .q-hero-ring .q-corn,
+  .q-leaf, .q-leaf svg, .q-band::before, .q-band::after, .q-about::before, .q-about-mark .q-about-logo, .q-brand .q-corn path { animation: none !important; }
+  .q-hl path, .q-brand .q-corn path { stroke-dashoffset: 0; }
+  .rv:not(.in) .q-photo { clip-path: none; }
+  .q-photo[data-parallax] img { transform: none; }
+}
+
+/* Lá bay không được làm trang cuộn ngang (clip giữ được sticky) */
+main { overflow-x: clip; }

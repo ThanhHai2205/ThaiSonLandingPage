@@ -1,35 +1,59 @@
+import { Fragment } from "react";
 import TS from "../data.js";
 import { Reveal, ext, link, order } from "../components/common.jsx";
-import { ArrowR, HERO_IMG, HERO_POS, HOTLINE, LS_THUMBS, Photo, SHOP, SecHead, Tag, post } from "./ui.jsx";
+import { Leaf, Ring } from "./fx.jsx";
+import { ArrowR, CornMark, HERO_IMG, HERO_POS, HOTLINE, Photo, SHOP, SecHead, Tag, post } from "./ui.jsx";
 
 const [LS, MN, TN] = TS.sections;
 const ADDR = TS.contact.address;
 
+const HERO_WORDS = ["Trở", "về", "với", "giá", "trị"];
+
+/* Đầu trang: chữ hiện từng từ, ảnh mở khung, lá bay theo con trỏ, huy hiệu xoay */
 function Hero() {
   return (
-    <section className="q-hero q-wrap">
+    <section className="q-hero q-wrap" data-mouse>
       <div className="q-hero-tx">
-        <p className="q-eyebrow">Món ngon quê Việt</p>
-        <h1>Trở về với giá trị thuần khiết</h1>
-        <p className="q-lead">
+        <p className="q-eyebrow q-in" style={{ "--d": 0 }}>Món ngon quê Việt</p>
+        <h1 aria-label="Trở về với giá trị thuần khiết">
+          {HERO_WORDS.map((w, i) => (
+            <Fragment key={w}>
+              <span className="q-w" aria-hidden="true"><span style={{ "--d": i + 1 }}>{w}</span></span>{" "}
+            </Fragment>
+          ))}
+          <span className="q-w q-hl" aria-hidden="true">
+            <span style={{ "--d": 6 }}>thuần khiết</span>
+            <svg viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M3 14C60 5 140 4 297 10" /></svg>
+          </span>
+        </h1>
+        <p className="q-lead q-in" style={{ "--d": 8 }}>
           Những câu chuyện về đồng quê, ẩm thực ba miền và con người Việt Nam, cùng các thức uống
           Thái Sơn làm từ nguyên liệu thiên nhiên.
         </p>
-        <div className="q-btns">
-          <a className="q-btn" href="#loi-song">Đọc câu chuyện quê</a>
+        <div className="q-btns q-in" style={{ "--d": 9 }}>
+          <a className="q-btn" href="#loi-song">Đọc câu chuyện quê <ArrowR /></a>
           <a className="q-btn ghost" {...link(SHOP)}>Ghé cửa hàng</a>
         </div>
       </div>
       <div className="q-hero-media">
-        <Photo src={HERO_IMG} alt="Cánh đồng lúa xanh mướt dưới nắng sớm" className="q-hero-img" pos={HERO_POS} eager />
+        <div className="q-hero-frame">
+          <Photo src={HERO_IMG} alt="Cánh đồng lúa xanh mướt dưới nắng sớm" className="q-hero-img" pos={HERO_POS} eager data-parallax />
+          <span className="q-sun" aria-hidden="true" />
+        </div>
+        <Ring text="MÓN NGON QUÊ VIỆT • THÁI SƠN FOODS • " className="q-hero-ring"><CornMark /></Ring>
+        <Leaf className="l1" />
+        <Leaf className="l2" tone="#C9A227" />
+        <Leaf className="l3" tone="#9DB067" />
       </div>
     </section>
   );
 }
 
+
 function LoiSong() {
   const main = post("huong-que-vuong-van-niu-chan-ai");
-  const side = ["ngon-mai-mon-qua-que", "ngot-lam-tinh-que", "cung-co-hoa-thay-mau-ao-moi"].map(post);
+  /* Ba bài phụ có ảnh chụp thật của bài viết (không dùng các bài có ảnh banner sản phẩm) */
+  const side = ["soi-bun-ngon-tham-tinh-que-viet", "ngot-ngao-cay-trai-mien-tay", "nho-huong-mam-nhi-da-long-bang-khuang"].map(post);
   return (
     <Reveal as="section" className="q-sec q-wrap" id={LS.id}>
       <SecHead
@@ -40,7 +64,7 @@ function LoiSong() {
       />
       <div className="q-ls">
         <a className="q-ls-main" {...link(main.url)}>
-          <Photo src={main.img} alt={main.title} />
+          <Photo src={main.img} alt={main.title} data-parallax />
           <Tag name={LS.name} />
           <h3>{main.title}</h3>
           <span className="q-read">Đọc bài viết <ArrowR /></span>
@@ -48,7 +72,7 @@ function LoiSong() {
         <div className="q-ls-list stg">
           {side.map((p, i) => (
             <a key={p.slug} className="q-ls-item" {...link(p.url)} style={order(i)}>
-              <Photo src={LS_THUMBS[p.slug] || p.img} alt={p.title} />
+              <Photo src={p.img} alt={p.title} pos="35% 55%" />
               <span>
                 <Tag name={LS.name} />
                 <h3>{p.title}</h3>
@@ -75,7 +99,7 @@ function MonNgon() {
           {MN.groups.map((g, i) => {
             const p = g.posts[0];
             return (
-              <a key={p.slug} className="q-card" {...link(p.url)} style={order(i)}>
+              <a key={p.slug} className="q-card" {...link(p.url)} style={order(i)} data-tilt>
                 <Photo src={p.img} alt={p.title} />
                 <span className="q-card-tx">
                   <Tag name={g.name} />
@@ -96,7 +120,7 @@ function TraiNghiem() {
   const two = ["pho-nui-cung-nhung-mua-hoa", "trong-nang-mien-cao-mua-vang-da-den"].map(post);
   const Item = ({ p, cls }) => (
     <a className={`q-tn-item ${cls}`} {...link(p.url)}>
-      <Photo src={p.img} alt={p.title} />
+      <Photo src={p.img} alt={p.title} data-parallax={cls === "big" || undefined} />
       <Tag name={p.group.name} />
       <h3>{p.title}</h3>
     </a>
@@ -122,7 +146,10 @@ function About() {
   return (
     <Reveal as="section" className="q-wrap q-about-wrap">
       <div className="q-about">
-        <span className="q-about-logo"><img src={TS.logo} alt="Thái Sơn Foods" referrerPolicy="no-referrer" /></span>
+        <span className="q-about-mark">
+          <Ring text="THÁI SƠN FOODS • MÓN NGON QUÊ VIỆT • " size={210} className="q-about-ring" />
+          <span className="q-about-logo"><img src={TS.logo} alt="Thái Sơn Foods" referrerPolicy="no-referrer" /></span>
+        </span>
         <div>
           <p className="q-about-k">Về Thái Sơn Foods</p>
           <p className="q-about-q">Thái Sơn mong muốn chia sẻ những trải nghiệm và cùng bạn rong ruổi khắp các miền quê Việt Nam.</p>
