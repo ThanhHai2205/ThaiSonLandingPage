@@ -1,0 +1,24 @@
+/* Ảnh đồng lúa đầu trang: lệch trái để thấy nhiều ruộng, tránh logo góc phải */
+.collage .field img { object-position: 18% 62%; }
+
+/* Khung vòm đầu trang rộng và thấp hơn để thấy được nhiều ảnh Sữa Hạt Sen hơn;
+   hai ảnh nhỏ xuống dưới chân khung */
+.collage { height: 560px; }
+.collage .field { inset: 0 0 20% 0; border-radius: 50% 50% 22px 22px / 34% 34% 22px 22px; }
+.collage .side-a { width: 38%; height: 30%; top: auto; bottom: 0; left: 5%; right: auto; }
+.collage .side-b { width: 38%; height: 30%; bottom: 0; right: 5%; }
+@media (min-width: 1001px) {
+  .collage .field img { height: calc(100% + 40px); translate: 0 calc(var(--sy) * -.06px); }
+  .collage .side-a { translate: 0 calc(var(--sy) * -.1px); }
+  .collage .side-b { translate: 0 calc(var(--sy) * -.05px); }
+}
+@media (max-width: 1000px) {
+  .collage { height: 500px; }
+}
+@media (max-width: 760px) {
+  .collage { height: 330px; }
+  .collage .field { inset: 0 0 22% 0; border-radius: 50% 50% 16px 16px / 30% 30% 16px 16px; }
+  .collage .side-a, .collage .side-b { width: 42%; height: 32%; }
+  .collage .side-a { left: 4%; }
+  .collage .side-b { right: 4%; }
+}

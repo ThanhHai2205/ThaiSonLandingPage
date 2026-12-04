@@ -1,0 +1,66 @@
+/* =========================================================
+   Chữ theo thaisonfoods.vn: tiêu đề Helvetica Neue in hoa,
+   màu đỏ gạch; đoạn mô tả Open Sans
+   ========================================================= */
+section.block { padding: 80px 0; }
+
+/* Tiêu đề mục: nhãn đỏ chữ trắng + đường kẻ đỏ (giống block-title) */
+.shead { grid-template-columns: auto 1fr; gap: 18px; align-items: end; margin-bottom: 32px; }
+.shead .num { font-size: 56px; opacity: .55; }
+.shead > div { border-bottom: 2px solid var(--rust); }
+.shead h2 { font-family: var(--head); font-size: 15px; font-weight: 600; line-height: 17px; text-transform: uppercase; }
+.shead h2 a { display: inline-block; padding: 9px 16px 8px; background: var(--rust); color: #fff; border-radius: 6px 6px 0 0; background-image: none; }
+.shead h2 a:hover { color: #fff; background: var(--rust-2); }
+.shead p { font-size: 15px; line-height: 24px; color: var(--rust); padding-bottom: 10px; }
+
+/* Thanh menu */
+.menu > li > a { font-family: var(--head); font-size: 15px; font-weight: 700; text-transform: uppercase; color: var(--rust); }
+.menu > li > a:hover, .menu > li > a.active, .has-sub:hover > a { color: #7A2900; }
+.sub a, .leaf .nm { font-family: var(--head); font-size: 14px; font-weight: 600; text-transform: uppercase; }
+.shop-btn { font-family: var(--head); text-transform: uppercase; font-size: 14px; letter-spacing: .02em; }
+
+/* Đoạn giới thiệu đầu trang: Open Sans 16/28 màu đỏ gạch */
+.hero p.lead { font-size: 16px; line-height: 28px; color: var(--rust); }
+.jump a { font-family: var(--head); font-weight: 600; font-size: 14px; text-transform: uppercase; }
+
+/* Tab / miền / nhóm danh mục */
+.tabs button { font-family: var(--head); font-size: 15px; font-weight: 600; text-transform: uppercase; }
+.region strong { font-family: var(--head); font-size: 21px; font-weight: 700; line-height: 25px; text-transform: uppercase; }
+.region span { font-size: 14px; line-height: 22px; }
+.tn-group .lbl h3 { font-family: var(--head); font-size: 21px; font-weight: 700; line-height: 25px; text-transform: uppercase; color: var(--rust); }
+.tn-group .lbl h3 a:hover { color: #7A2900; }
+.tn-group .lbl p { font-size: 14px; line-height: 22px; }
+
+/* Tiêu đề bài viết: in hoa, 21px, đỏ gạch */
+.feat h3, .row h4, .dish h4, .postcard h4 { font-family: var(--head); font-weight: 400; text-transform: uppercase; color: var(--rust); }
+.feat h3 { font-size: 24px; line-height: 30px; margin: 6px 0 10px; }
+.row h4 { font-size: 17px; line-height: 22px; }
+.dish h4 { font-size: 19px; line-height: 24px; }
+.dish.big h4 { font-size: 21px; line-height: 25px; }
+.postcard h4 { font-size: 17px; line-height: 22px; }
+.feat:hover h3, .row:hover h4, .dish:hover h4, .postcard:hover h4 { color: #7A2900; }
+.feat p, .row p, .dish p, .postcard p { font-family: var(--sans); color: var(--muted); }
+.feat p { font-size: 15px; line-height: 24px; }
+.row p, .dish p { font-size: 14px; line-height: 22px; }
+.postcard p { font-size: 13px; line-height: 20px; }
+.feat .tag { font-family: var(--head); }
+.quote { font-family: var(--sans); font-size: 16px; line-height: 28px; color: var(--rust); }
+
+/* Banner Trải nghiệm + chân trang */
+.tn-banner h2 { font-family: var(--head); font-size: clamp(28px, 3.4vw, 42px); font-weight: 700; text-transform: uppercase; letter-spacing: .01em; }
+.tn-banner p { font-size: 16px; line-height: 28px; }
+.connect h2 { font-family: var(--head); font-size: 15px; font-weight: 600; line-height: 17px; text-transform: uppercase; display: inline-block; padding: 9px 16px 8px; background: var(--rust); color: #fff; border-radius: 6px; margin-bottom: 18px; }
+.connect p { font-size: 15px; line-height: 26px; }
+.drawer .bh span { font-family: var(--head); font-size: 17px; font-weight: 700; text-transform: uppercase; }
+
+/* Bố cục gọn hơn */
+.ls-panel { gap: 36px; }
+.row { grid-template-columns: 140px 1fr; padding: 14px 0; }
+.mn { grid-template-columns: 300px 1fr; gap: 40px; }
+.tn-banner { height: 380px; margin-bottom: 40px; }
+.tn-group { padding: 30px 0; grid-template-columns: 240px 1fr; }
+
+/* Món lẻ cuối cùng trải ngang cho cân lưới */
+.dish:not(.big):last-child:nth-child(even) { grid-column: span 2; flex-direction: row; }
+.dish:not(.big):last-child:nth-child(even) .ph { flex: 1; aspect-ratio: auto; min-height: 200px; }
+.dish:not(.big):last-child:nth-child(even) .tx { flex: 1.2; display: flex; flex-direction: column; justify-content: center; }

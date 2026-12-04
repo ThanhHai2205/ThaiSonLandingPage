@@ -1,0 +1,26 @@
+/* ---------- Món ngon quê Việt ---------- */
+#mon-ngon-que-viet { background: var(--paper-2); }
+.mn { display: grid; grid-template-columns: 320px 1fr; gap: 48px; }
+.regions { position: relative; padding-left: 34px; }
+.regions::before { content: ""; position: absolute; left: 11px; top: 16px; bottom: 16px; width: 2px; background: repeating-linear-gradient(var(--rust) 0 6px, transparent 6px 12px); opacity: .4; }
+.region { position: relative; display: block; width: 100%; text-align: left; background: none; border: 0; cursor: pointer; padding: 18px 20px; border-radius: var(--r); margin-bottom: 10px; transition: .3s; }
+.region::before { content: ""; position: absolute; left: -29px; top: 24px; width: 14px; height: 14px; border-radius: 50%; background: var(--paper-2); border: 2px solid var(--rust); transition: .3s; }
+.region strong { display: block; font-family: var(--serif); font-size: 28px; font-weight: 600; line-height: 1.2; }
+.region span { display: block; font-size: 14px; color: var(--muted); max-height: 0; overflow: hidden; transition: max-height .4s, margin .4s; }
+.region.on { background: var(--card); box-shadow: 0 20px 40px -28px rgba(60, 40, 20, .5); }
+.region.on::before { background: var(--rust); box-shadow: 0 0 0 6px rgba(165, 56, 0, .15); }
+.region.on strong { color: var(--rust); }
+.region.on span { max-height: 240px; margin-top: 8px; }
+.dishes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.dish { background: var(--card); border-radius: var(--r); overflow: hidden; display: flex; flex-direction: column; transition: transform .3s, box-shadow .3s; }
+.dish:hover { transform: translateY(-4px); box-shadow: 0 26px 50px -30px rgba(60, 40, 20, .55); }
+.dish .ph { aspect-ratio: 2 / 1; overflow: hidden; background: var(--paper); }
+.dish img { width: 100%; height: 100%; object-fit: cover; }
+.dish .tx { padding: 18px 20px 22px; }
+.dish h4 { font-family: var(--serif); font-size: 21px; font-weight: 600; line-height: 1.25; margin-bottom: 6px; }
+.dish:hover h4 { color: var(--rust); }
+.dish p { font-size: 14px; color: var(--muted); }
+.dish.big { grid-column: span 2; flex-direction: row; }
+.dish.big .ph { flex: 1.3; aspect-ratio: auto; min-height: 260px; }
+.dish.big .tx { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 28px 32px; }
+.dish.big h4 { font-size: 28px; }

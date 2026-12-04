@@ -65,7 +65,7 @@ function LoiSong() {
       />
       <div className="q-ls">
         <a className="q-ls-main" {...link(main.url)}>
-          <Photo src={main.img} alt={main.title} data-parallax />
+          <Photo src={main.img} alt={main.title} />
           <Tag name={LS.name} />
           <h3>{main.title}</h3>
           <span className="q-read">Đọc bài viết <ArrowR /></span>
@@ -73,7 +73,7 @@ function LoiSong() {
         <div className="q-ls-list stg">
           {side.map((p, i) => (
             <a key={p.slug} className="q-ls-item" {...link(p.url)} style={order(i)}>
-              <Photo src={p.img} alt={p.title} pos="35% 55%" />
+              <Photo src={p.img} alt={p.title} />
               <span>
                 <Tag name={LS.name} />
                 <h3>{p.title}</h3>
@@ -121,7 +121,7 @@ function TraiNghiem() {
   const two = ["pho-nui-cung-nhung-mua-hoa", "trong-nang-mien-cao-mua-vang-da-den"].map(post);
   const Item = ({ p, cls }) => (
     <a className={`q-tn-item ${cls}`} {...link(p.url)}>
-      <Photo src={p.img} alt={p.title} data-parallax={cls === "big" || undefined} />
+      <Photo src={p.img} alt={p.title} />
       <Tag name={p.group.name} />
       <h3>{p.title}</h3>
     </a>

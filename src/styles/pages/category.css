@@ -1,0 +1,46 @@
+/* =========================================================
+   Trang chuyên mục
+   ========================================================= */
+.cat { padding-top: 48px; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin: -8px 0 36px; }
+.chips a { font-family: var(--head); font-size: 14px; font-weight: 600; text-transform: uppercase; padding: 10px 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--rust); transition: background .3s, color .3s, border-color .3s, transform .3s var(--ease); }
+.chips a:hover { transform: translateY(-2px); border-color: var(--rust); }
+.chips a.on { background: var(--rust); border-color: var(--rust); color: #fff; }
+.cat-group { display: grid; grid-template-columns: minmax(0, 1fr); gap: 36px; padding: 40px 0; border-top: 1px solid var(--line); }
+.cat-group.with-prod { grid-template-columns: minmax(0, 1fr) 240px; }
+.cat-head h3 { font-family: var(--head); font-size: 24px; font-weight: 700; text-transform: uppercase; color: var(--rust); }
+.cat-head h3 a:hover { color: #7A2900; }
+.cat-head .quote { margin: 14px 0 0; max-width: 760px; }
+.cat-main { display: grid; gap: 24px; min-width: 0; }
+.cat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.cat-group:not(.with-prod) .cat-grid { grid-template-columns: repeat(3, 1fr); }
+.cat-side { position: relative; }
+.cat-side .side-prod { position: sticky; top: 100px; }
+
+@media (max-width: 1000px) {
+  .art-grid { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  .aside-in { position: static; }
+  .aside-list { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+  .aside-prod { max-width: 240px; }
+  .art-fig, .art-gallery { margin: 1.6em 0; }
+  .more-grid, .cat-group:not(.with-prod) .cat-grid { grid-template-columns: repeat(2, 1fr); }
+  .cat-group.with-prod { grid-template-columns: minmax(0, 1fr); }
+  .cat-side .side-prod { position: static; width: min(240px, 65%); margin: 0 auto; }
+}
+@media (max-width: 760px) {
+  .art { padding-top: 20px; }
+  .art-cover { border-radius: 16px; margin-top: 24px; aspect-ratio: 16 / 10; }
+  .art-grid { margin-top: 32px; }
+  .art-body { font-size: 16px; line-height: 1.85; }
+  .art-body p.first { font-size: 17px; }
+  .art-fig .zoom, .art-gallery .zoom { border-radius: 14px; }
+  .pn { grid-template-columns: 1fr; }
+  .pn-card .ph { width: 84px; }
+  .pn-card .nm { font-size: 14px; }
+  .more-grid, .cat-grid, .cat-group:not(.with-prod) .cat-grid { grid-template-columns: 1fr; }
+  .chips { gap: 8px; }
+  .chips a { padding: 8px 14px; font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .art-head, .art-cover, .art-body, .aside-in { animation: none; }
+}

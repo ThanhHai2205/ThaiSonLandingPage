@@ -1,0 +1,32 @@
+/* Điểm vào của toàn bộ CSS.
+   THỨ TỰ IMPORT QUYẾT ĐỊNH ĐỘ ƯU TIÊN — file sau ghi đè file trước, đừng sắp xếp lại. */
+
+/* Trang chủ */
+@import "./base/variables.css";
+@import "./base/global.css";
+@import "./layout/header.css";
+@import "./sections/hero.css";
+@import "./components/section-head.css";
+@import "./components/tabs.css";
+@import "./sections/loi-song.css";
+@import "./sections/mon-ngon.css";
+@import "./sections/trai-nghiem.css";
+@import "./layout/footer.css";
+@import "./utilities/reveal.css";
+@import "./motion/animations.css";
+@import "./components/category-menu.css";
+@import "./theme/brand.css";
+@import "./components/product-media.css";
+@import "./components/side-product.css";
+@import "./components/showcase.css";
+@import "./responsive/home.css";
+
+/* Trang riêng + tinh chỉnh */
+@import "./pages/article.css";
+@import "./pages/category.css";
+@import "./pages/article-content.css";
+@import "./overrides/media-frames.css";
+@import "./overrides/loi-song.css";
+@import "./overrides/trai-nghiem-stage.css";
+@import "./overrides/showcase.css";
+@import "./overrides/hero.css";

@@ -1,0 +1,26 @@
+/* Sản phẩm cạnh từng danh mục con */
+@keyframes popIn { from { opacity: 0; transform: translateY(18px) scale(.97); } to { opacity: 1; transform: none; } }
+.side-prod { display: block; position: relative; overflow: hidden; border-radius: 18px; background: var(--paper-2); box-shadow: 0 26px 46px -30px rgba(60, 40, 20, .6); transition: transform .5s var(--ease), box-shadow .5s var(--ease); }
+.side-prod img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s var(--ease), opacity .9s, filter .9s; }
+.side-prod::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .4); pointer-events: none; }
+a.side-prod:hover { transform: translateY(-4px); box-shadow: 0 34px 56px -30px rgba(60, 40, 20, .65); }
+a.side-prod:hover img { transform: scale(1.04); }
+.side-prod.logo { background: #fff; }
+.side-prod.logo img { object-fit: contain; padding: 14%; }
+.pop-in { animation: popIn .8s var(--ease) .15s backwards; }
+
+/* Lối sống: cột sản phẩm thứ ba */
+.ls-panel.with-aside { grid-template-columns: 1.1fr 240px 1fr; gap: 32px; }
+.ls-panel .aside { align-self: center; }
+.side .side-prod.wide { margin-bottom: 18px; }
+
+/* Món ngon: sản phẩm dưới danh sách miền, hoặc ngang dưới lưới món */
+.mn-left { display: flex; flex-direction: column; gap: 26px; }
+.mn-left .side-prod { width: calc(100% - 34px); margin-left: 34px; }
+.mn-right { min-width: 0; }
+.mn-right .side-prod.wide { margin-top: 24px; }
+
+/* Trải nghiệm: cột sản phẩm bên phải dãy ảnh */
+.tn-group.with-side { grid-template-columns: 220px minmax(0, 1fr) 190px; gap: 28px; align-items: start; }
+.tn-group.with-side .rail { grid-auto-columns: calc((100% - 20px) / 2.15); }
+.tn-side { margin-top: 6px; }
