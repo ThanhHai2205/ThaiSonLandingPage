@@ -1,0 +1,44 @@
+/* Ảnh động "Hương đồng gió nội" (MilkScene.jsx) */
+.milk { display: block; }
+.milk svg { display: block; width: 100%; height: auto; }
+/* multiply: nền trắng của phần này không che phần khác khi chúng nhích lại gần nhau */
+.mk { mix-blend-mode: multiply; opacity: 0; }
+.mk-shine { opacity: 0; }
+
+/* Lượt 1: lần lượt hiện ra */
+.milk.play .mk { animation: mk-pop .8s cubic-bezier(.3, 1.5, .5, 1) both; }
+.milk.play .mk-b1 { animation-delay: .35s; }
+.milk.play .mk-b2 { animation-delay: .5s; }
+.milk.play .mk-b3 { animation-delay: .65s; }
+.milk.play .mk-b4 { animation-delay: .8s; }
+.milk.play .mk-text { animation: mk-slide .9s ease-out .9s both; }
+.milk.play .mk-sack { animation: mk-rise .8s ease-out 1.1s both; }
+.milk.play .mk-tree { animation: mk-rise .8s ease-out 1.3s both; }
+.milk.play .mk-pond { animation: mk-rise .8s ease-out 1.1s both; }
+.milk-hatSen .mk-text { --from: 60px; } /* chữ nằm bên phải nên trượt vào từ phải */
+
+/* Lượt 2: lặp mãi — vòng tròn bồng bềnh, vệt sáng lướt qua chai, lúa, cây, đầm sen đung đưa */
+.milk.play .mk-main .mk-loop { animation: mk-float 4.8s ease-in-out .8s infinite; --y: -9px; --s: 1.012; }
+.milk.play .mk-b1 .mk-loop { animation: mk-float 2.6s ease-in-out 1.15s infinite; --y: -10px; --x: -4px; --s: 1.08; }
+.milk.play .mk-b2 .mk-loop { animation: mk-float 3.1s ease-in-out 1.3s infinite; --y: -12px; --x: 4px; --s: 1.07; }
+.milk.play .mk-b3 .mk-loop { animation: mk-float 3.6s ease-in-out 1.45s infinite; --y: -13px; --x: -4px; --s: 1.05; }
+.milk.play .mk-b4 .mk-loop { animation: mk-float 4.2s ease-in-out 1.6s infinite; --y: -13px; --x: 4px; --s: 1.04; }
+.milk.play .mk-sack .mk-loop { animation: mk-sway 3.4s ease-in-out 1.9s infinite; }
+.milk.play .mk-tree .mk-loop { animation: mk-wind 3s ease-in-out 2.1s infinite; }
+.milk.play .mk-pond .mk-loop { animation: mk-bob 3.6s ease-in-out 1.9s infinite; }
+.milk.play .mk-shine { animation: mk-shine 4.5s ease-in-out 1.6s infinite; }
+
+@keyframes mk-pop { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: none; } }
+@keyframes mk-slide { from { opacity: 0; transform: translateX(var(--from, -60px)); } to { opacity: 1; transform: none; } }
+@keyframes mk-rise { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: none; } }
+@keyframes mk-float { 0%, 100% { transform: none; } 50% { transform: translate(var(--x, 0px), var(--y)) scale(var(--s)); } }
+@keyframes mk-sway { 0%, 50%, 100% { transform: none; } 25% { transform: rotate(-3.5deg); } 75% { transform: rotate(3.5deg); } }
+@keyframes mk-wind { 0%, 100% { transform: none; } 50% { transform: skewX(-5deg); } }
+@keyframes mk-bob { 0%, 50%, 100% { transform: none; } 25% { transform: translateY(-8px) rotate(-2deg); } 75% { transform: translateY(-5px) rotate(2deg); } }
+@keyframes mk-shine { 0% { opacity: 1; transform: translateX(0); } 45%, 100% { opacity: 1; transform: translateX(720px); } }
+
+/* Máy đã tắt hiệu ứng chuyển động (trợ năng): hiện ảnh đứng yên */
+@media (prefers-reduced-motion: reduce) {
+  .mk { opacity: 1; }
+  .milk.play .mk, .milk.play .mk-loop, .milk.play .mk-shine { animation: none; }
+}

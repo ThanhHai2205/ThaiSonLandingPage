@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import TS, { findPost } from "../data.js";
 import { BlockTitle, Pic, Post, Posts, Slider, UP, allPosts, ext, groupPosts, section, sectionPosts } from "./parts.jsx";
+import MilkScene from "./MilkScene.jsx";
 import xanhLotusMilk from "../assets/images/xanh-lotus-milk.png";
 /* Ảnh slider trang chủ: bản nhẹ của anh01, anh02, anh3, anh4 trong src/assets/HomePage */
 import slide1 from "../assets/HomePage/web/slide-1.jpg";
@@ -124,21 +125,22 @@ function LoiSong() {
   const id = "loi-song";
   return (
     <>
-      <Slider slides={TS.products[id].slides.map((s) => ({ ...s, title: s.alt }))} w={1620} h={800} className="full" />
       <W>
         <S32 />
-        <Group sid={id} i={0} pager={false} side={<Side src="2026/02/hinh-website-doc-sgl-2026.jpg" pos="50% 0" />} />
+        <Slider slides={TS.products[id].slides.map((s) => ({ ...s, title: s.alt }))} w={1620} h={800} className="boxed" />
+        <S32 />
+        <Group sid={id} i={0} pager={false} side={<MilkScene name="gaoLut" className="side blk" />} />
         <S32 />
       </W>
-      <Bleed src="revslider/mon-ngon-que-viet-slider2/Nha-dam-mu-trom-thai-son-01.jpg" />
+      <W><Bleed src="revslider/mon-ngon-que-viet-slider2/Nha-dam-mu-trom-thai-son-01.jpg" /></W>
       <div className="tall3">
         {["2026/03/sb-625x958-1.png", "2026/03/sgl-625x958-1.png", "2026/03/shs-625x958-1.png"].map((s) => <Pic key={s} src={UP + s} w={329} h={460} />)}
       </div>
       <W>
-        <Group sid={id} i={1} side={<Side src="2026/02/hinh-website-doc-shs-2026.jpg" />} />
+        <Group sid={id} i={1} side={<MilkScene name="hatSen" className="side blk" />} />
         <S32 />
       </W>
-      <Bleed src="2026/03/shs-1.png" />
+      <W><Bleed src="2026/03/shs-1.png" /></W>
       <W>
         <S32 />
         <Slider slides={[{ img: UP + "2021/02/net-dan-da.png", title: "Nét dân dã" }]} w={1000} h={346} className="boxed capped" />
@@ -149,7 +151,7 @@ function LoiSong() {
         <a className="img-link" href="https://trasuaciao.vn/" {...ext}><img src={UP + "2026/06/ciao-2286x1000-1.png"} alt="Trà sữa Ciao" width="1068" height="467" style={{ aspectRatio: "1068 / 467" }} /></a>
         <S32 />
       </W>
-      <Bleed src="2026/07/1920x909-TRANG-CHU-TSG-1.png" />
+      <W><Bleed src="2026/07/1920x909-TRANG-CHU-TSG-1.png" /></W>
       <S32 />
     </>
   );
