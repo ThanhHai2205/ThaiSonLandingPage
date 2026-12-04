@@ -1,0 +1,4206 @@
+{
+  "am-no-nhung-hat-ngoc-troi": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "ĐẬM ĐÀ VỊ MẮM QUÊ HƯƠNG",
+      "url": "#/bai/nho-huong-mam-nhi-da-long-bang-khuang"
+    },
+    "next": {
+      "title": "NIỀM VUI NGÀY MÙA",
+      "url": "#/bai/niem-vui-ngay-mua"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "soi-nho-soi-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Soi-Nho-Soi-Thuong-02-1-324x160.jpg"
+      },
+      {
+        "slug": "rong-choi-tren-dat-bac",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/06/Sua-Bap-Thai-Son-Rong-Choi-Tren-Dat-Bac-01-324x160.jpg"
+      },
+      {
+        "slug": "ngot-bui-nhu-tinh-me",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Nha-Dam-Thai-Son-Ngot-Bui-Nhu-Tinh-Me-01-2-324x160.jpg"
+      }
+    ]
+  },
+  "am-thuc-xu-hue": {
+    "categories": [
+      {
+        "title": "MIỀN TRUNG",
+        "url": "#/chuyen-muc/mon-ngon-que-viet/mien-trung"
+      }
+    ],
+    "previous": {
+      "title": "MÓN NGON XỨ QUẢNG",
+      "url": "#/bai/mon-ngon-xu-quang"
+    },
+    "next": {
+      "title": "HƯƠNG TẾT MIỀN THƯƠNG",
+      "url": "#/bai/huong-tet-mien-thuong"
+    },
+    "side": [
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-tet-mien-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/01/Mon-Ngon-Que-Viet-–-Huong-Tet-Mien-Thuong-01-696x344.jpg"
+      },
+      {
+        "slug": "mon-ngon-xu-quang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/02/Mon-Ngon-Que-Viet-Mon-Ngon-Xu-Quang-01-696x344.jpg"
+      },
+      {
+        "slug": "soi-nho-soi-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Soi-Nho-Soi-Thuong-02-1-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2020/10/Nha-Dam-Thai-Son-Am-Thuc-Xu-Hue-02.png",
+      "https://thaisonfoods.vn/wp-content/uploads/2021/12/Nha-Dam-Thai-Son-–-Am-Thuc-Xu-Hue-03-1024x768.png"
+    ],
+    "recommended": [
+      {
+        "slug": "doi-dua-trong-van-hoa-am-thuc-viet",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/04/Sua-Bap-Thai-Son-–-Doi-Dua-Trong-Van-Hoa-Am-Thuc-Viet-01-2-1-324x160.jpg"
+      },
+      {
+        "slug": "soi-bun-ngon-tham-tinh-que-viet",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/04/Sua-Bap-Thai-Son-Soi-Bun-Ngon-Tham-Tinh-Que-Viet-01-324x160.jpg"
+      },
+      {
+        "slug": "ru-nhau-di-cau-tom",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/1-XH-Ru-Nhau-Di-Cau-Tom-1-A--324x160.jpg"
+      }
+    ]
+  },
+  "banh-mi-sai-gon": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "HẠT NẾP DẺO THƠM",
+      "url": "#/bai/hat-nep-deo-thom"
+    },
+    "next": {
+      "title": "HẠT MUỐI HUYỀN THOẠI",
+      "url": "#/bai/hat-muoi-huyen-thoai"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2019/06/Nha-Dam-Thai-Son-Banh-Mi-Sai-Gon-02-1024x769.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "xuan-ve-mien-son-cuoc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/01/Sua-Bap-Nep-Thai-Son-Xuan-Ve-Tren-Mien-Son-Cuoc-01-324x160.jpg"
+      },
+      {
+        "slug": "net-duyen-tham-kin",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/12/Sua-Bap-Thai-Son-–-Net-Duyen-Tham-Kin-01a-324x160.jpg"
+      },
+      {
+        "slug": "hat-nep-deo-thom",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Bia-web-1600x800-8-324x160.png"
+      }
+    ]
+  },
+  "bong-co-ngu-sac-don-xuan-sang": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "TRỞ VỀ VỚI GIÁ TRỊ THUẦN KHIẾT",
+      "url": "#/bai/tro-ve-voi-gia-tri-thuan-khiet"
+    },
+    "next": {
+      "title": "NỒNG NÀN HƯƠNG NẮNG PHƯƠNG NAM",
+      "url": "#/bai/nong-nan-huong-nang-phuong-nam"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2019/06/Sua-Bap-Thai-Son-–-Bong-Co-Ngu-Sac-Don-Xuan-Sang-02-1024x683.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-324x160.jpg"
+      },
+      {
+        "slug": "rong-choi-tren-dat-bac",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/06/Sua-Bap-Thai-Son-Rong-Choi-Tren-Dat-Bac-01-324x160.jpg"
+      },
+      {
+        "slug": "tu-vung-chiem-trung-ngay-xua",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Thai-Son_Tu-Vung-Chiem-Trung-Ngay-Xua_01-324x160.jpg"
+      }
+    ]
+  },
+  "bun-cha-ca-quy-nhon": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "HƯƠNG VỊ NGÀY XUÂN ĐẤT PHƯƠNG NAM",
+      "url": "#/bai/huong-vi-ngay-xuan-dat-phuong-nam"
+    },
+    "next": {
+      "title": "LIỆU AI ĐÓ CÓ THỂ CẦM LÒNG?",
+      "url": "#/bai/lieu-ai-do-co-cam-long"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-tet-mien-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/01/Mon-Ngon-Que-Viet-–-Huong-Tet-Mien-Thuong-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-02-1024x657.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-03-1024x768.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-324x160.jpg"
+      },
+      {
+        "slug": "mon-ngon-tu-sen-tinh-hoa-cua-am-thuc-viet",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/07/Nha-Dam-Mu-Trom-Thai-Son-Ngat-Huong-Am-Thuc-Tu-Sen-01-324x160.jpg"
+      },
+      {
+        "slug": "huong-sac-que-nha",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/Bia-web-1600x800-6-324x160.png"
+      }
+    ]
+  },
+  "chu-du-dinh-chieu-lau-thi": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "RONG CHƠI TRÊN ĐẤT BẮC",
+      "url": "#/bai/rong-choi-tren-dat-bac"
+    },
+    "next": {
+      "title": "NƠI ĐẤT NỞ THÀNH HOA",
+      "url": "#/bai/noi-dat-no-thanh-hoa"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "nem-qua-bien-khoi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Nha-Dam-Mu-Trom-Thai-Son-Nem-Qua-Bien-Khoi-01-324x160.jpg"
+      },
+      {
+        "slug": "am-thuc-xu-hue",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1-324x160.png"
+      },
+      {
+        "slug": "dac-san-ben-dong-sa-giang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/07/Mon-Ngon-Que-Viet-Dac-San-Ben-Dong-Sa-Giang-01-1-324x160.jpg"
+      }
+    ]
+  },
+  "cung-co-hoa-thay-mau-ao-moi": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "NGỌT NGÀO NHƯ LÒNG MẸ THIÊN NHIÊN",
+      "url": "#/bai/ngot-ngao-nhu-long-me-thien-nhien"
+    },
+    "next": {
+      "title": "NGỌT LẮM TÌNH QUÊ",
+      "url": "#/bai/ngot-lam-tinh-que"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "ngot-ngao-nhu-long-me-thien-nhien",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/01/08-696x344.png"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-1-1024x684.png",
+      "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-3.png"
+    ],
+    "recommended": [
+      {
+        "slug": "mon-ngon-tu-sen-tinh-hoa-cua-am-thuc-viet",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/07/Nha-Dam-Mu-Trom-Thai-Son-Ngat-Huong-Am-Thuc-Tu-Sen-01-324x160.jpg"
+      },
+      {
+        "slug": "nem-qua-bien-khoi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Nha-Dam-Mu-Trom-Thai-Son-Nem-Qua-Bien-Khoi-01-324x160.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-324x160.jpg"
+      }
+    ]
+  },
+  "dac-sac-am-thuc-chay": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "SẮC XUÂN TƯƠI THẮM BA MIỀN",
+      "url": "#/bai/sac-xuan-tuoi-tham-3-mien"
+    },
+    "next": {
+      "title": "NGỌT NGÀO CÂY TRÁI MIỀN TÂY",
+      "url": "#/bai/ngot-ngao-cay-trai-mien-tay"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2020/04/Mon-Ngon-Que-Viet-–-Dac-Sac-Am-Thuc-Chay-03-1024x549.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2020/04/Mon-Ngon-Que-Viet-–-Dac-Sac-Am-Thuc-Chay-02-1024x682.png"
+    ],
+    "recommended": [
+      {
+        "slug": "thom-ngat-huong-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/Nha-Dam-Thai-Son-Thom-Ngat-Huong-Que-01-324x160.jpg"
+      },
+      {
+        "slug": "hat-gao-lang-ta",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/12/Sua-Gao-Lut-Mekong-Xanh-Hat-Gao-Lang-Ta-04-1-324x160.jpg"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-324x160.png"
+      }
+    ]
+  },
+  "dac-san-ben-dong-sa-giang": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "NGÁT HƯƠNG ẨM THỰC TỪ SEN",
+      "url": "#/bai/mon-ngon-tu-sen-tinh-hoa-cua-am-thuc-viet"
+    },
+    "next": {
+      "title": "ĐỘC ĐÁO ĐẶC SẢN VÙNG TÂY NGUYÊN",
+      "url": "#/bai/doc-dao-dac-san-vung-tay-nguyen"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Dac-San-Ben-Dong-Sa-Giang-02-1024x735.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Dac-San-Ben-Dong-Sa-Giang-03-1024x643.png"
+    ],
+    "recommended": [
+      {
+        "slug": "len-non-thu-thach-suc-minh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/08/Sua-Bap-Thai-Son-Len-Non-Thu-Thach-Suc-Minh-01-1-324x160.jpg"
+      },
+      {
+        "slug": "mot-lang-nghe-dep-nhu-co-tich",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Mot-Lang-Nghe-Dep-Nhu-Co-Tich-002-324x160.jpg"
+      },
+      {
+        "slug": "gia-vi-tram-mien",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/05/Nha-Dam-Thai-Son-Gia-Vi-Tram-Mien-01-1-324x160.jpg"
+      }
+    ]
+  },
+  "dem-hoi-trang-ram": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "LÊN NON THỬ THÁCH SỨC MÌNH",
+      "url": "#/bai/len-non-thu-thach-suc-minh"
+    },
+    "next": {
+      "title": "NƠI KHỞI LÊN CƠN GIÓ TÌNH THƯƠNG",
+      "url": "#/bai/noi-khoi-len-con-gio-tinh-thuong"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2020/10/Sua-Bap-Thai-Son-–-Dem-Hoi-Trang-Ram-03-1024x681.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2019/09/Mon-Ngon-Que-Viet-Vui-Hoi-Trang-Ram-02-1024x506.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "soi-bun-ngon-tham-tinh-que-viet",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/04/Sua-Bap-Thai-Son-Soi-Bun-Ngon-Tham-Tinh-Que-Viet-01-324x160.jpg"
+      },
+      {
+        "slug": "bong-co-ngu-sac-don-xuan-sang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/02/Sua-Bap-Thai-Son-–-Bong-Co-Ngu-Sac-Don-Xuan-Sang-01-1-324x160.jpg"
+      },
+      {
+        "slug": "duyen-dang-nhung-vat-ao-xua",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/10/Nha-Dam-Thai-Son-Duyen-Dang-Nhung-Vat-Ao-Xua-01-324x160.jpg"
+      }
+    ]
+  },
+  "doc-dao-dac-san-vung-tay-nguyen": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "ĐẶC SẢN BÊN DÒNG SA GIANG",
+      "url": "#/bai/dac-san-ben-dong-sa-giang"
+    },
+    "next": {
+      "title": "HƯƠNG VỊ NGÀY XUÂN ĐẤT PHƯƠNG NAM",
+      "url": "#/bai/huong-vi-ngay-xuan-dat-phuong-nam"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "dac-san-ben-dong-sa-giang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/07/Mon-Ngon-Que-Viet-Dac-San-Ben-Dong-Sa-Giang-01-1-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2020/10/Nha-Dam-Thai-Son-Doc-Dao-Dac-San-Vung-Tay-Nguyen-02-1-1024x768.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-03-1-1024x768.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-324x160.jpg"
+      },
+      {
+        "slug": "xuan-doan-vien-tet-sum-vay",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/01/Mon-Ngon-Que-Viet-–-Xuan-Doan-Vien-Tet-Sum-Vay-324x160.jpg"
+      },
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-324x160.png"
+      }
+    ]
+  },
+  "doi-dep-tuoi-duoi-nang-thu-vang": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "DUYÊN DÁNG NHỮNG VẠT ÁO XƯA",
+      "url": "#/bai/duyen-dang-nhung-vat-ao-xua"
+    },
+    "next": {
+      "title": "NÀO CÙNG LÊN ĐƯỜNG",
+      "url": "#/bai/nao-cung-len-duong"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "duyen-dang-nhung-vat-ao-xua",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/10/Nha-Dam-Thai-Son-Duyen-Dang-Nhung-Vat-Ao-Xua-01-324x160.jpg"
+      },
+      {
+        "slug": "dac-sac-am-thuc-chay",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/04/Mon-Ngon-Que-Viet-–-Dac-Sac-Am-Thuc-Chay-01-324x160.png"
+      },
+      {
+        "slug": "tim-vui-mot-chon-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/07/Sua-Bap-Nep-Thai-Son-Tim-Vui-Mot-Chon-Que-01-324x160.jpg"
+      }
+    ]
+  },
+  "doi-dua-trong-van-hoa-am-thuc-viet": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "NÀO CÙNG LÊN ĐƯỜNG",
+      "url": "#/bai/nao-cung-len-duong"
+    },
+    "next": {
+      "title": "VỀ MIỀN ĐẤT VÕ, TRỜI VĂN",
+      "url": "#/bai/ve-mien-dat-vo-troi-van"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "soi-nho-soi-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Soi-Nho-Soi-Thuong-02-1-324x160.jpg"
+      },
+      {
+        "slug": "vi-ngon-thanh-mat-tu-thien-nhien",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/04/nha-dam-thanh-mat-giai-nhiet-ngay-he-tot-cho-suc-khoe-1-324x160.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-324x160.png"
+      }
+    ]
+  },
+  "duyen-dang-nhung-vat-ao-xua": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "LÀM NÊN TIẾNG VỌNG NGHÌN XƯA",
+      "url": "#/bai/lam-nen-tieng-vong-nghin-xua"
+    },
+    "next": {
+      "title": "ĐỜI ĐẸP TƯƠI DƯỚI NẮNG THU VÀNG",
+      "url": "#/bai/doi-dep-tuoi-duoi-nang-thu-vang"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2019/07/Mon-Ngon-Que-Viet-–-Duyen-Dang-Nhung-Vat-Ao-Xua-01-1024x690.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2020/10/Sua-Bap-Thai-Son-–-Duyen-Dang-Nhung-Vat-Ao-Xua-02-1920x1282-2-1024x684.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-324x160.png"
+      },
+      {
+        "slug": "banh-mi-sai-gon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Nha-Dam-Thai-Son-Banh-Mi-Sai-Gon-01-324x160.jpg"
+      },
+      {
+        "slug": "huong-tet-mien-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/01/Mon-Ngon-Que-Viet-–-Huong-Tet-Mien-Thuong-01-324x160.jpg"
+      }
+    ]
+  },
+  "gia-vi-tram-mien": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "NGHỆ NHÂN PHƯỜNG ĐÚC",
+      "url": "#/bai/nghe-nhan-phuong-duc"
+    },
+    "next": {
+      "title": "THƠM NGÁT HƯƠNG QUÊ",
+      "url": "#/bai/thom-ngat-huong-que"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "rong-choi-tren-dat-bac",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/06/Sua-Bap-Thai-Son-Rong-Choi-Tren-Dat-Bac-01-324x160.jpg"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-324x160.png"
+      },
+      {
+        "slug": "banh-mi-sai-gon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Nha-Dam-Thai-Son-Banh-Mi-Sai-Gon-01-324x160.jpg"
+      }
+    ]
+  },
+  "goc-am-trong-nha": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": null,
+    "next": {
+      "title": "THỬ THÁCH TRÊN XỨ NGÀN HOA",
+      "url": "#/bai/thu-thach-tren-xu-ngan-hoa"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "huong-thanh-cho-ngay-them-mat",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/Sua-Bap-Nep-Thai-Son_Huong-Thanh-Cho-Ngay-Them-Mat_01-4-324x160.jpg"
+      },
+      {
+        "slug": "rau-rung-ve-pho",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/Nha-Dam-Mu-Trom-Thai-Son_Rau-Rung-Ve-Pho_01-324x160.jpg"
+      },
+      {
+        "slug": "nho-huong-mam-nhi-da-long-bang-khuang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/04/Sua-Bap-Nep-Thai-Son-Huong-Mam-Nhi-Da-Long-Bang-Khuan-02-324x160.jpg"
+      }
+    ]
+  },
+  "hat-gao-lang-ta": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "XANH LŨY TRE LÀNG",
+      "url": "#/bai/xanh-luy-tre-lang"
+    },
+    "next": {
+      "title": "HƯƠNG SEN ĐẤT VIỆT",
+      "url": "#/bai/huong-sen-dat-viet"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2019/12/Sua-Gao-Lut-Mekong-Xanh-Hat-Gao-Lang-Ta-01-1024x576.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2019/12/Sua-Gao-Lut-Mekong-Xanh-Hat-Gao-Lang-Ta-02-1024x682.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "soi-nho-soi-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Soi-Nho-Soi-Thuong-02-1-324x160.jpg"
+      },
+      {
+        "slug": "huong-sen-dong-thap",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Nha-Dam-Mu-Trom-Thai-Son_Huong-Sen-Dong-Thap_01-324x160.jpg"
+      },
+      {
+        "slug": "nghe-nhan-phuong-duc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Thai-Son-Nghe-Nhan-Phuong-Duc-03-324x160.jpg"
+      }
+    ]
+  },
+  "hat-muoi-huyen-thoai": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "BÁNH MÌ SÀI GÒN",
+      "url": "#/bai/banh-mi-sai-gon"
+    },
+    "next": {
+      "title": "NGỌT BÙI NHƯ TÌNH MẸ",
+      "url": "#/bai/ngot-bui-nhu-tinh-me"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "huong-xua-ngay-cu",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/01/Sua-Bap-Nep-Thai-Son-Huong-Xua-Ngay-Cu-01-324x160.jpg"
+      },
+      {
+        "slug": "dac-san-ben-dong-sa-giang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/07/Mon-Ngon-Que-Viet-Dac-San-Ben-Dong-Sa-Giang-01-1-324x160.jpg"
+      },
+      {
+        "slug": "vi-dang-thanh-tao",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/07/Nha-Dam-Mu-Trom-Thai-Son-Vi-Dang-Thanh-Tao_02-1-324x160.jpg"
+      }
+    ]
+  },
+  "hat-nep-deo-thom": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "HƯƠNG SẮC CỐ ĐÔ",
+      "url": "#/bai/huong-sac-co-do"
+    },
+    "next": {
+      "title": "BÁNH MÌ SÀI GÒN",
+      "url": "#/bai/banh-mi-sai-gon"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-324x160.jpg"
+      },
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-324x160.jpg"
+      },
+      {
+        "slug": "mon-ngon-tu-sen-tinh-hoa-cua-am-thuc-viet",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/07/Nha-Dam-Mu-Trom-Thai-Son-Ngat-Huong-Am-Thuc-Tu-Sen-01-324x160.jpg"
+      }
+    ]
+  },
+  "huong-que-vuong-van-niu-chan-ai": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "NGON MÃI MÓN QUÀ QUÊ",
+      "url": "#/bai/ngon-mai-mon-qua-que"
+    },
+    "next": null,
+    "side": [
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      },
+      {
+        "slug": "ngot-ngao-nhu-long-me-thien-nhien",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/01/08-696x344.png"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-2-1024x512.png"
+    ],
+    "recommended": [
+      {
+        "slug": "huong-xua-ngay-cu",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/01/Sua-Bap-Nep-Thai-Son-Huong-Xua-Ngay-Cu-01-324x160.jpg"
+      },
+      {
+        "slug": "doi-dep-tuoi-duoi-nang-thu-vang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/10/Nha-Dam-Thai-Son-–-Doi-Dep-Tuoi-Duoi-Nang-Thu-Vang_01-324x160.jpg"
+      },
+      {
+        "slug": "ngot-bui-nhu-tinh-me",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Nha-Dam-Thai-Son-Ngot-Bui-Nhu-Tinh-Me-01-2-324x160.jpg"
+      }
+    ]
+  },
+  "huong-sac-co-do": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": null,
+    "next": {
+      "title": "HẠT NẾP DẺO THƠM",
+      "url": "#/bai/hat-nep-deo-thom"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "lam-nen-tieng-vong-nghin-xua",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/09/Nha-Dam-Mu-Trom-Thai-Son-Lam-Nen-Tieng-Vong-Ngan-Xua-01-324x160.jpg"
+      },
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-324x160.png"
+      },
+      {
+        "slug": "mot-lang-nghe-dep-nhu-co-tich",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Mot-Lang-Nghe-Dep-Nhu-Co-Tich-002-324x160.jpg"
+      }
+    ]
+  },
+  "huong-sac-que-nha": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "NHỚ LẮM SẤU ƠI",
+      "url": "#/bai/nho-lam-sau-oi"
+    },
+    "next": {
+      "title": "RỦ NHAU ĐI CÂU TÔM",
+      "url": "#/bai/ru-nhau-di-cau-tom"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "am-thuc-xu-hue",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1-324x160.png"
+      },
+      {
+        "slug": "net-duyen-tham-kin",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/12/Sua-Bap-Thai-Son-–-Net-Duyen-Tham-Kin-01a-324x160.jpg"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-324x160.jpg"
+      }
+    ]
+  },
+  "huong-sen-dat-viet": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "HẠT GẠO LÀNG TA",
+      "url": "#/bai/hat-gao-lang-ta"
+    },
+    "next": {
+      "title": "SẮC XUÂN TƯƠI THẮM BA MIỀN",
+      "url": "#/bai/sac-xuan-tuoi-tham-3-mien"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2019/12/Mon-Ngon-Que-Viet-Huong-Sen-Dat-Viet-01-1024x678.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2019/12/Mon-Ngon-Que-Viet-Huong-Sen-Dat-Viet-03-1024x683.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "thom-ngat-huong-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/Nha-Dam-Thai-Son-Thom-Ngat-Huong-Que-01-324x160.jpg"
+      },
+      {
+        "slug": "noi-khoi-len-con-gio-tinh-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/12/Nha-Dam-Thai-Son-–-Noi-Khoi-Len-Ngon-Gio-Tinh-Thuong-01-324x160.jpg"
+      },
+      {
+        "slug": "ru-nhau-di-cau-tom",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/1-XH-Ru-Nhau-Di-Cau-Tom-1-A--324x160.jpg"
+      }
+    ]
+  },
+  "huong-sen-dong-thap": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "MỘT LÀNG NGHỀ ĐẸP NHƯ CỔ TÍCH",
+      "url": "#/bai/mot-lang-nghe-dep-nhu-co-tich"
+    },
+    "next": {
+      "title": "TỪ VÙNG CHIÊM TRŨNG NGÀY XƯA",
+      "url": "#/bai/tu-vung-chiem-trung-ngay-xua"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "dac-sac-am-thuc-chay",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/04/Mon-Ngon-Que-Viet-–-Dac-Sac-Am-Thuc-Chay-01-324x160.png"
+      },
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-324x160.jpg"
+      },
+      {
+        "slug": "doi-dep-tuoi-duoi-nang-thu-vang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/10/Nha-Dam-Thai-Son-–-Doi-Dep-Tuoi-Duoi-Nang-Thu-Vang_01-324x160.jpg"
+      }
+    ]
+  },
+  "huong-tet-mien-thuong": {
+    "categories": [
+      {
+        "title": "MIỀN TRUNG",
+        "url": "#/chuyen-muc/mon-ngon-que-viet/mien-trung"
+      }
+    ],
+    "previous": {
+      "title": "ẨM THỰC XỨ HUẾ",
+      "url": "#/bai/am-thuc-xu-hue"
+    },
+    "next": {
+      "title": "BÚN CHẢ CÁ QUY NHƠN",
+      "url": "#/bai/bun-cha-ca-quy-nhon"
+    },
+    "side": [
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "am-thuc-xu-hue",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1-696x344.png"
+      },
+      {
+        "slug": "mon-ngon-xu-quang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/02/Mon-Ngon-Que-Viet-Mon-Ngon-Xu-Quang-01-696x344.jpg"
+      },
+      {
+        "slug": "soi-nho-soi-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Soi-Nho-Soi-Thuong-02-1-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2020/01/Mon-Ngon-Que-Viet-–-Huong-Tet-Mien-Thuong-02-1024x593.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2020/01/Mon-Ngon-Que-Viet-–-Huong-Tet-Mien-Thuong-03-1024x634.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "mon-ngon-xu-quang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/02/Mon-Ngon-Que-Viet-Mon-Ngon-Xu-Quang-01-324x160.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-324x160.jpg"
+      },
+      {
+        "slug": "mon-ngon-tu-sen-tinh-hoa-cua-am-thuc-viet",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/07/Nha-Dam-Mu-Trom-Thai-Son-Ngat-Huong-Am-Thuc-Tu-Sen-01-324x160.jpg"
+      }
+    ]
+  },
+  "huong-thanh-cho-ngay-them-mat": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "THƯƠNG NHỚ MIỀN TÂY",
+      "url": "#/bai/thuong-nho-mien-tay"
+    },
+    "next": {
+      "title": "VỊ ĐẮNG THANH TAO",
+      "url": "#/bai/vi-dang-thanh-tao"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "bong-co-ngu-sac-don-xuan-sang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/02/Sua-Bap-Thai-Son-–-Bong-Co-Ngu-Sac-Don-Xuan-Sang-01-1-324x160.jpg"
+      },
+      {
+        "slug": "vi-chua-thanh-mat-cho-ngay-vui",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/12/Sua-Bap-Nep-Thai-Son-Vi-Chua-Thanh-Mat-Cho-Ngay-Vui-02-324x160.jpg"
+      },
+      {
+        "slug": "am-thuc-xu-hue",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1-324x160.png"
+      }
+    ]
+  },
+  "huong-vi-ngay-xuan-dat-phuong-nam": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "ĐỘC ĐÁO ĐẶC SẢN VÙNG TÂY NGUYÊN",
+      "url": "#/bai/doc-dao-dac-san-vung-tay-nguyen"
+    },
+    "next": {
+      "title": "BÚN CHẢ CÁ QUY NHƠN",
+      "url": "#/bai/bun-cha-ca-quy-nhon"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      },
+      {
+        "slug": "dac-san-ben-dong-sa-giang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/07/Mon-Ngon-Que-Viet-Dac-San-Ben-Dong-Sa-Giang-01-1-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-02-1024x682.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2021/02/Mon-Ngon-Que-Viet-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-03-1024x682.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "mon-ngon-xu-quang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/02/Mon-Ngon-Que-Viet-Mon-Ngon-Xu-Quang-01-324x160.jpg"
+      },
+      {
+        "slug": "hat-gao-lang-ta",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/12/Sua-Gao-Lut-Mekong-Xanh-Hat-Gao-Lang-Ta-04-1-324x160.jpg"
+      },
+      {
+        "slug": "rau-rung-ve-pho",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/Nha-Dam-Mu-Trom-Thai-Son_Rau-Rung-Ve-Pho_01-324x160.jpg"
+      }
+    ]
+  },
+  "huong-xua-ngay-cu": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "RA ĐI MUÔN NẺO ĐÓN XUÂN VỀ",
+      "url": "#/bai/ra-di-muon-neo-don-xuan-ve"
+    },
+    "next": {
+      "title": "TRỞ VỀ VỚI GIÁ TRỊ THUẦN KHIẾT",
+      "url": "#/bai/tro-ve-voi-gia-tri-thuan-khiet"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "mot-lang-nghe-dep-nhu-co-tich",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Mot-Lang-Nghe-Dep-Nhu-Co-Tich-002-324x160.jpg"
+      },
+      {
+        "slug": "duyen-dang-nhung-vat-ao-xua",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/10/Nha-Dam-Thai-Son-Duyen-Dang-Nhung-Vat-Ao-Xua-01-324x160.jpg"
+      },
+      {
+        "slug": "am-thuc-xu-hue",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1-324x160.png"
+      }
+    ]
+  },
+  "lam-nen-tieng-vong-nghin-xua": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "NHANH TAY THƯỞNG THỨC LỘC TRỜI",
+      "url": "#/bai/nhanh-tay-thuong-thuc-loc-troi"
+    },
+    "next": {
+      "title": "DUYÊN DÁNG NHỮNG VẠT ÁO XƯA",
+      "url": "#/bai/duyen-dang-nhung-vat-ao-xua"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "mon-an-huyen-thoai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/10/Sua-Bap-Thai-Son_Mon-Ngon-Que-Viet_01-2-324x160.jpg"
+      },
+      {
+        "slug": "goc-am-trong-nha",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/02/P-124-a-324x160.jpg"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-324x160.png"
+      }
+    ]
+  },
+  "len-non-thu-thach-suc-minh": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "NƠI ĐẤT NỞ THÀNH HOA",
+      "url": "#/bai/noi-dat-no-thanh-hoa"
+    },
+    "next": {
+      "title": "ĐÊM HỘI TRĂNG RẰM",
+      "url": "#/bai/dem-hoi-trang-ram"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2020/10/Sua-Bap-Thai-Son-Len-Non-Thu-Thach-Suc-Minh-02.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "vi-chua-thanh-mat-cho-ngay-vui",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/12/Sua-Bap-Nep-Thai-Son-Vi-Chua-Thanh-Mat-Cho-Ngay-Vui-02-324x160.jpg"
+      },
+      {
+        "slug": "rong-choi-tren-dat-bac",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/06/Sua-Bap-Thai-Son-Rong-Choi-Tren-Dat-Bac-01-324x160.jpg"
+      },
+      {
+        "slug": "soi-bun-ngon-tham-tinh-que-viet",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/04/Sua-Bap-Thai-Son-Soi-Bun-Ngon-Tham-Tinh-Que-Viet-01-324x160.jpg"
+      }
+    ]
+  },
+  "len-nui-vao-hang": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "RAU RỪNG VỀ PHỐ",
+      "url": "#/bai/rau-rung-ve-pho"
+    },
+    "next": {
+      "title": "NHANH TAY THƯỞNG THỨC LỘC TRỜI",
+      "url": "#/bai/nhanh-tay-thuong-thuc-loc-troi"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "tu-vung-chiem-trung-ngay-xua",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Thai-Son_Tu-Vung-Chiem-Trung-Ngay-Xua_01-324x160.jpg"
+      },
+      {
+        "slug": "dac-sac-am-thuc-chay",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/04/Mon-Ngon-Que-Viet-–-Dac-Sac-Am-Thuc-Chay-01-324x160.png"
+      },
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-324x160.jpg"
+      }
+    ]
+  },
+  "lieu-ai-do-co-cam-long": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "BÚN CHẢ CÁ QUY NHƠN",
+      "url": "#/bai/bun-cha-ca-quy-nhon"
+    },
+    "next": null,
+    "side": [
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      },
+      {
+        "slug": "dac-san-ben-dong-sa-giang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/07/Mon-Ngon-Que-Viet-Dac-San-Ben-Dong-Sa-Giang-01-1-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-1024x1024.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2022/05/bun-cha-ha-noi-1024x1024.png"
+    ],
+    "recommended": [
+      {
+        "slug": "mam-com-mien-son-cuoc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/12/Sua-Bap-Thai-Son-Mam-Com-Mien-Son-Cuoc-01-1-324x160.jpg"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-324x160.png"
+      },
+      {
+        "slug": "ngot-ngao-cay-trai-mien-tay",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/05/Sua-Bap-Nep-Thai-Son-Ngot-Ngao-Cay-Trai-Mien-Tay-01-324x160.png"
+      }
+    ]
+  },
+  "mam-com-mien-son-cuoc": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "THƯƠNG SỢI MUỐNG XANH",
+      "url": "#/bai/thuong-soi-muong-xanh"
+    },
+    "next": {
+      "title": "RA ĐI MUÔN NẺO ĐÓN XUÂN VỀ",
+      "url": "#/bai/ra-di-muon-neo-don-xuan-ve"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "huong-sac-que-nha",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/Bia-web-1600x800-6-324x160.png"
+      },
+      {
+        "slug": "xuan-ve-mien-son-cuoc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/01/Sua-Bap-Nep-Thai-Son-Xuan-Ve-Tren-Mien-Son-Cuoc-01-324x160.jpg"
+      },
+      {
+        "slug": "mot-lang-nghe-dep-nhu-co-tich",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Mot-Lang-Nghe-Dep-Nhu-Co-Tich-002-324x160.jpg"
+      }
+    ]
+  },
+  "mien-tay-gao-trang-nuoc-trong": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "SỢI NHỚ SỢI THƯƠNG",
+      "url": "#/bai/soi-nho-soi-thuong"
+    },
+    "next": {
+      "title": "THƯƠNG NHỚ MIỀN TÂY",
+      "url": "#/bai/thuong-nho-mien-tay"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-324x160.jpg"
+      },
+      {
+        "slug": "huong-sac-que-nha",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/Bia-web-1600x800-6-324x160.png"
+      },
+      {
+        "slug": "duyen-dang-nhung-vat-ao-xua",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/10/Nha-Dam-Thai-Son-Duyen-Dang-Nhung-Vat-Ao-Xua-01-324x160.jpg"
+      }
+    ]
+  },
+  "mon-an-huyen-thoai": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "VỊ ĐẮNG THANH TAO",
+      "url": "#/bai/vi-dang-thanh-tao"
+    },
+    "next": {
+      "title": "THƠM THO MÀU NẮNG PHƯƠNG NAM",
+      "url": "#/bai/thom-tho-mau-nang-phuong-nam"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "am-thuc-xu-hue",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1-324x160.png"
+      },
+      {
+        "slug": "nghe-nhan-phuong-duc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Thai-Son-Nghe-Nhan-Phuong-Duc-03-324x160.jpg"
+      },
+      {
+        "slug": "sac-xuan-tuoi-tham-3-mien",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/01/Sua-Bap-Thai-Son-Sac-Xuan-Tuoi-Tham-Ba-Mien-02-324x160.jpg"
+      }
+    ]
+  },
+  "mon-ngon-giua-chon-ha-thanh": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "MÓN NGON XỨ QUẢNG",
+      "url": "#/bai/mon-ngon-xu-quang"
+    },
+    "next": {
+      "title": "NGÁT HƯƠNG ẨM THỰC TỪ SEN",
+      "url": "#/bai/mon-ngon-tu-sen-tinh-hoa-cua-am-thuc-viet"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "huong-sen-dat-viet",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/12/03.jpg"
+      },
+      {
+        "slug": "net-duyen-tham-kin",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/12/Sua-Bap-Thai-Son-–-Net-Duyen-Tham-Kin-01a-324x160.jpg"
+      },
+      {
+        "slug": "xuan-ve-mien-son-cuoc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/01/Sua-Bap-Nep-Thai-Son-Xuan-Ve-Tren-Mien-Son-Cuoc-01-324x160.jpg"
+      }
+    ]
+  },
+  "mon-ngon-ngay-tet": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "THƠM THO MÀU NẮNG PHƯƠNG NAM",
+      "url": "#/bai/thom-tho-mau-nang-phuong-nam"
+    },
+    "next": {
+      "title": "MÓN NGON XỨ QUẢNG",
+      "url": "#/bai/mon-ngon-xu-quang"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "nhanh-tay-thuong-thuc-loc-troi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/08/anh-bia-1620x800-logo-ben-phai-NHANH-TAY-TT-LOC-TROI-a-324x160.jpg"
+      },
+      {
+        "slug": "mon-an-huyen-thoai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/10/Sua-Bap-Thai-Son_Mon-Ngon-Que-Viet_01-2-324x160.jpg"
+      },
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-324x160.jpg"
+      }
+    ]
+  },
+  "mon-ngon-tu-sen-tinh-hoa-cua-am-thuc-viet": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "MÓN NGON GIỮA CHỐN HÀ THÀNH",
+      "url": "#/bai/mon-ngon-giua-chon-ha-thanh"
+    },
+    "next": {
+      "title": "ĐẶC SẢN BÊN DÒNG SA GIANG",
+      "url": "#/bai/dac-san-ben-dong-sa-giang"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2019/07/Mon-Ngon-Que-Viet-Ngat-Huong-Am-Thuc-Tu-Sen-001-1024x684.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "thu-thach-tren-xu-ngan-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Nha-Dam-Thai-Son_Thu-Thach-Tren-Xu-Ngan-Hoa_01-1-324x160.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-324x160.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-324x160.jpg"
+      }
+    ]
+  },
+  "mon-ngon-xu-quang": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "MÓN NGON NGÀY TẾT",
+      "url": "#/bai/mon-ngon-ngay-tet"
+    },
+    "next": {
+      "title": "MÓN NGON GIỮA CHỐN HÀ THÀNH",
+      "url": "#/bai/mon-ngon-giua-chon-ha-thanh"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "hat-gao-lang-ta",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/12/Sua-Gao-Lut-Mekong-Xanh-Hat-Gao-Lang-Ta-04-1-324x160.jpg"
+      },
+      {
+        "slug": "goc-am-trong-nha",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/02/P-124-a-324x160.jpg"
+      },
+      {
+        "slug": "tro-ve-voi-gia-tri-thuan-khiet",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/01/Bia-web-1600x800-4-324x160.png"
+      }
+    ]
+  },
+  "mot-lang-nghe-dep-nhu-co-tich": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "THỬ THÁCH TRÊN XỨ NGÀN HOA",
+      "url": "#/bai/thu-thach-tren-xu-ngan-hoa"
+    },
+    "next": {
+      "title": "HƯƠNG SEN ĐỒNG THÁP",
+      "url": "#/bai/huong-sen-dong-thap"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "chu-du-dinh-chieu-lau-thi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/06/Sua-Bap-Thai-Son-Ha-Giang-Chu-Du-Tren-Dinh-Chieu-Lau-Thi_04-324x160.jpg"
+      },
+      {
+        "slug": "mon-ngon-tu-sen-tinh-hoa-cua-am-thuc-viet",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/07/Nha-Dam-Mu-Trom-Thai-Son-Ngat-Huong-Am-Thuc-Tu-Sen-01-324x160.jpg"
+      },
+      {
+        "slug": "ve-mien-dat-vo-troi-van",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/05/Sua-Bap-Thai-Son-Ve-dat-vo-troi-van-1-324x160.jpg"
+      }
+    ]
+  },
+  "nao-cung-len-duong": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "ĐỜI ĐẸP TƯƠI DƯỚI NẮNG THU VÀNG",
+      "url": "#/bai/doi-dep-tuoi-duoi-nang-thu-vang"
+    },
+    "next": {
+      "title": "ĐÔI ĐŨA MỘC MẠC TÌNH QUÊ",
+      "url": "#/bai/doi-dua-trong-van-hoa-am-thuc-viet"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2019/07/Nha-Dam-Thai-Son-–-Nao-Cung-Len-Duong_03-1024x631.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2019/07/Nha-Dam-Thai-Son-–-Nao-Cung-Len-Duong_02-1024x630.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "mon-ngon-tu-sen-tinh-hoa-cua-am-thuc-viet",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/07/Nha-Dam-Mu-Trom-Thai-Son-Ngat-Huong-Am-Thuc-Tu-Sen-01-324x160.jpg"
+      },
+      {
+        "slug": "sac-xuan-tuoi-tham-3-mien",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/01/Sua-Bap-Thai-Son-Sac-Xuan-Tuoi-Tham-Ba-Mien-02-324x160.jpg"
+      },
+      {
+        "slug": "tim-vui-mot-chon-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/07/Sua-Bap-Nep-Thai-Son-Tim-Vui-Mot-Chon-Que-01-324x160.jpg"
+      }
+    ]
+  },
+  "nem-qua-bien-khoi": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": null,
+    "next": {
+      "title": "NHỚ LẮM SẤU ƠI",
+      "url": "#/bai/nho-lam-sau-oi"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "am-thuc-xu-hue",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1-324x160.png"
+      },
+      {
+        "slug": "mon-ngon-giua-chon-ha-thanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/05/Mon-Ngon-Giua-Chon-Ha-Thanh-Mon-Ngon-Que-Viet-001-324x160.jpg"
+      },
+      {
+        "slug": "noi-khoi-len-con-gio-tinh-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/12/Nha-Dam-Thai-Son-–-Noi-Khoi-Len-Ngon-Gio-Tinh-Thuong-01-324x160.jpg"
+      }
+    ]
+  },
+  "net-duyen-tham-kin": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "TÌM VUI MỘT CHỐN QUÊ",
+      "url": "#/bai/tim-vui-mot-chon-que"
+    },
+    "next": {
+      "title": "VỊ CHUA THANH MÁT CHO NGÀY VUI",
+      "url": "#/bai/vi-chua-thanh-mat-cho-ngay-vui"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "banh-mi-sai-gon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Nha-Dam-Thai-Son-Banh-Mi-Sai-Gon-01-324x160.jpg"
+      },
+      {
+        "slug": "hat-nep-deo-thom",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Bia-web-1600x800-8-324x160.png"
+      },
+      {
+        "slug": "xuan-ve-mien-son-cuoc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/01/Sua-Bap-Nep-Thai-Son-Xuan-Ve-Tren-Mien-Son-Cuoc-01-324x160.jpg"
+      }
+    ]
+  },
+  "nghe-nhan-phuong-duc": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "TỪ VÙNG CHIÊM TRŨNG NGÀY XƯA",
+      "url": "#/bai/tu-vung-chiem-trung-ngay-xua"
+    },
+    "next": {
+      "title": "GIA VỊ TRĂM MIỀN",
+      "url": "#/bai/gia-vi-tram-mien"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "thom-ngat-huong-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/Nha-Dam-Thai-Son-Thom-Ngat-Huong-Que-01-324x160.jpg"
+      },
+      {
+        "slug": "mot-lang-nghe-dep-nhu-co-tich",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Mot-Lang-Nghe-Dep-Nhu-Co-Tich-002-324x160.jpg"
+      },
+      {
+        "slug": "hat-muoi-huyen-thoai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-bap-thai-son-hat-muoi-huyen-thoai-2-324x160.jpg"
+      }
+    ]
+  },
+  "ngon-mai-mon-qua-que": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "NGỌT LẮM TÌNH QUÊ",
+      "url": "#/bai/ngot-lam-tinh-que"
+    },
+    "next": {
+      "title": "HƯƠNG QUÊ VƯƠNG VẤN NÍU CHÂN AI",
+      "url": "#/bai/huong-que-vuong-van-niu-chan-ai"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      },
+      {
+        "slug": "ngot-ngao-nhu-long-me-thien-nhien",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/01/08-696x344.png"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2026/07/Anh-Web-1-1024x678.png",
+      "https://thaisonfoods.vn/wp-content/uploads/2026/07/Anh-Web-2-1024x678.png"
+    ],
+    "recommended": [
+      {
+        "slug": "mon-ngon-xu-quang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/02/Mon-Ngon-Que-Viet-Mon-Ngon-Xu-Quang-01-324x160.jpg"
+      },
+      {
+        "slug": "ngot-ngao-cay-trai-mien-tay",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/05/Sua-Bap-Nep-Thai-Son-Ngot-Ngao-Cay-Trai-Mien-Tay-01-324x160.png"
+      },
+      {
+        "slug": "hat-muoi-huyen-thoai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-bap-thai-son-hat-muoi-huyen-thoai-2-324x160.jpg"
+      }
+    ]
+  },
+  "ngot-bui-nhu-tinh-me": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "HẠT MUỐI HUYỀN THOẠI",
+      "url": "#/bai/hat-muoi-huyen-thoai"
+    },
+    "next": {
+      "title": "SỢI NHỚ SỢI THƯƠNG",
+      "url": "#/bai/soi-nho-soi-thuong"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "xanh-luy-tre-lang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/10/Nha-Dam-Mu-Trom-Thai-Son-Xanh-Luy-Tre-Lang-02-324x160.jpg"
+      },
+      {
+        "slug": "noi-dat-no-thanh-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/08/Sua-Bap-Nep-Thai-Son-Noi-Dat-No-Thanh-Hoa-01-1-324x160.jpg"
+      },
+      {
+        "slug": "tu-vung-chiem-trung-ngay-xua",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Thai-Son_Tu-Vung-Chiem-Trung-Ngay-Xua_01-324x160.jpg"
+      }
+    ]
+  },
+  "ngot-lam-tinh-que": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "CÙNG CỎ HOA THAY MÀU ÁO MỚI",
+      "url": "#/bai/cung-co-hoa-thay-mau-ao-moi"
+    },
+    "next": {
+      "title": "NGON MÃI MÓN QUÀ QUÊ",
+      "url": "#/bai/ngon-mai-mon-qua-que"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      },
+      {
+        "slug": "ngot-ngao-nhu-long-me-thien-nhien",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/01/08-696x344.png"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2026/04/anh-web-2-1024x506.png",
+      "https://thaisonfoods.vn/wp-content/uploads/2026/04/anh-web-1-1024x506.png"
+    ],
+    "recommended": [
+      {
+        "slug": "am-no-nhung-hat-ngoc-troi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/06/Sua-Bap-Thai-Son-Am-No-Nhung-Hat-Ngoc-Troi-03-324x160.jpg"
+      },
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-324x160.jpg"
+      },
+      {
+        "slug": "huong-sac-co-do",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/02/Mon-Ngon-Que-Viet-Huong-Sac-Co-Do-01-324x160.jpg"
+      }
+    ]
+  },
+  "ngot-ngao-cay-trai-mien-tay": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "ĐẶC SẮC ẨM THỰC CHAY",
+      "url": "#/bai/dac-sac-am-thuc-chay"
+    },
+    "next": {
+      "title": "XUÂN ĐOÀN VIÊN, TẾT SUM VẦY",
+      "url": "#/bai/xuan-doan-vien-tet-sum-vay"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2021/05/Sua-Bap-Nep-Thai-Son-Ngot-Ngao-Cay-Trai-Mien-Tay-02-1-768x1024.png"
+    ],
+    "recommended": [
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-324x160.png"
+      },
+      {
+        "slug": "nho-lam-sau-oi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/05/Mon-Ngon-Que-Viet-Nho-Lam-Sau-Oi-01-1-324x160.jpg"
+      },
+      {
+        "slug": "mam-com-mien-son-cuoc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/12/Sua-Bap-Thai-Son-Mam-Com-Mien-Son-Cuoc-01-1-324x160.jpg"
+      }
+    ]
+  },
+  "ngot-ngao-nhu-long-me-thien-nhien": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "VỊ NGON THANH MÁT TỪ THIÊN NHIÊN",
+      "url": "#/bai/vi-ngon-thanh-mat-tu-thien-nhien"
+    },
+    "next": {
+      "title": "CÙNG CỎ HOA THAY MÀU ÁO MỚI",
+      "url": "#/bai/cung-co-hoa-thay-mau-ao-moi"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2026/01/POSTER-BAI-VIET-1-2-1024x506.png"
+    ],
+    "recommended": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-324x160.jpg"
+      },
+      {
+        "slug": "net-duyen-tham-kin",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/12/Sua-Bap-Thai-Son-–-Net-Duyen-Tham-Kin-01a-324x160.jpg"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-324x160.png"
+      }
+    ]
+  },
+  "nhanh-tay-thuong-thuc-loc-troi": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "LÊN NÚI VÀO HANG",
+      "url": "#/bai/len-nui-vao-hang"
+    },
+    "next": {
+      "title": "LÀM NÊN TIẾNG VỌNG NGHÌN XƯA",
+      "url": "#/bai/lam-nen-tieng-vong-nghin-xua"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2022/06/hinh-trong-bai-Doi-Logo-moi-Nhanh-tay-tt-loc-troi-02-1024x682.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2022/06/hinh-trong-bai-Doi-Logo-moi-Nhanh-tay-tt-loc-troi-1024x682.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "bong-co-ngu-sac-don-xuan-sang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/02/Sua-Bap-Thai-Son-–-Bong-Co-Ngu-Sac-Don-Xuan-Sang-01-1-324x160.jpg"
+      },
+      {
+        "slug": "huong-sac-que-nha",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/Bia-web-1600x800-6-324x160.png"
+      },
+      {
+        "slug": "dem-hoi-trang-ram",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/09/banh-trung-thu-thuong-hieu-givral-a-324x160.jpg"
+      }
+    ]
+  },
+  "nho-huong-mam-nhi-da-long-bang-khuang": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "SỢI BÚN NGON, THẮM TÌNH QUÊ VIỆT",
+      "url": "#/bai/soi-bun-ngon-tham-tinh-que-viet"
+    },
+    "next": {
+      "title": "ẤM NO NHỮNG HẠT NGỌC TRỜI",
+      "url": "#/bai/am-no-nhung-hat-ngoc-troi"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-324x160.png"
+      },
+      {
+        "slug": "thom-tho-mau-nang-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/12/Sua-Bap-Thai-Son_Thom-Tho-Mau-Nang-Phuong-Nam_03-324x160.jpg"
+      },
+      {
+        "slug": "chu-du-dinh-chieu-lau-thi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/06/Sua-Bap-Thai-Son-Ha-Giang-Chu-Du-Tren-Dinh-Chieu-Lau-Thi_04-324x160.jpg"
+      }
+    ]
+  },
+  "nho-lam-sau-oi": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "NẾM QUÀ BIỂN KHƠI",
+      "url": "#/bai/nem-qua-bien-khoi"
+    },
+    "next": {
+      "title": "HƯƠNG SẮC QUÊ NHÀ",
+      "url": "#/bai/huong-sac-que-nha"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "mon-ngon-tu-sen-tinh-hoa-cua-am-thuc-viet",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/07/Nha-Dam-Mu-Trom-Thai-Son-Ngat-Huong-Am-Thuc-Tu-Sen-01-324x160.jpg"
+      },
+      {
+        "slug": "dem-hoi-trang-ram",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/09/banh-trung-thu-thuong-hieu-givral-a-324x160.jpg"
+      },
+      {
+        "slug": "dac-san-ben-dong-sa-giang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/07/Mon-Ngon-Que-Viet-Dac-San-Ben-Dong-Sa-Giang-01-1-324x160.jpg"
+      }
+    ]
+  },
+  "niem-vui-ngay-mua": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "ẤM NO NHỮNG HẠT NGỌC TRỜI",
+      "url": "#/bai/am-no-nhung-hat-ngoc-troi"
+    },
+    "next": {
+      "title": "XANH LŨY TRE LÀNG",
+      "url": "#/bai/xanh-luy-tre-lang"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2019/07/Sua-Bap-Thai-Son-Niem-Vui-Ngay-Mua-03-1024x595.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2019/07/Sua-Bap-Thai-Son-Niem-Vui-Ngay-Mua-02.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "lam-nen-tieng-vong-nghin-xua",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/09/Nha-Dam-Mu-Trom-Thai-Son-Lam-Nen-Tieng-Vong-Ngan-Xua-01-324x160.jpg"
+      },
+      {
+        "slug": "mam-com-mien-son-cuoc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/12/Sua-Bap-Thai-Son-Mam-Com-Mien-Son-Cuoc-01-1-324x160.jpg"
+      },
+      {
+        "slug": "chu-du-dinh-chieu-lau-thi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/06/Sua-Bap-Thai-Son-Ha-Giang-Chu-Du-Tren-Dinh-Chieu-Lau-Thi_04-324x160.jpg"
+      }
+    ]
+  },
+  "noi-binh-yen-giua-pho-hoi": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "XUÂN VỀ MIỀN SƠN CƯỚC",
+      "url": "#/bai/xuan-ve-mien-son-cuoc"
+    },
+    "next": {
+      "title": "VỀ MIỀN NẮNG GIÓ THÂN THƯƠNG",
+      "url": "#/bai/ve-mien-nang-gio-than-thuong"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2020/03/Nha-Dam-Thai-Son-–-Noi-Binh-Yen-Giua-Pho-Hoi-02-1024x682.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2020/03/Mon-Ngon-Que-Viet-Noi-Binh-Yen-Giua-Pho-Hoi-03-1-1024x683.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "thom-ngat-huong-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/Nha-Dam-Thai-Son-Thom-Ngat-Huong-Que-01-324x160.jpg"
+      },
+      {
+        "slug": "tim-vui-mot-chon-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/07/Sua-Bap-Nep-Thai-Son-Tim-Vui-Mot-Chon-Que-01-324x160.jpg"
+      },
+      {
+        "slug": "huong-sac-co-do",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/02/Mon-Ngon-Que-Viet-Huong-Sac-Co-Do-01-324x160.jpg"
+      }
+    ]
+  },
+  "noi-dat-no-thanh-hoa": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "CHU DU ĐỈNH CHIÊU LẦU THI",
+      "url": "#/bai/chu-du-dinh-chieu-lau-thi"
+    },
+    "next": {
+      "title": "LÊN NON THỬ THÁCH SỨC MÌNH",
+      "url": "#/bai/len-non-thu-thach-suc-minh"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2020/10/Sua-Bap-Nep-Thai-Son-Noi-Dat-No-Thanh-Hoa-02.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "nong-nan-huong-nang-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/03/Sua-Bap-Thai-Son-–-Nong-Nan-Huong-Nang-Phuong-Nam-01-1-1-324x160.jpg"
+      },
+      {
+        "slug": "ngot-ngao-nhu-long-me-thien-nhien",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/01/08-324x160.png"
+      },
+      {
+        "slug": "thuong-soi-muong-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/12/2-a-324x160.jpg"
+      }
+    ]
+  },
+  "noi-khoi-len-con-gio-tinh-thuong": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "ĐÊM HỘI TRĂNG RẰM",
+      "url": "#/bai/dem-hoi-trang-ram"
+    },
+    "next": {
+      "title": "XUÂN VỀ MIỀN SƠN CƯỚC",
+      "url": "#/bai/xuan-ve-mien-son-cuoc"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2019/12/Nha-Dam-Thai-Son-–-Noi-Khoi-Len-Ngon-Gio-Tinh-Thuong-02-1024x740.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2019/12/Sua-Bap-Thai-Son-–-Noi-Khoi-Len-Ngon-Gio-Tinh-Thuong-03-1024x929.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-324x160.jpg"
+      },
+      {
+        "slug": "xuan-ve-mien-son-cuoc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/01/Sua-Bap-Nep-Thai-Son-Xuan-Ve-Tren-Mien-Son-Cuoc-01-324x160.jpg"
+      },
+      {
+        "slug": "noi-dat-no-thanh-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/08/Sua-Bap-Nep-Thai-Son-Noi-Dat-No-Thanh-Hoa-01-1-324x160.jpg"
+      }
+    ]
+  },
+  "nong-nan-huong-nang-phuong-nam": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "BÓNG CỜ NGŨ SẮC ĐÓN XUÂN SANG",
+      "url": "#/bai/bong-co-ngu-sac-don-xuan-sang"
+    },
+    "next": {
+      "title": "SỢI BÚN NGON, THẮM TÌNH QUÊ VIỆT",
+      "url": "#/bai/soi-bun-ngon-tham-tinh-que-viet"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "soi-nho-soi-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Soi-Nho-Soi-Thuong-02-1-324x160.jpg"
+      },
+      {
+        "slug": "tu-vung-chiem-trung-ngay-xua",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Thai-Son_Tu-Vung-Chiem-Trung-Ngay-Xua_01-324x160.jpg"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-324x160.jpg"
+      }
+    ]
+  },
+  "pho-nui-cung-nhung-mua-hoa": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "TRONG NẮNG MIỀN CAO, MÙA VÀNG ĐÃ ĐẾN!",
+      "url": "#/bai/trong-nang-mien-cao-mua-vang-da-den"
+    },
+    "next": {
+      "title": "RỰC RỠ SẮC MÀU LÀNG CỔ",
+      "url": "#/bai/ruc-ro-sac-mau-lang-co-lang-lua-van-phuc"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      },
+      {
+        "slug": "ve-mien-nang-gio-than-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/03/Nha-Dam-Thai-Son-–-Ve-Mien-Nang-Gio-Than-Thuong-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2021/01/Nha-Dam-Thai-Son-Thanh-Pho-Cung-Nhung-Mua-Hoa-02-1024x611.png",
+      "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Thai-Son-Thanh-Pho-Cung-Nhung-Mua-Hoa-03-1024x683.png"
+    ],
+    "recommended": [
+      {
+        "slug": "noi-khoi-len-con-gio-tinh-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/12/Nha-Dam-Thai-Son-–-Noi-Khoi-Len-Ngon-Gio-Tinh-Thuong-01-324x160.jpg"
+      },
+      {
+        "slug": "lam-nen-tieng-vong-nghin-xua",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/09/Nha-Dam-Mu-Trom-Thai-Son-Lam-Nen-Tieng-Vong-Ngan-Xua-01-324x160.jpg"
+      },
+      {
+        "slug": "bong-co-ngu-sac-don-xuan-sang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/02/Sua-Bap-Thai-Son-–-Bong-Co-Ngu-Sac-Don-Xuan-Sang-01-1-324x160.jpg"
+      }
+    ]
+  },
+  "ra-di-muon-neo-don-xuan-ve": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "MÂM CƠM MIỀN SƠN CƯỚC",
+      "url": "#/bai/mam-com-mien-son-cuoc"
+    },
+    "next": {
+      "title": "HƯƠNG XƯA NGÀY CŨ",
+      "url": "#/bai/huong-xua-ngay-cu"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "xuan-doan-vien-tet-sum-vay",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/01/Mon-Ngon-Que-Viet-–-Xuan-Doan-Vien-Tet-Sum-Vay-324x160.jpg"
+      },
+      {
+        "slug": "doi-dua-trong-van-hoa-am-thuc-viet",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/04/Sua-Bap-Thai-Son-–-Doi-Dua-Trong-Van-Hoa-Am-Thuc-Viet-01-2-1-324x160.jpg"
+      },
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-324x160.jpg"
+      }
+    ]
+  },
+  "rau-rung-ve-pho": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "THƠM NGÁT HƯƠNG QUÊ",
+      "url": "#/bai/thom-ngat-huong-que"
+    },
+    "next": {
+      "title": "LÊN NÚI VÀO HANG",
+      "url": "#/bai/len-nui-vao-hang"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "thuong-soi-muong-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/12/2-a-324x160.jpg"
+      },
+      {
+        "slug": "huong-sac-que-nha",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/Bia-web-1600x800-6-324x160.png"
+      },
+      {
+        "slug": "hat-muoi-huyen-thoai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-bap-thai-son-hat-muoi-huyen-thoai-2-324x160.jpg"
+      }
+    ]
+  },
+  "rong-choi-tren-dat-bac": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "VỀ MIỀN ĐẤT VÕ, TRỜI VĂN",
+      "url": "#/bai/ve-mien-dat-vo-troi-van"
+    },
+    "next": {
+      "title": "CHU DU ĐỈNH CHIÊU LẦU THI",
+      "url": "#/bai/chu-du-dinh-chieu-lau-thi"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "dac-san-ben-dong-sa-giang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/07/Mon-Ngon-Que-Viet-Dac-San-Ben-Dong-Sa-Giang-01-1-324x160.jpg"
+      },
+      {
+        "slug": "mot-lang-nghe-dep-nhu-co-tich",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Mot-Lang-Nghe-Dep-Nhu-Co-Tich-002-324x160.jpg"
+      },
+      {
+        "slug": "tim-vui-mot-chon-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/07/Sua-Bap-Nep-Thai-Son-Tim-Vui-Mot-Chon-Que-01-324x160.jpg"
+      }
+    ]
+  },
+  "ru-nhau-di-cau-tom": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "HƯƠNG SẮC QUÊ NHÀ",
+      "url": "#/bai/huong-sac-que-nha"
+    },
+    "next": {
+      "title": "TÌM VUI MỘT CHỐN QUÊ",
+      "url": "#/bai/tim-vui-mot-chon-que"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "xanh-luy-tre-lang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/10/Nha-Dam-Mu-Trom-Thai-Son-Xanh-Luy-Tre-Lang-02-324x160.jpg"
+      },
+      {
+        "slug": "ra-di-muon-neo-don-xuan-ve",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/01/Sua-Bap-Thai-Son-Ra-Di-Muon-Neo-Don-Xuan-Ve-02-324x160.jpg"
+      },
+      {
+        "slug": "tu-vung-chiem-trung-ngay-xua",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Thai-Son_Tu-Vung-Chiem-Trung-Ngay-Xua_01-324x160.jpg"
+      }
+    ]
+  },
+  "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "PHỐ NÚI CÙNG NHỮNG MÙA HOA",
+      "url": "#/bai/pho-nui-cung-nhung-mua-hoa"
+    },
+    "next": null,
+    "side": [
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      },
+      {
+        "slug": "ve-mien-nang-gio-than-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/03/Nha-Dam-Thai-Son-–-Ve-Mien-Nang-Gio-Than-Thuong-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2023/01/trang-phia-trong-lua-1.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2023/01/to-lua-colorful.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "hat-muoi-huyen-thoai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-bap-thai-son-hat-muoi-huyen-thoai-2-324x160.jpg"
+      },
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-324x160.jpg"
+      },
+      {
+        "slug": "rong-choi-tren-dat-bac",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/06/Sua-Bap-Thai-Son-Rong-Choi-Tren-Dat-Bac-01-324x160.jpg"
+      }
+    ]
+  },
+  "sac-xuan-tuoi-tham-3-mien": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "HƯƠNG SEN ĐẤT VIỆT",
+      "url": "#/bai/huong-sen-dat-viet"
+    },
+    "next": {
+      "title": "ĐẶC SẮC ẨM THỰC CHAY",
+      "url": "#/bai/dac-sac-am-thuc-chay"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2020/01/Sua-Bap-Thai-Son-Sac-Xuan-Tuoi-Tham-Ba-Mien-04-1024x680.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2020/01/Sua-Bap-Thai-Son-Sac-Xuan-Tuoi-Tham-Ba-Mien-03-1024x649.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "ve-mien-dat-vo-troi-van",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/05/Sua-Bap-Thai-Son-Ve-dat-vo-troi-van-1-324x160.jpg"
+      },
+      {
+        "slug": "vi-ngon-thanh-mat-tu-thien-nhien",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/04/nha-dam-thanh-mat-giai-nhiet-ngay-he-tot-cho-suc-khoe-1-324x160.jpg"
+      },
+      {
+        "slug": "huong-tet-mien-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/01/Mon-Ngon-Que-Viet-–-Huong-Tet-Mien-Thuong-01-324x160.jpg"
+      }
+    ]
+  },
+  "soi-bun-ngon-tham-tinh-que-viet": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "NỒNG NÀN HƯƠNG NẮNG PHƯƠNG NAM",
+      "url": "#/bai/nong-nan-huong-nang-phuong-nam"
+    },
+    "next": {
+      "title": "ĐẬM ĐÀ VỊ MẮM QUÊ HƯƠNG",
+      "url": "#/bai/nho-huong-mam-nhi-da-long-bang-khuang"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "mam-com-mien-son-cuoc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/12/Sua-Bap-Thai-Son-Mam-Com-Mien-Son-Cuoc-01-1-324x160.jpg"
+      },
+      {
+        "slug": "ve-mien-nang-gio-than-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/03/Nha-Dam-Thai-Son-–-Ve-Mien-Nang-Gio-Than-Thuong-01-324x160.jpg"
+      },
+      {
+        "slug": "dac-sac-am-thuc-chay",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/04/Mon-Ngon-Que-Viet-–-Dac-Sac-Am-Thuc-Chay-01-324x160.png"
+      }
+    ]
+  },
+  "soi-nho-soi-thuong": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "NGỌT BÙI NHƯ TÌNH MẸ",
+      "url": "#/bai/ngot-bui-nhu-tinh-me"
+    },
+    "next": {
+      "title": "MIỀN TÂY GẠO TRẮNG NƯỚC TRONG",
+      "url": "#/bai/mien-tay-gao-trang-nuoc-trong"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-324x160.jpg"
+      },
+      {
+        "slug": "mam-com-mien-son-cuoc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/12/Sua-Bap-Thai-Son-Mam-Com-Mien-Son-Cuoc-01-1-324x160.jpg"
+      },
+      {
+        "slug": "tim-vui-mot-chon-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/07/Sua-Bap-Nep-Thai-Son-Tim-Vui-Mot-Chon-Que-01-324x160.jpg"
+      }
+    ]
+  },
+  "tham-xu-hoa-vang-voi-co-xanh": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "VỀ MIỀN NẮNG GIÓ THÂN THƯƠNG",
+      "url": "#/bai/ve-mien-nang-gio-than-thuong"
+    },
+    "next": {
+      "title": "TRONG NẮNG MIỀN CAO, MÙA VÀNG ĐÃ ĐẾN!",
+      "url": "#/bai/trong-nang-mien-cao-mua-vang-da-den"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "ve-mien-nang-gio-than-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/03/Nha-Dam-Thai-Son-–-Ve-Mien-Nang-Gio-Than-Thuong-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Thai-Son-–-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-02-1-1024x593.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2021/01/Mon-Ngon-Que-Viet-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-03-1024x789.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "ra-di-muon-neo-don-xuan-ve",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/01/Sua-Bap-Thai-Son-Ra-Di-Muon-Neo-Don-Xuan-Ve-02-324x160.jpg"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-324x160.png"
+      },
+      {
+        "slug": "ru-nhau-di-cau-tom",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/1-XH-Ru-Nhau-Di-Cau-Tom-1-A--324x160.jpg"
+      }
+    ]
+  },
+  "thom-ngat-huong-que": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "GIA VỊ TRĂM MIỀN",
+      "url": "#/bai/gia-vi-tram-mien"
+    },
+    "next": {
+      "title": "RAU RỪNG VỀ PHỐ",
+      "url": "#/bai/rau-rung-ve-pho"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "xanh-luy-tre-lang",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/10/Nha-Dam-Mu-Trom-Thai-Son-Xanh-Luy-Tre-Lang-02-324x160.jpg"
+      },
+      {
+        "slug": "sac-xuan-tuoi-tham-3-mien",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/01/Sua-Bap-Thai-Son-Sac-Xuan-Tuoi-Tham-Ba-Mien-02-324x160.jpg"
+      },
+      {
+        "slug": "huong-sac-co-do",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/02/Mon-Ngon-Que-Viet-Huong-Sac-Co-Do-01-324x160.jpg"
+      }
+    ]
+  },
+  "thom-tho-mau-nang-phuong-nam": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "MÓN ĂN HUYỀN THOẠI",
+      "url": "#/bai/mon-an-huyen-thoai"
+    },
+    "next": {
+      "title": "MÓN NGON NGÀY TẾT",
+      "url": "#/bai/mon-ngon-ngay-tet"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-324x160.png"
+      },
+      {
+        "slug": "niem-vui-ngay-mua",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/07/Sua-Bap-Thai-Son-Mon-Ngon-Que-Viet-03-324x160.jpg"
+      },
+      {
+        "slug": "hat-nep-deo-thom",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Bia-web-1600x800-8-324x160.png"
+      }
+    ]
+  },
+  "thu-thach-tren-xu-ngan-hoa": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "GÓC ẤM TRONG NHÀ",
+      "url": "#/bai/goc-am-trong-nha"
+    },
+    "next": {
+      "title": "MỘT LÀNG NGHỀ ĐẸP NHƯ CỔ TÍCH",
+      "url": "#/bai/mot-lang-nghe-dep-nhu-co-tich"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-324x160.jpg"
+      },
+      {
+        "slug": "chu-du-dinh-chieu-lau-thi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/06/Sua-Bap-Thai-Son-Ha-Giang-Chu-Du-Tren-Dinh-Chieu-Lau-Thi_04-324x160.jpg"
+      },
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-324x160.png"
+      }
+    ]
+  },
+  "thuong-nho-mien-tay": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "MIỀN TÂY GẠO TRẮNG NƯỚC TRONG",
+      "url": "#/bai/mien-tay-gao-trang-nuoc-trong"
+    },
+    "next": {
+      "title": "HƯƠNG THANH CHO NGÀY THÊM MÁT",
+      "url": "#/bai/huong-thanh-cho-ngay-them-mat"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "mot-lang-nghe-dep-nhu-co-tich",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Mot-Lang-Nghe-Dep-Nhu-Co-Tich-002-324x160.jpg"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-324x160.png"
+      },
+      {
+        "slug": "huong-tet-mien-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/01/Mon-Ngon-Que-Viet-–-Huong-Tet-Mien-Thuong-01-324x160.jpg"
+      }
+    ]
+  },
+  "thuong-soi-muong-xanh": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "VỊ CHUA THANH MÁT CHO NGÀY VUI",
+      "url": "#/bai/vi-chua-thanh-mat-cho-ngay-vui"
+    },
+    "next": {
+      "title": "MÂM CƠM MIỀN SƠN CƯỚC",
+      "url": "#/bai/mam-com-mien-son-cuoc"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-324x160.jpg"
+      },
+      {
+        "slug": "thom-ngat-huong-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/Nha-Dam-Thai-Son-Thom-Ngat-Huong-Que-01-324x160.jpg"
+      },
+      {
+        "slug": "thu-thach-tren-xu-ngan-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Nha-Dam-Thai-Son_Thu-Thach-Tren-Xu-Ngan-Hoa_01-1-324x160.jpg"
+      }
+    ]
+  },
+  "tim-vui-mot-chon-que": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "RỦ NHAU ĐI CÂU TÔM",
+      "url": "#/bai/ru-nhau-di-cau-tom"
+    },
+    "next": {
+      "title": "NÉT DUYÊN THẦM KÍN",
+      "url": "#/bai/net-duyen-tham-kin"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "huong-thanh-cho-ngay-them-mat",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/Sua-Bap-Nep-Thai-Son_Huong-Thanh-Cho-Ngay-Them-Mat_01-4-324x160.jpg"
+      },
+      {
+        "slug": "huong-sac-que-nha",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/Bia-web-1600x800-6-324x160.png"
+      },
+      {
+        "slug": "hat-muoi-huyen-thoai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-bap-thai-son-hat-muoi-huyen-thoai-2-324x160.jpg"
+      }
+    ]
+  },
+  "tro-ve-voi-gia-tri-thuan-khiet": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "HƯƠNG XƯA NGÀY CŨ",
+      "url": "#/bai/huong-xua-ngay-cu"
+    },
+    "next": {
+      "title": "BÓNG CỜ NGŨ SẮC ĐÓN XUÂN SANG",
+      "url": "#/bai/bong-co-ngu-sac-don-xuan-sang"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "noi-khoi-len-con-gio-tinh-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/12/Nha-Dam-Thai-Son-–-Noi-Khoi-Len-Ngon-Gio-Tinh-Thuong-01-324x160.jpg"
+      },
+      {
+        "slug": "am-thuc-xu-hue",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1-324x160.png"
+      },
+      {
+        "slug": "huong-xua-ngay-cu",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/01/Sua-Bap-Nep-Thai-Son-Huong-Xua-Ngay-Cu-01-324x160.jpg"
+      }
+    ]
+  },
+  "trong-nang-mien-cao-mua-vang-da-den": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "THĂM XỨ HOA VÀNG VỚI CỎ XANH",
+      "url": "#/bai/tham-xu-hoa-vang-voi-co-xanh"
+    },
+    "next": {
+      "title": "PHỐ NÚI CÙNG NHỮNG MÙA HOA",
+      "url": "#/bai/pho-nui-cung-nhung-mua-hoa"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      },
+      {
+        "slug": "ve-mien-nang-gio-than-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/03/Nha-Dam-Thai-Son-–-Ve-Mien-Nang-Gio-Than-Thuong-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-02-1024x682.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2020/09/Mon-Ngon-Que-Viet-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-03-1024x682.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "thuong-nho-mien-tay",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/H-036-copy-a-324x160.jpg"
+      },
+      {
+        "slug": "vi-dang-thanh-tao",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/07/Nha-Dam-Mu-Trom-Thai-Son-Vi-Dang-Thanh-Tao_02-1-324x160.jpg"
+      },
+      {
+        "slug": "ngot-bui-nhu-tinh-me",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Nha-Dam-Thai-Son-Ngot-Bui-Nhu-Tinh-Me-01-2-324x160.jpg"
+      }
+    ]
+  },
+  "tu-vung-chiem-trung-ngay-xua": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "HƯƠNG SEN ĐỒNG THÁP",
+      "url": "#/bai/huong-sen-dong-thap"
+    },
+    "next": {
+      "title": "NGHỆ NHÂN PHƯỜNG ĐÚC",
+      "url": "#/bai/nghe-nhan-phuong-duc"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "xuan-doan-vien-tet-sum-vay",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/01/Mon-Ngon-Que-Viet-–-Xuan-Doan-Vien-Tet-Sum-Vay-324x160.jpg"
+      },
+      {
+        "slug": "mot-lang-nghe-dep-nhu-co-tich",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Mot-Lang-Nghe-Dep-Nhu-Co-Tich-002-324x160.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-324x160.png"
+      }
+    ]
+  },
+  "ve-mien-dat-vo-troi-van": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "ĐÔI ĐŨA MỘC MẠC TÌNH QUÊ",
+      "url": "#/bai/doi-dua-trong-van-hoa-am-thuc-viet"
+    },
+    "next": {
+      "title": "RONG CHƠI TRÊN ĐẤT BẮC",
+      "url": "#/bai/rong-choi-tren-dat-bac"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "hat-nep-deo-thom",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Bia-web-1600x800-8-324x160.png"
+      },
+      {
+        "slug": "huong-thanh-cho-ngay-them-mat",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/Sua-Bap-Nep-Thai-Son_Huong-Thanh-Cho-Ngay-Them-Mat_01-4-324x160.jpg"
+      },
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-324x160.jpg"
+      }
+    ]
+  },
+  "ve-mien-nang-gio-than-thuong": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "NƠI BÌNH YÊN GIỮA PHỐ HỘI",
+      "url": "#/bai/noi-binh-yen-giua-pho-hoi"
+    },
+    "next": {
+      "title": "THĂM XỨ HOA VÀNG VỚI CỎ XANH",
+      "url": "#/bai/tham-xu-hoa-vang-voi-co-xanh"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2020/03/Nha-Dam-Thai-Son-–-Ve-Mien-Nang-Gio-Than-Thuong-02-2-1024x576.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2020/03/Mon-Ngon-Que-Viet-–-Ve-Mien-Nang-Gio-Than-Thuong-03-1-1024x678.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "mot-lang-nghe-dep-nhu-co-tich",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Mot-Lang-Nghe-Dep-Nhu-Co-Tich-002-324x160.jpg"
+      },
+      {
+        "slug": "nhanh-tay-thuong-thuc-loc-troi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/08/anh-bia-1620x800-logo-ben-phai-NHANH-TAY-TT-LOC-TROI-a-324x160.jpg"
+      },
+      {
+        "slug": "ru-nhau-di-cau-tom",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/1-XH-Ru-Nhau-Di-Cau-Tom-1-A--324x160.jpg"
+      }
+    ]
+  },
+  "vi-chua-thanh-mat-cho-ngay-vui": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "NÉT DUYÊN THẦM KÍN",
+      "url": "#/bai/net-duyen-tham-kin"
+    },
+    "next": {
+      "title": "THƯƠNG SỢI MUỐNG XANH",
+      "url": "#/bai/thuong-soi-muong-xanh"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [],
+    "recommended": [
+      {
+        "slug": "huong-tet-mien-thuong",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/01/Mon-Ngon-Que-Viet-–-Huong-Tet-Mien-Thuong-01-324x160.jpg"
+      },
+      {
+        "slug": "dem-hoi-trang-ram",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/09/banh-trung-thu-thuong-hieu-givral-a-324x160.jpg"
+      },
+      {
+        "slug": "huong-thanh-cho-ngay-them-mat",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/06/Sua-Bap-Nep-Thai-Son_Huong-Thanh-Cho-Ngay-Them-Mat_01-4-324x160.jpg"
+      }
+    ]
+  },
+  "vi-dang-thanh-tao": {
+    "categories": [
+      {
+        "title": "Món ngon quê Việt",
+        "url": "https://thaisonfoods.vn/category/monngonqueviet/"
+      }
+    ],
+    "previous": {
+      "title": "HƯƠNG THANH CHO NGÀY THÊM MÁT",
+      "url": "#/bai/huong-thanh-cho-ngay-them-mat"
+    },
+    "next": {
+      "title": "MÓN ĂN HUYỀN THOẠI",
+      "url": "#/bai/mon-an-huyen-thoai"
+    },
+    "side": [
+      {
+        "slug": "lieu-ai-do-co-cam-long",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2022/05/bunchahanoi-2-696x344.jpg"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.jpg"
+      },
+      {
+        "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.jpg"
+      },
+      {
+        "slug": "doc-dao-dac-san-vung-tay-nguyen",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2022/06/M-221-a-1024x768.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "niem-vui-ngay-mua",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/07/Sua-Bap-Thai-Son-Mon-Ngon-Que-Viet-03-324x160.jpg"
+      },
+      {
+        "slug": "ngot-ngao-nhu-long-me-thien-nhien",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/01/08-324x160.png"
+      },
+      {
+        "slug": "bun-cha-ca-quy-nhon",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-324x160.jpg"
+      }
+    ]
+  },
+  "vi-ngon-thanh-mat-tu-thien-nhien": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "XUÂN ĐOÀN VIÊN, TẾT SUM VẦY",
+      "url": "#/bai/xuan-doan-vien-tet-sum-vay"
+    },
+    "next": {
+      "title": "NGỌT NGÀO NHƯ LÒNG MẸ THIÊN NHIÊN",
+      "url": "#/bai/ngot-ngao-nhu-long-me-thien-nhien"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2022/04/goi-nha-dam-mang-huong-vi-thanh-tao-nhe-nhang-du-mau-sac-1024x768.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2022/04/Nha-Dam-Mu-Trom-Thai-Son-1024x768.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "tim-vui-mot-chon-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/07/Sua-Bap-Nep-Thai-Son-Tim-Vui-Mot-Chon-Que-01-324x160.jpg"
+      },
+      {
+        "slug": "tu-vung-chiem-trung-ngay-xua",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Thai-Son_Tu-Vung-Chiem-Trung-Ngay-Xua_01-324x160.jpg"
+      },
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-324x160.png"
+      }
+    ]
+  },
+  "xanh-luy-tre-lang": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "NIỀM VUI NGÀY MÙA",
+      "url": "#/bai/niem-vui-ngay-mua"
+    },
+    "next": {
+      "title": "HẠT GẠO LÀNG TA",
+      "url": "#/bai/hat-gao-lang-ta"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2020/10/Sua-Bap-Thai-Son-Xanh-Luy-Tre-Lang-03-1024x684.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "ra-di-muon-neo-don-xuan-ve",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/01/Sua-Bap-Thai-Son-Ra-Di-Muon-Neo-Don-Xuan-Ve-02-324x160.jpg"
+      },
+      {
+        "slug": "nhanh-tay-thuong-thuc-loc-troi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/08/anh-bia-1620x800-logo-ben-phai-NHANH-TAY-TT-LOC-TROI-a-324x160.jpg"
+      },
+      {
+        "slug": "thu-thach-tren-xu-ngan-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Nha-Dam-Thai-Son_Thu-Thach-Tren-Xu-Ngan-Hoa_01-1-324x160.jpg"
+      }
+    ]
+  },
+  "xuan-doan-vien-tet-sum-vay": {
+    "categories": [
+      {
+        "title": "Lối sống",
+        "url": "#/chuyen-muc/loi-song/xu-huong"
+      }
+    ],
+    "previous": {
+      "title": "NGỌT NGÀO CÂY TRÁI MIỀN TÂY",
+      "url": "#/bai/ngot-ngao-cay-trai-mien-tay"
+    },
+    "next": {
+      "title": "VỊ NGON THANH MÁT TỪ THIÊN NHIÊN",
+      "url": "#/bai/vi-ngon-thanh-mat-tu-thien-nhien"
+    },
+    "side": [
+      {
+        "slug": "huong-que-vuong-van-niu-chan-ai",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/Bia-web-1600x800-1-696x348.png"
+      },
+      {
+        "slug": "ngon-mai-mon-qua-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/07/1920x909-TRANG-CHU-TSG-1-1-696x330.png"
+      },
+      {
+        "slug": "ngot-lam-tinh-que",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/04/ANH-BAI-VIET-696x344.png"
+      },
+      {
+        "slug": "cung-co-hoa-thay-mau-ao-moi",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2026/02/anh-2-2-696x344.png"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2022/01/Mon-Ngon-Que-Viet-–-Xuan-Doan-Vien-Tet-Sum-Vay-02-1024x613.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "huong-xua-ngay-cu",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/01/Sua-Bap-Nep-Thai-Son-Huong-Xua-Ngay-Cu-01-324x160.jpg"
+      },
+      {
+        "slug": "nghe-nhan-phuong-duc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/03/Sua-Bap-Thai-Son-Nghe-Nhan-Phuong-Duc-03-324x160.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-324x160.jpg"
+      }
+    ]
+  },
+  "xuan-ve-mien-son-cuoc": {
+    "categories": [
+      {
+        "title": "Trải Nghiệm",
+        "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+      }
+    ],
+    "previous": {
+      "title": "NƠI KHỞI LÊN CƠN GIÓ TÌNH THƯƠNG",
+      "url": "#/bai/noi-khoi-len-con-gio-tinh-thuong"
+    },
+    "next": {
+      "title": "NƠI BÌNH YÊN GIỮA PHỐ HỘI",
+      "url": "#/bai/noi-binh-yen-giua-pho-hoi"
+    },
+    "side": [
+      {
+        "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2023/01/cover-lua-696x348.jpg"
+      },
+      {
+        "slug": "pho-nui-cung-nhung-mua-hoa",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.png"
+      },
+      {
+        "slug": "trong-nang-mien-cao-mua-vang-da-den",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Sua-Bap-Thai-Son-–-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.jpg"
+      },
+      {
+        "slug": "tham-xu-hoa-vang-voi-co-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.jpg"
+      }
+    ],
+    "figures": [
+      "https://thaisonfoods.vn/wp-content/uploads/2020/10/Sua-Bap-Nep-Thai-Son-Xuan-Ve-Mien-Son-Cuoc-01-1024x685.jpg",
+      "https://thaisonfoods.vn/wp-content/uploads/2020/10/Sua-Bap-Nep-Thai-Son-Xuan-Ve-Mien-Son-Cuoc-03-1024x684.jpg"
+    ],
+    "recommended": [
+      {
+        "slug": "mon-ngon-tu-sen-tinh-hoa-cua-am-thuc-viet",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2019/07/Nha-Dam-Mu-Trom-Thai-Son-Ngat-Huong-Am-Thuc-Tu-Sen-01-324x160.jpg"
+      },
+      {
+        "slug": "thuong-soi-muong-xanh",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/12/2-a-324x160.jpg"
+      },
+      {
+        "slug": "huong-sac-co-do",
+        "img": "https://thaisonfoods.vn/wp-content/uploads/2018/02/Mon-Ngon-Que-Viet-Huong-Sac-Co-Do-01-324x160.jpg"
+      }
+    ]
+  }
+}

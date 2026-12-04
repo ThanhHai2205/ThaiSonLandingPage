@@ -1,0 +1,105 @@
+import { useEffect, useState } from "react";
+import TS from "../data.js";
+import thumbnails from "./thumbnails.json";
+
+
+export const UP = "https://thaisonfoods.vn/wp-content/uploads/";
+export const ext = { target: "_blank", rel: "noopener noreferrer" };
+/* Trang nội bộ (#/...) mở tại chỗ, liên kết ngoài mở tab mới */
+export const link = (url) => (url && !url.startsWith("#") ? { href: url, ...ext } : { href: url || undefined });
+
+/* ---------- Biểu tượng ---------- */
+export const SOCIAL = ["facebook", "instagram", "pinterest", "youtube"];
+export const SOC_NAME = { facebook: "Facebook", instagram: "Instagram", pinterest: "Pinterest", youtube: "Youtube" };
+export function Icon({ k }) {
+  const glyphs = { facebook: "\ue818", instagram: "\ue81d", pinterest: "\ue825", youtube: "\ue836" };
+  return <i className={`social-icon social-icon-${k}`} aria-hidden="true">{glyphs[k]}</i>;
+}
+export function Socials({ className, hrefs = TS.social }) {
+  return (
+    <div className={className}>
+      {SOCIAL.map((k) => <a key={k} href={hrefs[k]} aria-label={SOC_NAME[k]} {...ext}><Icon k={k} /></a>)}
+    </div>
+  );
+}
+export const Chev = ({ dir = "r" }) => (
+  <svg viewBox="0 0 8 8" aria-hidden="true"><path d={dir === "r" ? "M2.5 1l3 3-3 3" : "M5.5 1l-3 3 3 3"} /></svg>
+);
+
+/* ---------- Khối ---------- */
+/* solo: tiêu đề đứng riêng (cách khối sau 48px); không solo: nằm trong khối bài (26px) */
+export function BlockTitle({ children, solo, href }) {
+  return <h4 className={solo ? "bt solo" : "bt"}>{href ? <a href={href}>{children}</a> : <span>{children}</span>}</h4>;
+}
+
+/* Ảnh hiển thị bằng nền (giống ảnh trong các khối của trang gốc) */
+export function Pic({ src, w, h, href, pos, contain, className = "", style, label }) {
+  const st = { backgroundImage: `url("${src}")`, aspectRatio: w && h ? `${w} / ${h}` : undefined, ...(pos && { backgroundPosition: pos }), ...style };
+  const cls = `pic${contain ? " contain" : ""} ${className}`.trim();
+  return href
+    ? <a className={cls} style={st} {...link(href)} aria-label={label} />
+    : <div className={cls} style={st} role={label ? "img" : undefined} aria-label={label} />;
+}
+
+/* Một bài: ảnh 324×160 + tiêu đề */
+export function Post({ p, center, badge, last }) {
+  return (
+    <div className={`mod${center ? " c" : ""}${last ? " last" : ""}`}>
+      <a className="th" href={p.url} title={p.title}>
+        <img src={p.thumbnail || thumbnails[p.slug] || p.img} alt={p.title} loading="lazy" referrerPolicy="no-referrer" />
+        {badge && <span className="badge">{badge}</span>}
+      </a>
+      <h3><a href={p.url} title={p.title}>{p.title}</a></h3>
+    </div>
+  );
+}
+
+/* Lưới bài có nút trang trước / sau (như các khối ajax của tagDiv) */
+export function Posts({ posts, cols = 3, per = cols, pager = true, center, className = "" }) {
+  const [page, setPage] = useState(0);
+  const pages = Math.max(1, Math.ceil(posts.length / per));
+  const shown = posts.slice(page * per, page * per + per);
+  return (
+    <div className={className}>
+      <div className={shown.length > cols && !(pager && pages > 1) ? "grid multi" : "grid"} style={{ "--n": cols }}>
+        {shown.map((p, k) => <Post key={p.slug} p={p} center={center} last={k >= Math.floor((shown.length - 1) / cols) * cols} />)}
+      </div>
+      {pager && pages > 1 && (
+        <div className="pager">
+          <button type="button" aria-label="Trang trước" disabled={page === 0} onClick={() => setPage(page - 1)}><Chev dir="l" /></button>
+          <button type="button" aria-label="Trang sau" disabled={page >= pages - 1} onClick={() => setPage(page + 1)}><Chev /></button>
+        </div>
+      )}
+    </div>
+  );
+}
+
+/* Slider chuyển ảnh mờ dần (Revolution Slider trên trang gốc) */
+export function Slider({ slides, w, h, className = "", delay = 5000 }) {
+  const [i, setI] = useState(0);
+  useEffect(() => {
+    if (slides.length < 2) return;
+    const t = setInterval(() => setI((x) => (x + 1) % slides.length), delay);
+    return () => clearInterval(t);
+  }, [slides.length, delay]);
+  return (
+    <div className={`slider ${className}`.trim()} style={{ aspectRatio: `${w} / ${h}`, maxHeight: className.includes("capped") ? h : undefined }}>
+      {slides.map((s, k) => {
+        const props = { className: `slide${k === i ? " on" : ""}`, style: { backgroundImage: `url("${s.img}")` }, "aria-label": s.title, "aria-hidden": k !== i };
+        return s.url ? <a key={s.img} {...props} {...link(s.url)} /> : <div key={s.img} {...props} role="img" />;
+      })}
+      {slides.length > 1 && <>
+        <button type="button" className="slider-control prev" aria-label="Ảnh trước" onClick={() => setI((i + slides.length - 1) % slides.length)}><Chev dir="l" /></button>
+        <button type="button" className="slider-control next" aria-label="Ảnh sau" onClick={() => setI((i + 1) % slides.length)}><Chev /></button>
+      </>}
+    </div>
+  );
+}
+
+/* Bài mới nhất trước */
+export const byDate = (a, b) => (b.date || "").localeCompare(a.date || "");
+export const sectionPosts = (s) => s.groups.flatMap((g) => g.posts).sort(byDate);
+export const groupPosts = (g) => [...g.posts].sort(byDate);
+export const allPosts = () => TS.sections.flatMap(sectionPosts).sort(byDate);
+export const section = (id) => TS.sections.find((s) => s.id === id);
+export const group = (sid, name) => section(sid).groups.find((g) => g.name === name);

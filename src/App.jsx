@@ -1,73 +1,38 @@
-import { Suspense, lazy, useEffect, useLayoutEffect, useRef } from "react";
-/* Giao diện theo bản mẫu "Trang chủ" & "Trang bài viết" */
-import Header from "./que/Header.jsx";
-import Home from "./que/Home.jsx";
-import Footer, { FooterSlim } from "./que/Footer.jsx";
-import ToTop from "./components/ToTop.jsx";
-import { ScrollBar, useFx } from "./que/fx.jsx";
+import { Suspense, lazy, useLayoutEffect } from "react";
+/* Giao diện giống thaisonfoods.vn */
+import { Footer, Header, Up } from "./site/Layout.jsx";
+import { GroupPage, Home, SectionPage } from "./site/Pages.jsx";
 import { findPost } from "./data.js";
-import { flushPending } from "./nav.js";
 import { useRoute } from "./router.js";
 import { loadChunk } from "./chunk.js";
 
-const Article = lazy(loadChunk(() => import("./que/ArticlePage.jsx")));
-const Category = lazy(loadChunk(() => import("./que/CategoryPage.jsx")));
-
-const HOME_TITLE = "Thái Sơn Foods | Món ngon quê Việt";
+const Article = lazy(loadChunk(() => import("./site/ArticlePage.jsx")));
 
 export default function App() {
   const route = useRoute();
-  const prev = useRef(null);
-  const homeY = useRef(0);
-  useFx();
-
-  /* Ghi nhớ vị trí cuộn trên trang chủ để quay lại đúng chỗ */
-  useEffect(() => {
-    if (route.name !== "home") return;
-    const on = () => { homeY.current = window.scrollY; };
-    window.addEventListener("scroll", on, { passive: true });
-    return () => window.removeEventListener("scroll", on);
-  }, [route.name]);
 
   useLayoutEffect(() => {
-    const from = prev.current;
-    prev.current = route;
-    if (route.name !== "home") {
-      window.scrollTo({ top: 0, behavior: "instant" });
-      return;
-    }
-    document.title = HOME_TITLE;
-    if (!from) return; // lần tải đầu: trình duyệt tự xử lý neo
-    requestAnimationFrame(() => {
-      if (flushPending()) return;
-      if (route.anchor === "top") return window.scrollTo({ top: 0 });
-      if (from.name !== "home") return window.scrollTo({ top: homeY.current, behavior: "instant" });
-      if (route.anchor) document.getElementById(route.anchor)?.scrollIntoView();
-    });
-  }, [route]);
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }, [route.name, route.slug, route.section, route.group]);
 
-  const sectionId =
+  const current =
     route.name === "article" ? findPost(route.slug)?.section.id :
     route.name === "category" ? route.section : null;
 
   let page;
   if (route.name === "article") page = <Article slug={route.slug} />;
   else if (route.name === "page") page = <Article slug={route.slug} page />;
-  else if (route.name === "category") page = <Category sectionId={route.section} groupSlug={route.group} />;
+  else if (route.name === "category") page = route.group ? <GroupPage sid={route.section} slug={route.group} /> : <SectionPage id={route.section} />;
+  else page = <Home />;
 
   return (
     <>
-      <ScrollBar />
-      <Header routeSection={sectionId} />
+      <Header current={current} />
       <main>
-        {page ? (
-          <Suspense fallback={<div className="art-loading"><span /></div>}>{page}</Suspense>
-        ) : (
-          <Home />
-        )}
+        <Suspense fallback={<div className="loading" />}>{page}</Suspense>
       </main>
-      {route.name === "article" ? <FooterSlim /> : <Footer />}
-      <ToTop />
+      <Footer />
+      <Up />
     </>
   );
 }

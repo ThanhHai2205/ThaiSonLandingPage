@@ -1,10 +1,12 @@
 /* Nội dung lấy nguyên văn từ https://thaisonfoods.vn — ảnh dùng trực tiếp từ máy chủ thaisonfoods.vn */
+import DATES from "./post-dates.js";
+
 const SITE = "https://thaisonfoods.vn";
 const UP = SITE + "/wp-content/uploads/";
 
 function p(title, slug, img, excerpt) {
   const id = slug.split("/").filter(Boolean).join("/");
-  return { title, slug: id, url: `#/bai/${id}`, src: SITE + slug, img: UP + img, excerpt };
+  return { title, slug: id, url: `#/bai/${id}`, src: SITE + slug, img: UP + img, excerpt, date: DATES[id] || "" };
 }
 
 const TS = {
