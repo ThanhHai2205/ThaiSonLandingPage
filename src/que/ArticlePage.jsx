@@ -148,7 +148,7 @@ export default function ArticlePage({ slug, page = false }) {
 
       {!page && a.cover && (
         <div className="q-wrap">
-          <Photo src={a.cover} alt={title} className="q-art-cover" eager data-parallax />
+          <Photo src={a.cover} alt={title} className="q-art-cover" eager />
         </div>
       )}
 

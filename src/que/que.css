@@ -223,7 +223,7 @@ a:hover > .q-photo img { transform: scale(1.04); }
 .q-crumbs a[aria-current] { color: var(--q-ink); }
 .q-art-head h1 { margin: 10px 0 6px; font-family: var(--q-serif); font-weight: 500; font-size: clamp(36px, 4.6vw, 58px); line-height: 1.15; color: var(--q-ink); max-width: 22ch; }
 .q-art-meta { font-size: 13.5px; color: var(--q-muted); }
-.q-art-cover { aspect-ratio: 7 / 3; border-radius: 24px; background: #E9D9AC; }
+.q-art-cover { aspect-ratio: 2 / 1; border-radius: 24px; background: #E9D9AC; }
 
 .q-art-grid { display: grid; grid-template-columns: minmax(0, 760px) 340px; justify-content: space-between; gap: 64px; align-items: start; padding-top: 56px; padding-bottom: 88px; }
 .q-art-grid.solo { grid-template-columns: minmax(0, 760px); }
@@ -373,5 +373,5 @@ a:hover > .q-photo img { transform: scale(1.04); }
   .q-about { justify-content: center; text-align: center; }
   .q-about-logo { flex-basis: 128px; height: 128px; }
   .q-gallery > div { grid-template-columns: 1fr; }
-  .q-art-cover { aspect-ratio: 4 / 3; border-radius: 18px; }
+  .q-art-cover { border-radius: 18px; }
 }

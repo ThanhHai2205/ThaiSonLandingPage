@@ -1,9 +1,10 @@
 /*
  * Tải nguyên văn nội dung bài viết từ thaisonfoods.vn về src/articles/*.json
- * Chạy: node scripts/scrape-articles.mjs
+ * Chạy: node scripts/scrape-articles.mjs            (tải lại tất cả)
+ *       node scripts/scrape-articles.mjs --missing  (chỉ tải bài chưa có file .json)
  * Chỉ lấy lại nội dung (chữ + ảnh) — không sửa, không thêm chữ.
  */
-import { mkdir, writeFile } from "node:fs/promises";
+import { access, mkdir, writeFile } from "node:fs/promises";
 import { parse } from "node-html-parser";
 import TS from "../src/data.js";
 
@@ -15,7 +16,7 @@ const slugOf = (url) => url.replace(SITE, "").replace(/^\/|\/$/g, "");
 
 /* Danh sách cần tải: mọi bài trong data + bài của slider + trang chính sách */
 const pages = new Map();
-TS.sections.forEach((s) => s.groups.forEach((g) => g.posts.forEach((p) => pages.set(slugOf(p.url), p.url))));
+TS.sections.forEach((s) => s.groups.forEach((g) => g.posts.forEach((p) => pages.set(p.slug, p.src))));
 Object.values(TS.products).forEach((p) => p.slides?.forEach((s) => s.url.startsWith(SITE) && pages.set(slugOf(s.url), s.url)));
 pages.set("chinh-sach", TS.contact.policy);
 const known = new Set(pages.keys());
@@ -140,7 +141,14 @@ async function scrape(slug, url) {
 }
 
 await mkdir(OUT, { recursive: true });
-const list = [...pages.entries()];
+const exists = (slug) => access(new URL(`${slug}.json`, OUT)).then(() => true, () => false);
+let list = [...pages.entries()];
+if (process.argv.includes("--missing")) {
+  const have = await Promise.all(list.map(([slug]) => exists(slug)));
+  list = list.filter((_, i) => !have[i]);
+  pages.clear();
+  list.forEach(([slug, url]) => pages.set(slug, url));
+}
 let done = 0;
 const failed = [];
 async function worker() {
