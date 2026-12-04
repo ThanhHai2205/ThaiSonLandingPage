@@ -1,9 +1,14 @@
 import { useEffect } from "react";
-import TS from "../data.js";
-import { BlockTitle, Icon as SocIcon, Pic, Post, Posts, Slider, UP, allPosts, ext, groupPosts, section, sectionPosts } from "./parts.jsx";
+import TS, { findPost } from "../data.js";
+import { BlockTitle, Pic, Post, Posts, Slider, UP, allPosts, ext, groupPosts, section, sectionPosts } from "./parts.jsx";
 import xanhLotusMilk from "../assets/images/xanh-lotus-milk.png";
-import heroXuanDoanVien from "../assets/images/Mon-Ngon-Que-Viet-–-Xuan-Doan-Vien-Tet-Sum-Vay-01.jpg";
-import heroHuongSacQueNha from "../assets/images/Bia-web-1600x800-6.png";
+/* Ảnh slider trang chủ: bản nhẹ của anh01, anh02, anh3, anh4 trong src/assets/HomePage */
+import slide1 from "../assets/HomePage/web/slide-1.jpg";
+import slide2 from "../assets/HomePage/web/slide-2.jpg";
+import slide3 from "../assets/HomePage/web/slide-3.jpg";
+import slide4 from "../assets/HomePage/web/slide-4.jpg";
+import taoDo from "../assets/HomePage/web/taodo.jpg";
+import suaHatSen from "../assets/HomePage/web/suahoasen.jpg";
 
 
 const W = ({ children, className = "" }) => <div className={`w ${className}`.trim()}>{children}</div>;
@@ -33,15 +38,36 @@ function Group({ sid, i, side, sideLeft, pager = true, desc = "before", title = 
 }
 
 /* ================= Trang chủ ================= */
+/* Hoa anh đào (1620×800) hẹp hơn khung 1100×440: canh pos để giữ logo và bông hoa */
 const HERO = [
-  heroXuanDoanVien,
-  UP + "2019/01/Bia-web-1600x800-4.png",
-  UP + "2019/01/Sua-Bap-Nep-Thai-Son-Mon-Ngon-Ngay-Tet-001-1.jpg",
-  UP + "2019/01/Sua-Bap-Nep-Thai-Son-Huong-Xua-Ngay-Cu-01.jpg",
-  heroHuongSacQueNha,
-].map((img) => ({ img, title: "Thái Sơn Foods" }));
+  { img: slide1, title: "Hoa hướng dương" },
+  { img: slide2, title: "Con đường hoa giữa đồng lúa" },
+  { img: slide3, title: "Hoa anh đào", pos: "50% 25%" },
+  { img: slide4, title: "Mùa hoa cải vùng cao" },
+];
 
 const MAP = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.1010580703733!2d106.66619501526039!3d10.803571561645134!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x317529251285d477%3A0xad75035472220baa!2zQ8O0bmcgVHkgVG5oaCBUaOG7sWMgUGjhuqltIFRow6FpIFPGoW4!5e0!3m2!1svi!2s!4v1613812578679!5m2!1svi!2s";
+
+/* Ô "Mua ngay": chữ dựng bằng HTML để đậm, rõ (thay ảnh cart-3.png chữ mảnh, mờ) */
+function ShopCard() {
+  return (
+    <a className="shop-card" href={TS.shop} {...ext}>
+      <span className="sc-in">
+        <b className="sc-title">MUA NGAY TẠI</b>
+        <b className="sc-url">SHOP.THAISONFOODS.VN</b>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M2 3h3l2.7 11.4a1.5 1.5 0 0 0 1.5 1.1h8.6a1.5 1.5 0 0 0 1.5-1.1L21.5 7H6" />
+          <circle cx="9.5" cy="20" r="1.6" />
+          <circle cx="17.5" cy="20" r="1.6" />
+        </svg>
+      </span>
+    </a>
+  );
+}
+
+/* Đường dẫn trang "Xem tất cả": theo mục, hoặc "moi-nhat" = mọi bài */
+const ALL = "tat-ca";
+const allUrl = (sid) => `#/chuyen-muc/${sid}/${ALL}`;
 
 export function Home() {
   useEffect(() => { document.title = "Thái Sơn Foods | Món ngon quê Việt"; }, []);
@@ -54,16 +80,16 @@ export function Home() {
         <Pic src={xanhLotusMilk} w={324} h={550} pos="50% 0" className="side blk" />
         <div className="two">
           <BlockTitle>Bài viết mới nhất</BlockTitle>
-          <Posts posts={allPosts().slice(0, 4)} cols={2} per={4} pager={false} className="blk" />
+          <Posts posts={allPosts().slice(0, 4)} cols={2} per={4} pager={false} className="blk" more={allUrl("moi-nhat")} />
         </div>
       </div>
 
       <BlockTitle solo href={ls.url}>Lối Sống</BlockTitle>
       <Desc>{TS.intro}</Desc>
       <S32 />
-      <Posts posts={sectionPosts(ls)} cols={3} className="blk" />
+      <Posts posts={sectionPosts(ls)} cols={3} className="blk" more={allUrl(ls.id)} />
 
-      <Pic src={UP + "2026/12/td-1100x440-1.jpg"} w={1068} h={400} className="blk h-td" style={{ backgroundSize: "100% auto" }} />
+      <Pic src={taoDo} w={1920} h={880} className="blk h-td" label="Nước giải khát táo đỏ hạt chia Thái Sơn" />
       <div className="sq3 blk">
         {["2021/01/Nha-Dam-Mu-Trom-Thai-Son-Mon-Ngon-Que-Viet-2020-1.jpg", "2021/01/Nha-Dam-Mu-Trom-Thai-Son-Mon-Ngon-Que-Viet-2020-2.jpg", "2022/12/TC_ADS-500x500-SAM-LA-HAN-221201.png"]
           .map((s) => <Pic key={s} src={UP + s} w={329} h={330} />)}
@@ -71,14 +97,14 @@ export function Home() {
       <S32 />
 
       <BlockTitle solo href={mn.url}>Món ngon quê Việt</BlockTitle>
-      <Posts posts={sectionPosts(mn)} cols={3} className="blk" />
+      <Posts posts={sectionPosts(mn)} cols={3} className="blk" more={allUrl(mn.id)} />
       <Pic src={UP + "2021/01/banner-mon-ngon-que-viet-3.jpg"} w={1068} h={350} pos="50% 0" className="blk hide-m" />
       <S32 />
 
       <BlockTitle solo href={tn.url}>Trải nghiệm</BlockTitle>
-      <a className="img-link" href="https://yoomilk.vn/" {...ext}><img src={UP + "2026/12/shs-1100x440-1.jpg"} alt="Sữa hạt sen Thái Sơn" width="1100" height="440" style={{ aspectRatio: "1100 / 440" }} /></a>
+      <a className="img-link" href="https://yoomilk.vn/" {...ext}><img src={suaHatSen} alt="Sữa hạt sen Thái Sơn" width="1100" height="440" style={{ aspectRatio: "1100 / 440" }} /></a>
       <S32 /><S32 />
-      <Posts posts={sectionPosts(tn)} cols={3} className="blk" />
+      <Posts posts={sectionPosts(tn)} cols={3} className="blk" more={allUrl(tn.id)} />
 
       <div className="connect">
         <div>
@@ -86,10 +112,7 @@ export function Home() {
           <div className="map blk hide-m"><iframe src={MAP} title="Bản đồ Thực Phẩm Thái Sơn" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen /></div>
         </div>
         <div className="c-side">
-          <Pic src={UP + "2021/02/cart-3.png"} w={324} h={330} pos="50% 0" href={TS.shop} label="Cửa hàng Thái Sơn" className="cart" />
-          <div className="soc-sq">
-            {["facebook", "instagram", "pinterest", "youtube"].map((k) => <a key={k} href={TS.social[k]} aria-label={k} {...ext}><SocIcon k={k} /></a>)}
-          </div>
+          <ShopCard />
         </div>
       </div>
     </W>
@@ -206,16 +229,23 @@ export function SectionPage({ id }) {
   return P ? <div className="sec">{<P />}</div> : null;
 }
 
-/* ================= Trang danh mục con ================= */
+/* ============ Trang danh mục con / tất cả bài viết ============ */
 export function GroupPage({ sid, slug }) {
   const s = section(sid);
   const g = s?.groups.find((x) => x.slug === slug);
-  useEffect(() => { if (g) document.title = `${g.name} | Thái Sơn Foods`; }, [g]);
-  if (!g) return null;
+  const all = slug === ALL && (s || sid === "moi-nhat");
+  const heading = all ? (s ? s.name : "Bài viết mới nhất") : null;
+  const name = heading || g?.name;
+  useEffect(() => { if (name) document.title = `${name} | Thái Sơn Foods`; }, [name]);
+  if (!g && !all) return null;
+  const posts = g ? groupPosts(g) : s ? sectionPosts(s) : allPosts();
   return (
     <W className="cat">
-      <div className="grid">
-        {groupPosts(g).map((p) => <Post key={p.slug} p={p} badge={g.name} />)}
+      <div>
+        {all && <BlockTitle>{heading} ({posts.length} bài)</BlockTitle>}
+        <div className="grid">
+          {posts.map((p) => <Post key={p.slug} p={p} badge={g ? g.name : findPost(p.slug).group.name} />)}
+        </div>
       </div>
       <aside>
         <Pic src={UP + "2018/12/Sua-bap-nep-thai-son-1-1.jpg"} w={324} h={324} />

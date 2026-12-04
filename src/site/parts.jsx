@@ -46,7 +46,7 @@ export function Post({ p, center, badge, last }) {
   return (
     <div className={`mod${center ? " c" : ""}${last ? " last" : ""}`}>
       <a className="th" href={p.url} title={p.title}>
-        <img src={p.thumbnail || thumbnails[p.slug] || p.img} alt={p.title} loading="lazy" referrerPolicy="no-referrer" />
+        <img src={p.localImg || p.thumbnail || thumbnails[p.slug] || p.img} alt={p.title} loading="lazy" referrerPolicy="no-referrer" />
         {badge && <span className="badge">{badge}</span>}
       </a>
       <h3><a href={p.url} title={p.title}>{p.title}</a></h3>
@@ -55,21 +55,27 @@ export function Post({ p, center, badge, last }) {
 }
 
 /* Lưới bài có nút trang trước / sau (như các khối ajax của tagDiv) */
-export function Posts({ posts, cols = 3, per = cols, pager = true, center, className = "" }) {
+export function Posts({ posts, cols = 3, per = cols, pager = true, center, className = "", more }) {
   const [page, setPage] = useState(0);
   const pages = Math.max(1, Math.ceil(posts.length / per));
   const shown = posts.slice(page * per, page * per + per);
+  const nav = pager && pages > 1 && (
+    <div className="pager">
+      <button type="button" aria-label="Trang trước" disabled={page === 0} onClick={() => setPage(page - 1)}><Chev dir="l" /></button>
+      <button type="button" aria-label="Trang sau" disabled={page >= pages - 1} onClick={() => setPage(page + 1)}><Chev /></button>
+    </div>
+  );
   return (
     <div className={className}>
       <div className={shown.length > cols && !(pager && pages > 1) ? "grid multi" : "grid"} style={{ "--n": cols }}>
         {shown.map((p, k) => <Post key={p.slug} p={p} center={center} last={k >= Math.floor((shown.length - 1) / cols) * cols} />)}
       </div>
-      {pager && pages > 1 && (
-        <div className="pager">
-          <button type="button" aria-label="Trang trước" disabled={page === 0} onClick={() => setPage(page - 1)}><Chev dir="l" /></button>
-          <button type="button" aria-label="Trang sau" disabled={page >= pages - 1} onClick={() => setPage(page + 1)}><Chev /></button>
+      {more ? (
+        <div className="bfoot">
+          {nav}
+          <a className="more" href={more}>Xem tất cả bài viết <Chev /></a>
         </div>
-      )}
+      ) : nav}
     </div>
   );
 }
@@ -81,17 +87,18 @@ export function Slider({ slides, w, h, className = "", delay = 5000 }) {
     if (slides.length < 2) return;
     const t = setInterval(() => setI((x) => (x + 1) % slides.length), delay);
     return () => clearInterval(t);
-  }, [slides.length, delay]);
+  }, [slides.length, delay, i]); // bấm dấu chấm thì đếm giờ lại từ đầu
   return (
     <div className={`slider ${className}`.trim()} style={{ aspectRatio: `${w} / ${h}`, maxHeight: className.includes("capped") ? h : undefined }}>
       {slides.map((s, k) => {
-        const props = { className: `slide${k === i ? " on" : ""}`, style: { backgroundImage: `url("${s.img}")` }, "aria-label": s.title, "aria-hidden": k !== i };
+        const props = { className: `slide${k === i ? " on" : ""}`, style: { backgroundImage: `url("${s.img}")`, backgroundPosition: s.pos }, "aria-label": s.title, "aria-hidden": k !== i };
         return s.url ? <a key={s.img} {...props} {...link(s.url)} /> : <div key={s.img} {...props} role="img" />;
       })}
-      {slides.length > 1 && <>
-        <button type="button" className="slider-control prev" aria-label="Ảnh trước" onClick={() => setI((i + slides.length - 1) % slides.length)}><Chev dir="l" /></button>
-        <button type="button" className="slider-control next" aria-label="Ảnh sau" onClick={() => setI((i + 1) % slides.length)}><Chev /></button>
-      </>}
+      {slides.length > 1 && (
+        <div className="dots">
+          {slides.map((s, k) => <button key={s.img} type="button" className={k === i ? "on" : undefined} aria-label={`Ảnh ${k + 1}`} aria-current={k === i} onClick={() => setI(k)} />)}
+        </div>
+      )}
     </div>
   );
 }

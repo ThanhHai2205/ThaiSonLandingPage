@@ -4,9 +4,14 @@ import DATES from "./post-dates.js";
 const SITE = "https://thaisonfoods.vn";
 const UP = SITE + "/wp-content/uploads/";
 
+/* Ảnh bài lấy từ máy (src/assets) thay cho ảnh trên thaisonfoods.vn */
+const LOCAL_IMG = {
+  "ngon-mai-mon-qua-que": new URL("./assets/HomePage/web/sp13.jpg", import.meta.url).href,
+};
+
 function p(title, slug, img, excerpt) {
   const id = slug.split("/").filter(Boolean).join("/");
-  return { title, slug: id, url: `#/bai/${id}`, src: SITE + slug, img: UP + img, excerpt, date: DATES[id] || "" };
+  return { title, slug: id, url: `#/bai/${id}`, src: SITE + slug, img: LOCAL_IMG[id] || UP + img, localImg: LOCAL_IMG[id], excerpt, date: DATES[id] || "" };
 }
 
 const TS = {
