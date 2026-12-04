@@ -11,9 +11,7 @@ function p(title, slug, img, excerpt) {
 
 const TS = {
     shop: "https://shop.thaisonfoods.vn/",
-    /* Sản phẩm giới thiệu ở mỗi mục, giống trang chủ thaisonfoods.vn */
     products: {
-      /* Đầu trang chuyên mục Lối sống: slider 2 ảnh */
       "loi-song": {
         slides: [
           { img: UP + "2026/02/anh-2-2.png", url: "#/bai/cung-co-hoa-thay-mau-ao-moi", alt: "Cùng cỏ hoa thay màu áo mới" },

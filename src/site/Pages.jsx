@@ -2,6 +2,9 @@ import { useEffect } from "react";
 import TS from "../data.js";
 import { BlockTitle, Icon as SocIcon, Pic, Post, Posts, Slider, UP, allPosts, ext, groupPosts, section, sectionPosts } from "./parts.jsx";
 import xanhLotusMilk from "../assets/images/xanh-lotus-milk.png";
+import heroXuanDoanVien from "../assets/images/Mon-Ngon-Que-Viet-–-Xuan-Doan-Vien-Tet-Sum-Vay-01.jpg";
+import heroHuongSacQueNha from "../assets/images/Bia-web-1600x800-6.png";
+
 
 const W = ({ children, className = "" }) => <div className={`w ${className}`.trim()}>{children}</div>;
 const S32 = () => <div className="s32" />;
@@ -31,12 +34,12 @@ function Group({ sid, i, side, sideLeft, pager = true, desc = "before", title = 
 
 /* ================= Trang chủ ================= */
 const HERO = [
-  "2022/01/Mon-Ngon-Que-Viet-–-Xuan-Doan-Vien-Tet-Sum-Vay.jpg",
-  "2019/01/Bia-web-1600x800-4.png",
-  "2019/01/Sua-Bap-Nep-Thai-Son-Mon-Ngon-Ngay-Tet-001-1.jpg",
-  "2019/01/Sua-Bap-Nep-Thai-Son-Huong-Xua-Ngay-Cu-01.jpg",
-  "2018/06/Bia-web-1600x800-6.png",
-].map((s) => ({ img: UP + s, title: "Thái Sơn Foods" }));
+  heroXuanDoanVien,
+  UP + "2019/01/Bia-web-1600x800-4.png",
+  UP + "2019/01/Sua-Bap-Nep-Thai-Son-Mon-Ngon-Ngay-Tet-001-1.jpg",
+  UP + "2019/01/Sua-Bap-Nep-Thai-Son-Huong-Xua-Ngay-Cu-01.jpg",
+  heroHuongSacQueNha,
+].map((img) => ({ img, title: "Thái Sơn Foods" }));
 
 const MAP = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.1010580703733!2d106.66619501526039!3d10.803571561645134!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x317529251285d477%3A0xad75035472220baa!2zQ8O0bmcgVHkgVG5oaCBUaOG7sWMgUGjhuqltIFRow6FpIFPGoW4!5e0!3m2!1svi!2s!4v1613812578679!5m2!1svi!2s";
 

@@ -131,10 +131,11 @@ button { font: inherit; }
 .line { height: 1px; border: 0; background: var(--line); margin: 0 -5px; }
 .video { position: relative; aspect-ratio: 1068 / 601; margin-bottom: 53px; }
 .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.mn-hero { position: relative; aspect-ratio: 1240 / 900; max-height: 900px; }
-.mn-hero img { position: absolute; left: 50%; top: 29.777778%; width: 88.709677%; max-width: 1100px; margin-left: max(-20px, -1.612903%); transform: translateX(-50%); }
+.mn-hero { width: 100%; margin: 48px 0 0; }
+.mn-hero img { width: 100%; height: auto; }
 
 /* Trang chủ */
+.home > .slider:first-child { width: 100vw; max-width: none; left: 50%; transform: translateX(-50%); }
 .home::after { content: ""; display: block; height: 1px; background: var(--line); }
 .home > .sq3 .pic { height: 330px; aspect-ratio: auto !important; }
 .h-latest > .side { margin-top: 70px; }
