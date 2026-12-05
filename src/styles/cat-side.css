@@ -1,0 +1,84 @@
+/* Cột bên trang danh sách bài (components/CatSide.jsx):
+   logo Món ngon quê Việt + khẩu hiệu → cây danh mục → box sản phẩm (hai box đứng yên khi cuộn) */
+.cat-side { display: flex; flex-direction: column; gap: 32px; min-width: 0; }
+.cat-side ul, .tree ul { list-style: none; margin: 0; padding: 0; }
+
+.cs-brand { display: flex; justify-content: center; align-items: center; gap: 18px; }
+.cs-logo { display: block; width: min(140px, 42%); }
+.cs-logo img, .cs-slogan img { width: 100%; height: auto; transition: transform .45s var(--ease-out); }
+.cs-slogan { display: block; width: min(160px, 48%); }
+.cs-logo:hover img { transform: scale(1.04); }
+.cs-slogan:hover img { transform: rotate(-3deg) scale(1.05); }
+
+/* Máy tính / máy tính bảng: ghim cây danh mục + box sản phẩm. Cao hơn màn hình thì cuộn bên trong */
+.cs-stick { display: flex; flex-direction: column; gap: 20px; }
+@media (min-width: 768px) {
+  .cs-stick { position: sticky; top: 12px; max-height: calc(100vh - 24px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+}
+/* Màn hình thấp (laptop): thu gọn để cả hai box nằm trọn trong màn hình */
+@media (min-width: 768px) and (max-height: 1000px) {
+  .cs-stick { gap: 14px; }
+  .cs-stick .tree a { min-height: 30px; padding-top: 4px; padding-bottom: 4px; }
+  .cs-stick .tree ul ul li::after { top: 15px; }
+  .cs-stick .tree ul ul li:last-child::before { height: 16px; }
+  .cs-stick .cbox-h { padding-top: 8px; padding-bottom: 7px; }
+  .cs-stick .cbox-b { padding-top: 6px; padding-bottom: 10px; }
+  .cs-stick .prods ul { gap: 8px 10px; }
+  .cs-stick .pr-img { aspect-ratio: 1 / 1; }
+  .cs-stick .pr-img img { object-position: 50% 30%; }
+  .cs-stick .pr-name { margin-top: 3px; }
+  .cs-stick .pr-shop { height: 32px; margin-top: 10px; }
+}
+
+/* Khung hộp có thanh tiêu đề màu */
+.cbox { border: 1px solid rgba(165, 56, 0, .22); }
+.cbox-h { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 11px 14px 10px; border: 0; background: var(--c); color: #fff; font: 600 15px/18px var(--f); text-transform: uppercase; text-align: left; }
+button.cbox-h { cursor: pointer; }
+button.cbox-h svg { width: 11px; height: 11px; fill: none; stroke: currentColor; stroke-width: 1.8; transform: rotate(90deg); transition: transform .3s; }
+button.cbox-h[aria-expanded="true"] svg { transform: rotate(-90deg); }
+.cbox-b { padding: 8px 12px 12px; }
+
+/* ---------- Cây danh mục ---------- */
+.tree a { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 36px; padding: 6px 8px; border-radius: 4px; color: var(--c); font: 400 15px/20px var(--f); transition: background-color .25s, color .25s; }
+.tree a:hover { background: rgba(165, 56, 0, .08); }
+.tree a.on { background: var(--c); color: #fff; }
+.tree a b { flex: none; min-width: 28px; padding: 0 7px; border-radius: 10px; background: rgba(165, 56, 0, .1); font: 700 12px/20px var(--f); text-align: center; }
+.tree a.on b { background: rgba(255, 255, 255, .22); }
+.cbox-b > a { font-weight: 700; text-transform: uppercase; }
+.t-row { display: flex; align-items: center; gap: 4px; }
+.t-row > a { flex: 1; font-weight: 700; }
+.t-tg { flex: none; display: grid; place-items: center; width: 22px; height: 22px; padding: 0; border: 1.5px solid var(--c); border-radius: 4px; background: #fff; color: var(--c); cursor: pointer; }
+.t-tg svg { width: 9px; height: 9px; fill: none; stroke: currentColor; stroke-width: 1.8; transition: transform .25s; }
+.t-tg[aria-expanded="true"] svg { transform: rotate(90deg); }
+
+/* Đường nhánh: trục dọc + gạch ngang tới từng mục */
+.tree .cbox-b > ul > li { position: relative; margin-top: 4px; }
+.tree ul ul { margin-left: 10px; padding-left: 16px; }
+.tree ul ul li { position: relative; }
+.tree ul ul li::before { content: ""; position: absolute; left: -16px; top: 0; bottom: 0; border-left: 1.5px solid rgba(165, 56, 0, .3); }
+.tree ul ul li::after { content: ""; position: absolute; left: -16px; top: 18px; width: 13px; border-top: 1.5px solid rgba(165, 56, 0, .3); }
+.tree ul ul li:last-child::before { bottom: auto; height: 19px; }
+
+/* ---------- Box sản phẩm ---------- */
+.prods .cbox-b { padding: 12px; }
+.prods ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 10px; }
+.prods li a { display: block; text-align: center; }
+.pr-img { display: block; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 6px; background: #f4f1ee; }
+.pr-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease-out); }
+.prods li a:hover img { transform: scale(1.1); }
+.pr-name { display: block; margin-top: 6px; font: 600 12px/16px var(--f); color: var(--c); text-wrap: balance; }
+.pr-shop { display: flex; justify-content: center; align-items: center; gap: 8px; height: 38px; margin-top: 14px; border: 2px solid var(--c); font: 700 12px/1 var(--f); text-transform: uppercase; transition: background-color .3s, color .3s; }
+.pr-shop svg { width: 8px; height: 8px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.pr-shop:hover { background: var(--c); color: #fff; }
+
+@media (max-width: 1018px) and (min-width: 768px) {
+  .prods ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 767px) {
+  /* Cây danh mục nằm đầu trang, trải hết cả hàng */
+  .cat > .tree { margin-bottom: 24px; }
+  .cat-side { padding-bottom: 8px; }
+}
+@media (hover: none) {
+  .cs-logo:hover img, .cs-slogan:hover img, .prods li a:hover img { transform: none; }
+}

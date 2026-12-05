@@ -107,7 +107,7 @@ button { font: inherit; }
 .pager svg { width: 8px; height: 8px; stroke: currentColor; stroke-width: 1.6; fill: none; }
 
 /* Hàng cuối khối: nút chuyển trang bên trái, "Xem tất cả bài viết" bên phải */
-.bfoot { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 4px; padding-top: 14px; border-top: 1px solid var(--line); }
+.bfoot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-top: 4px; padding-top: 14px; border-top: 1px solid var(--line); }
 /* "Xem tất cả N bài viết" + mũi tên trong vòng tròn */
 .see-all { display: inline-flex; align-items: center; gap: 12px; margin-left: auto; color: var(--c); font: 700 13px/1 var(--f); letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; }
 .sa-txt { padding: 4px 0 3px; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; }
@@ -210,9 +210,6 @@ button { font: inherit; }
 .cat .mod .th { position: relative; aspect-ratio: 324 / 162; }
 .cat .mod .badge { position: absolute; left: 0; bottom: 0; padding: 3px 7px 4px; background: var(--c); color: #fff; font: 600 10px/10px var(--f); }
 .cat .mod h3 { font: 500 20px/24px var(--f-rob); margin-bottom: 0; }
-.author { text-align: center; margin-top: 44px; }
-.author svg { display: block; width: 196px; height: 196px; border-radius: 50%; margin: 0 auto 17px; }
-.author b { display: block; font: 600 18px/21px var(--f-open); color: var(--c); text-transform: uppercase; }
 
 /* ---------- Trang bài viết ---------- */
 .art { width: 1240px; max-width: 100%; margin: 0 auto; padding-top: 32px; display: grid; grid-template-columns: 2fr 1fr; }
@@ -252,6 +249,8 @@ button { font: inherit; }
 .side-list .mod .th { aspect-ratio: 2 / 1; margin-bottom: 25px; }
 .side-list .mod h3 { font: 500 16px/19.2px var(--f); text-align: center; margin: 0; }
 .side-list .pager { justify-content: center; margin: 20px 0 0; }
+.side-list .bfoot { margin-bottom: 32px; }
+.side-list .bfoot .pager { margin: 0; }
 .related { width: 1240px; max-width: 100%; margin: 0 auto; padding: 60px 24px 48px; }
 .rel-title { border: 1px solid rgb(165, 55, 0); padding: 11px 0; margin-bottom: 48px; text-align: center; font: 400 16px/16px var(--f); color: var(--c); text-transform: uppercase; }
 .related .mod .th { aspect-ratio: 324 / 160; }

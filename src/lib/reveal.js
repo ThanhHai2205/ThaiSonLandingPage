@@ -7,7 +7,7 @@ import { useEffect } from "react";
 /* Ảnh: trồi lên + thu nhỏ nhẹ về cỡ thật */
 const IMG = [
   ".slider", ".pic", ".img-link", ".mn-hero", ".video", ".milk", ".mag", ".z-cell",
-  ".art-cover", ".side-badge", ".body .img", ".body .gal", ".connect > *", ".author",
+  ".art-cover", ".side-badge", ".body .img", ".body .gal", ".connect > *", ".cat-side > *",
 ].join(",");
 /* Chữ và khối bài: trồi lên */
 const TEXT = [

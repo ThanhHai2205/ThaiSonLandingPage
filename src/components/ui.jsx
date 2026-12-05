@@ -52,6 +52,14 @@ export function Post({ p, center, badge, last }) {
   );
 }
 
+/* "Xem tất cả N bài viết" */
+export const SeeAll = ({ href, total }) => (
+  <a className="see-all" href={href} aria-label={`Xem tất cả ${total} bài viết`}>
+    <span className="sa-txt">Xem tất cả <b>{total}</b> bài viết</span>
+    <span className="sa-ic" aria-hidden="true"><Chev /></span>
+  </a>
+);
+
 /* Lưới bài có nút trang trước / sau (như các khối ajax của tagDiv).
    more: đường dẫn "Xem tất cả"; total: tổng số bài ở trang đó (mặc định = số bài của khối) */
 export function Posts({ posts, cols = 3, per = cols, pager = true, center, className = "", more, total = posts.length }) {
@@ -72,10 +80,7 @@ export function Posts({ posts, cols = 3, per = cols, pager = true, center, class
       {more ? (
         <div className="bfoot">
           {nav}
-          <a className="see-all" href={more} aria-label={`Xem tất cả ${total} bài viết`}>
-            <span className="sa-txt">Xem tất cả <b>{total}</b> bài viết</span>
-            <span className="sa-ic" aria-hidden="true"><Chev /></span>
-          </a>
+          <SeeAll href={more} total={total} />
         </div>
       ) : nav}
     </div>

@@ -24,10 +24,10 @@ const Logo = ({ src, alt }) => <div className="side blk"><img className="sq-img"
 
 const G = (sid, i) => section(sid).groups[i];
 
-/* Một danh mục con: tiêu đề + lời dẫn + (ảnh | lưới 2 cột); more: thêm nút "Xem tất cả" tới trang danh mục con */
-function Group({ sid, i, side, sideLeft, pager = true, desc = "before", title = true, more }) {
+/* Một danh mục con: tiêu đề + lời dẫn + (ảnh | lưới 2 cột + nút "Xem tất cả" tới trang danh mục con) */
+function Group({ sid, i, side, sideLeft, pager = true, desc = "before", title = true }) {
   const g = G(sid, i);
-  const posts = <div className="two"><Posts posts={groupPosts(g)} cols={2} per={4} pager={pager} className="blk" more={more ? g.url : undefined} /></div>;
+  const posts = <div className="two"><Posts posts={groupPosts(g)} cols={2} per={4} pager={pager} className="blk" more={g.url} /></div>;
   return (
     <>
       {title && <BlockTitle solo href={g.url}>{g.name}</BlockTitle>}
@@ -115,7 +115,7 @@ function MonNgon() {
           {DOI_TAC.map((d) => <Pic key={d.img} src={d.img} w={324} h={324} label={d.label} />)}
         </div>
         <S32 />
-        <Group sid={id} i={2} sideLeft desc="after" more side={<MilkScene name="gaoLut" className="side blk" />} />
+        <Group sid={id} i={2} sideLeft desc="after" side={<MilkScene name="gaoLut" className="side blk" />} />
       </W>
       <W><Bleed src="revslider/mon-ngon-que-viet-slider2/Nha-dam-mu-trom-thai-son-01.webp" /></W>
       <W>
@@ -137,7 +137,7 @@ function TraiNghiem() {
           <iframe src="https://www.youtube.com/embed/Pv2ftquzcp0?playlist=Pv2ftquzcp0&loop=1&rel=0" title="Thái Sơn Foods" referrerPolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen />
         </div>
         <S32 />
-        <Group sid={id} i={0} sideLeft side={<Pic src={docTaoDo} w={324} h={500} style={{ height: 500 }} label="Nước giải khát Táo đỏ hạt chia Thái Sơn" className="side blk" />} />
+        <Group sid={id} i={0} sideLeft side={<Magnifier src={docTaoDo} iw={760} ih={1164} w={324} h={500} label="Nước giải khát Táo đỏ hạt chia Thái Sơn" className="side blk" style={{ height: 500 }} />} />
         <p className="lead">{s.lead}</p>
         <S32 />
         <div className="sq3 tn zoom-row">

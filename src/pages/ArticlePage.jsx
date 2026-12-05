@@ -1,7 +1,7 @@
 import { Fragment, useEffect, useState } from "react";
 import { findPost } from "../content/site.js";
 import { reloadOnce } from "../lib/chunk.js";
-import { Post, Posts, link, sectionPosts } from "../components/ui.jsx";
+import { Post, Posts, SeeAll, allUrl, link, sectionPosts } from "../components/ui.jsx";
 import logoGroup from "../assets/images/brand/logo-thai-son-group.webp";
 
 /* Mỗi bài một file JSON (nội dung + bố cục cột bên), chỉ tải khi mở bài */
@@ -106,13 +106,14 @@ export default function ArticlePage({ slug, page = false }) {
         </div>
         <aside className="art-side">
           <img className="side-badge" src={logoGroup} alt="Thái Sơn Group" width="341" height="341" />
-          <Posts key={slug} posts={others} cols={1} per={4} center className="side-list" />
+          <Posts key={slug} posts={others} cols={1} per={4} center className="side-list" more={allUrl(s.id)} total={list.length} />
         </aside>
       </div>
       {related.length > 0 && (
         <div className="related">
           <div className="rel-title">Bạn có thể thích</div>
           <div className="grid">{related.map((p) => <Post key={p.slug} p={p} center />)}</div>
+          <div className="bfoot"><SeeAll href={g.url} total={g.posts.length} /></div>
         </div>
       )}
     </>
