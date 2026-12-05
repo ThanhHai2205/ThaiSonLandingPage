@@ -93,7 +93,7 @@ export default function ArticlePage({ slug, page = false }) {
     <>
       <div className="art" key={slug}>
         <div className="art-main">
-          <div className="art-cover" style={{ backgroundImage: `url("${cover}")` }} role="img" aria-label={post.title} />
+          <img className="art-cover" src={cover} alt={post.title} decoding="async" />
           <h1>{post.title}</h1>
           <div className="art-cat">Chuyên mục{(layout?.categories || [{ title: g.name, url: g.url }]).map(c => <a key={c.url} href={c.url}>{c.title}</a>)}</div>
           <div className="body">{a.blocks.map((b, i) => <Block key={i} b={b} figures={layout?.figures} />)}</div>

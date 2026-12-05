@@ -1,10 +1,21 @@
+import path from "node:path";
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
+
+const root = path.resolve(".");
+/* Ảnh gốc / file thiết kế đang được chép hoặc lưu bị Windows khóa, làm máy chủ chạy thử
+   sập (EBUSY). Không theo dõi: design/, .cache/, file PSD và ảnh để tạm ở thư mục gốc. */
+const ignoredWatch = (file) => {
+  const rel = path.relative(root, file).split(path.sep);
+  return rel[0] === "design" || rel[0] === ".cache" || /\.psd$/i.test(file)
+    || (rel.length === 1 && /\.(jpe?g|png|webp|gif|tiff?)$/i.test(rel[0]));
+};
 
 export default defineConfig({
   plugins: [react()],
   /* Đường dẫn tương đối: chạy được cả trên GitHub Pages lẫn tên miền riêng */
   base: "./",
+  server: { watch: { ignored: ignoredWatch } },
   build: {
     /* Ảnh nhỏ (logo, chữ mục lục) vẫn để file riêng cho trình duyệt lưu đệm */
     assetsInlineLimit: 2048,

@@ -83,12 +83,13 @@ export function Footer() {
         </p>
         <a className="pol" href={c.policy}>CHÍNH SÁCH BÁN HÀNG</a>
       </div>
-      <div>
+      {/* Mạng xã hội (lưới 2×2) và mã QR: điện thoại xếp hai khối nằm ngang nhau */}
+      <div className="fconn">
         <div className="fsoc">
           {["facebook", "instagram", "pinterest", "youtube"].map((k) => <a key={k} href={TS.social[k]} aria-label={k} {...ext}><Icon k={k} /></a>)}
         </div>
+        <a className="qr" href={c.policy} aria-label="Chính sách bán hàng" style={{ backgroundImage: `url("${UPLOADS}2021/02/qr-code-chinh-sach.webp")` }} />
       </div>
-      <a className="qr" href={c.policy} aria-label="Chính sách bán hàng" style={{ backgroundImage: `url("${UPLOADS}2021/02/qr-code-chinh-sach.webp")` }} />
     </footer>
   );
 }

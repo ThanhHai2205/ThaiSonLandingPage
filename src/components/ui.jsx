@@ -122,3 +122,18 @@ export function useTitle(name) {
 /* Đường dẫn trang "Xem tất cả": theo mục, hoặc "moi-nhat" = mọi bài */
 export const ALL = "tat-ca";
 export const allUrl = (sid) => `#/chuyen-muc/${sid}/${ALL}`;
+
+/* true khi màn hình khớp media query (vd. điện thoại), tự cập nhật khi xoay / đổi cỡ */
+export function useMedia(query) {
+  const get = () => typeof window !== "undefined" && window.matchMedia(query).matches;
+  const [on, setOn] = useState(get);
+  useEffect(() => {
+    const m = window.matchMedia(query);
+    const h = () => setOn(m.matches);
+    h();
+    m.addEventListener("change", h);
+    return () => m.removeEventListener("change", h);
+  }, [query]);
+  return on;
+}
+export const PHONE = "(max-width: 767px)";

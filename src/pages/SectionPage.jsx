@@ -1,7 +1,9 @@
 import { BlockTitle, Desc, Pic, Posts, S32, Slider, UPLOADS, W, ext, groupPosts, section, useTitle } from "../components/ui.jsx";
 import MilkScene from "../components/MilkScene.jsx";
+import Magnifier from "../components/Magnifier.jsx";
 import slideCoHoa from "../assets/images/loi-song/slide-co-hoa.webp";
 import slideHatSen from "../assets/images/loi-song/slide-hat-sen.webp";
+import bannerSuaGaoLut from "../assets/images/mon-ngon/banner-sua-gao-lut.webp";
 
 /* Ảnh tràn hết chiều ngang (1425×668 ở khung 1440) */
 const Bleed = ({ src, href }) => <Pic src={UPLOADS + src} w={1600} h={750} href={href} className={`bleed${src.startsWith("revslider/") || src.includes("MNQV_BANNE") ? " responsive-bleed" : ""}`} />;
@@ -73,15 +75,15 @@ function MonNgon() {
   const id = "mon-ngon-que-viet";
   return (
     <>
-      <div className="mn-hero"><img src={UPLOADS + "2026/12/sgl-1100x440-1.webp"} alt="Sữa gạo lứt Mekong Xanh" /></div>
       <W>
+        <div className="mn-hero"><img src={bannerSuaGaoLut} alt="Sữa gạo lứt Mekong Xanh" width="1920" height="768" /></div>
         <S32 />
-        <Group sid={id} i={0} side={<Side src="2026/02/hinh-website-doc-shs-2026.webp" />} />
+        <Group sid={id} i={0} side={<MilkScene name="hatSen" className="side blk" />} />
         <S32 />
         <Group sid={id} i={1} sideLeft side={<Logo src="2023/10/Logo-Thai-Son-Group-NEW.webp" alt="Thái Sơn Group" />} />
         <S32 />
       </W>
-      <Bleed src="2022/12/MNQV_BANNE-1600x700-SAM-LA-HAN-221202.webp" />
+      <W><Bleed src="2022/12/MNQV_BANNE-1600x700-SAM-LA-HAN-221202.webp" /></W>
       <W>
         <S32 />
         <div className="grid sq-row">
@@ -90,7 +92,7 @@ function MonNgon() {
         <S32 />
         <Group sid={id} i={2} sideLeft desc="after" side={<Side src="2026/02/hinh-website-doc-sgl-2026.webp" />} />
       </W>
-      <Bleed src="revslider/mon-ngon-que-viet-slider2/Nha-dam-mu-trom-thai-son-01.webp" />
+      <W><Bleed src="revslider/mon-ngon-que-viet-slider2/Nha-dam-mu-trom-thai-son-01.webp" /></W>
       <W>
         <Slider slides={[{ img: UPLOADS + "revslider/loisongslider2/anh-loi-song.webp", title: "Lối sống" }]} w={1000} h={418} className="boxed capped" />
       </W>
@@ -119,7 +121,7 @@ function TraiNghiem() {
         <Group sid={id} i={1} desc="none" side={logo} />
         <S32 />
       </W>
-      <Bleed src="2026/02/Banner-trai-nghiem.webp" />
+      <W><Bleed src="2026/02/Banner-trai-nghiem.webp" /></W>
       <W>
         <S32 />
         <Desc>{G(id, 1).desc}</Desc>
@@ -127,8 +129,8 @@ function TraiNghiem() {
         <BlockTitle solo href={G(id, 2).url}>{G(id, 2).name}</BlockTitle>
         <Slider slides={[{ img: UPLOADS + "2021/02/TRAI-NGHIEM-LANG-NGHE-4-1.webp", title: "Làng nghề" }]} w={1000} h={346} className="boxed capped" />
         <S32 />
-        <Group sid={id} i={2} title={false} desc="none" sideLeft side={<Side src="2026/02/hinh-website-doc-sgl-2026-1.webp" />} />
-        <Group sid={id} i={3} desc="none" side={<Side src="2026/03/nd-625x958-1.webp" h={500} />} />
+        <Group sid={id} i={2} title={false} desc="none" sideLeft side={<MilkScene name="gaoLut" className="side blk" />} />
+        <Group sid={id} i={3} desc="none" side={<Magnifier src={UPLOADS + "2026/03/nd-625x958-1.webp"} iw={625} ih={958} w={324} h={500} label="Nước giải khát Nha đam mủ trôm Thái Sơn" className="side blk" style={{ height: 500 }} />} />
       </W>
     </>
   );
