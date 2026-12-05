@@ -19,8 +19,9 @@ const TS = {
     products: {
       "loi-song": {
         slides: [
-          { img: UP + "2026/02/anh-2-2.png", url: "#/bai/cung-co-hoa-thay-mau-ao-moi", alt: "Cùng cỏ hoa thay màu áo mới" },
-          { img: UP + "2019/12/03.jpg", url: "#/bai/huong-sen-dat-viet", alt: "Hương sen đất Việt" }
+          /* Ảnh slider lấy từ máy (src/assets) thay cho ảnh trên thaisonfoods.vn */
+          { img: new URL("./assets/HomePage/03/ảnh 2.png", import.meta.url).href, url: "#/bai/cung-co-hoa-thay-mau-ao-moi", alt: "Cùng cỏ hoa thay màu áo mới" },
+          { img: new URL("./assets/LoiSong/sl-hs.jpg", import.meta.url).href, url: "#/bai/huong-sen-dat-viet", alt: "Hương sen đất Việt" }
         ],
         w: 1620, h: 800, tone: ["#E98DA8", "#8CC152"]
       },
