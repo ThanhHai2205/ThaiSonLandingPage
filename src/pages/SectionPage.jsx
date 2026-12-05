@@ -9,7 +9,8 @@ import bannerThaiSonGroup from "../assets/images/loi-song/banner-thai-son-group.
 import bannerUongMotBua from "../assets/images/loi-song/banner-uong-mot-bua-an.webp";
 import doiTacMinistop from "../assets/images/mon-ngon/doi-tac-ministop.webp";
 import doiTacEmart from "../assets/images/mon-ngon/doi-tac-emart.webp";
-import doiTacFamilyMart from "../assets/images/mon-ngon/doi-tac-familymart.webp";
+import doiTacWinMart from "../assets/images/mon-ngon/doi-tac-winmart.webp";
+import bannerSamLaHan from "../assets/images/mon-ngon/banner-sam-la-han.webp";
 import docSuaBapNep from "../assets/images/loi-song/doc-sua-bap-nep.webp";
 import docSuaGaoLut from "../assets/images/loi-song/doc-sua-gao-lut.webp";
 import docSuaHatSen from "../assets/images/loi-song/doc-sua-hat-sen.webp";
@@ -20,7 +21,7 @@ import logoGroup from "../assets/images/brand/logo-thai-son-group.webp";
 
 /* Mọi banner sản phẩm cùng cỡ 1100×440 */
 const BANNER = { w: 1100, h: 440 };
-const Bleed = ({ src, href }) => <Pic src={UPLOADS + src} {...BANNER} href={href} className={`bleed${src.includes("MNQV_BANNE") ? " responsive-bleed" : ""}`} />;
+const Bleed = ({ src }) => <Pic src={UPLOADS + src} {...BANNER} className="bleed" />;
 /* Banner nha đam mủ trôm dùng chung cho trang Lối sống và Món ngon quê Việt */
 const NhaDam = () => <W><Pic src={bannerNhaDam} {...BANNER} className="bleed responsive-bleed" label="Nước giải khát Nha đam mủ trôm Thái Sơn" /></W>;
 /* Logo vuông cạnh danh sách bài */
@@ -56,7 +57,7 @@ const LOI_SONG_TALL = [
 const DOI_TAC = [
   { img: doiTacMinistop, label: "Thái Sơn tại Ministop" },
   { img: doiTacEmart, label: "Thái Sơn tại Emart" },
-  { img: doiTacFamilyMart, label: "Thái Sơn tại FamilyMart" },
+  { img: doiTacWinMart, label: "Thái Sơn tại WinMart+" },
 ];
 
 const LOI_SONG_SLIDES = [
@@ -112,7 +113,7 @@ function MonNgon() {
         <Group sid={id} i={1} sideLeft side={<Logo src={logoGroup} alt="Thái Sơn Group" />} />
         <S32 />
       </W>
-      <W><Bleed src="2022/12/MNQV_BANNE-1600x700-SAM-LA-HAN-221202.webp" /></W>
+      <W><Pic src={bannerSamLaHan} {...BANNER} className="bleed responsive-bleed" label="Sâm la hán hoa cúc Thái Sơn – Mát gan, thanh nhiệt" /></W>
       <W>
         <S32 />
         <div className="grid sq-row zoom-row">
