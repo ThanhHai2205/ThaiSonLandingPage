@@ -8,6 +8,8 @@ import slide4 from "../assets/images/home/slide-4.webp";
 import xanhLotusMilk from "../assets/images/home/xanh-lotus-milk.webp";
 import taoDo from "../assets/images/home/tao-do.webp";
 import suaHatSen from "../assets/images/home/sua-hat-sen.webp";
+import adsNhaDam from "../assets/images/home/ads-nha-dam.webp";
+import adsSuaBap from "../assets/images/home/ads-sua-bap.webp";
 
 /* Hoa anh đào (1620×800) hẹp hơn khung 1100×440: canh pos để giữ logo và bông hoa */
 const HERO = [
@@ -18,9 +20,9 @@ const HERO = [
 ];
 
 const ADS = [
-  "2021/01/Nha-Dam-Mu-Trom-Thai-Son-Mon-Ngon-Que-Viet-2020-1.webp",
-  "2021/01/Nha-Dam-Mu-Trom-Thai-Son-Mon-Ngon-Que-Viet-2020-2.webp",
-  "2022/12/TC_ADS-500x500-SAM-LA-HAN-221201.webp",
+  adsNhaDam,
+  adsSuaBap,
+  UPLOADS + "2022/12/TC_ADS-500x500-SAM-LA-HAN-221201.webp",
 ];
 
 const MAP = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.1010580703733!2d106.66619501526039!3d10.803571561645134!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x317529251285d477%3A0xad75035472220baa!2zQ8O0bmcgVHkgVG5oaCBUaOG7sWMgUGjhuqltIFRow6FpIFPGoW4!5e0!3m2!1svi!2s!4v1613812578679!5m2!1svi!2s";
@@ -64,7 +66,7 @@ export default function Home() {
 
       <Pic src={taoDo} w={1100} h={440} className="blk h-td" label="Nước giải khát táo đỏ hạt chia Thái Sơn" />
       <div className="sq3 blk zoom3">
-        {ADS.map((s) => <div key={s} className="z-cell"><div className="z-img" style={{ backgroundImage: `url("${UPLOADS + s}")` }} /></div>)}
+        {ADS.map((s) => <div key={s} className="z-cell"><div className="z-img" style={{ backgroundImage: `url("${s}")` }} /></div>)}
       </div>
       <S32 />
 

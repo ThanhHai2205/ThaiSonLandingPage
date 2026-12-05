@@ -6,6 +6,7 @@ import slideHatSen from "../assets/images/loi-song/slide-hat-sen.webp";
 import bannerSuaHatSen from "../assets/images/loi-song/banner-sua-hat-sen.webp";
 import bannerNhaDam from "../assets/images/loi-song/banner-nha-dam.webp";
 import bannerThaiSonGroup from "../assets/images/loi-song/banner-thai-son-group.webp";
+import bannerUongMotBua from "../assets/images/loi-song/banner-uong-mot-bua-an.webp";
 import doiTacMinistop from "../assets/images/mon-ngon/doi-tac-ministop.webp";
 import doiTacEmart from "../assets/images/mon-ngon/doi-tac-emart.webp";
 import doiTacFamilyMart from "../assets/images/mon-ngon/doi-tac-familymart.webp";
@@ -89,6 +90,8 @@ function LoiSong() {
         <S32 />
         <Group sid={id} i={2} sideLeft pager={false} desc="none" side={<Logo src={UPLOADS + "2018/12/thai-son-1.webp"} alt="Thái Sơn" />} />
         <hr className="line" />
+        <S32 />
+        <Pic src={bannerUongMotBua} {...BANNER} className="bleed" label="Uống một bữa ăn ngon lành" />
         <S32 />
       </W>
       <W><Pic src={bannerThaiSonGroup} {...BANNER} className="bleed" label="Thái Sơn Group – Uống một bữa ăn ngon lành" /></W>
