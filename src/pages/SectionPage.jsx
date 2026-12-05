@@ -1,9 +1,10 @@
-import { BlockTitle, Desc, Pic, Posts, S32, Slider, UPLOADS, W, ext, groupPosts, section, useTitle } from "../components/ui.jsx";
+import { BlockTitle, Desc, Pic, Posts, S32, Slider, UPLOADS, W, groupPosts, section, useTitle } from "../components/ui.jsx";
 import MilkScene from "../components/MilkScene.jsx";
 import Magnifier from "../components/Magnifier.jsx";
 import slideCoHoa from "../assets/images/loi-song/slide-co-hoa.webp";
 import slideHatSen from "../assets/images/loi-song/slide-hat-sen.webp";
 import bannerSuaHatSen from "../assets/images/loi-song/banner-sua-hat-sen.webp";
+import bannerNhaDam from "../assets/images/loi-song/banner-nha-dam.webp";
 import bannerThaiSonGroup from "../assets/images/loi-song/banner-thai-son-group.webp";
 import doiTacMinistop from "../assets/images/mon-ngon/doi-tac-ministop.webp";
 import doiTacEmart from "../assets/images/mon-ngon/doi-tac-emart.webp";
@@ -18,7 +19,9 @@ import logoGroup from "../assets/images/brand/logo-thai-son-group.webp";
 
 /* Mọi banner sản phẩm cùng cỡ 1100×440 */
 const BANNER = { w: 1100, h: 440 };
-const Bleed = ({ src, href }) => <Pic src={UPLOADS + src} {...BANNER} href={href} className={`bleed${src.startsWith("revslider/") || src.includes("MNQV_BANNE") ? " responsive-bleed" : ""}`} />;
+const Bleed = ({ src, href }) => <Pic src={UPLOADS + src} {...BANNER} href={href} className={`bleed${src.includes("MNQV_BANNE") ? " responsive-bleed" : ""}`} />;
+/* Banner nha đam mủ trôm dùng chung cho trang Lối sống và Món ngon quê Việt */
+const NhaDam = () => <W><Pic src={bannerNhaDam} {...BANNER} className="bleed responsive-bleed" label="Nước giải khát Nha đam mủ trôm Thái Sơn" /></W>;
 /* Logo vuông cạnh danh sách bài */
 const Logo = ({ src, alt }) => <div className="side blk"><img className="sq-img" src={src} alt={alt} loading="lazy" decoding="async" /></div>;
 
@@ -45,7 +48,7 @@ function Group({ sid, i, side, sideLeft, pager = true, desc = "before", title = 
 const LOI_SONG_TALL = [
   { img: docSuaBapNep, label: "Sữa bắp nếp Thái Sơn" },
   { img: docSuaGaoLut, label: "Sữa gạo lứt Mekong Xanh" },
-  { img: docSuaHatSen, label: "Sữa hạt sen Mekong Xanh – Hương đồng gió nội" },
+  { img: docSuaHatSen, pos: "50% 38%", label: "Sữa hạt sen Mekong Xanh" },
 ];
 
 /* Hàng 3 ảnh nơi bán (trang Món ngon quê Việt và Trải nghiệm) */
@@ -71,7 +74,7 @@ function LoiSong() {
         <Group sid={id} i={0} pager={false} side={<MilkScene name="gaoLut" className="side blk" />} />
         <S32 />
       </W>
-      <W><Bleed src="revslider/mon-ngon-que-viet-slider2/Nha-dam-mu-trom-thai-son-01.webp" /></W>
+      <NhaDam />
       <div className="tall3">
         {LOI_SONG_TALL.map((t) => <Pic key={t.img} src={t.img} w={329} h={460} pos={t.pos} label={t.label} />)}
       </div>
@@ -86,8 +89,6 @@ function LoiSong() {
         <S32 />
         <Group sid={id} i={2} sideLeft pager={false} desc="none" side={<Logo src={UPLOADS + "2018/12/thai-son-1.webp"} alt="Thái Sơn" />} />
         <hr className="line" />
-        <S32 />
-        <a className="img-link" href="https://trasuaciao.vn/" {...ext}><img src={UPLOADS + "2026/06/ciao-2286x1000-1.webp"} loading="lazy" decoding="async" alt="Trà sữa Ciao" width="1100" height="440" style={{ aspectRatio: "1100 / 440" }} /></a>
         <S32 />
       </W>
       <W><Pic src={bannerThaiSonGroup} {...BANNER} className="bleed" label="Thái Sơn Group – Uống một bữa ăn ngon lành" /></W>
@@ -117,7 +118,7 @@ function MonNgon() {
         <S32 />
         <Group sid={id} i={2} sideLeft desc="after" side={<MilkScene name="gaoLut" className="side blk" />} />
       </W>
-      <W><Bleed src="revslider/mon-ngon-que-viet-slider2/Nha-dam-mu-trom-thai-son-01.webp" /></W>
+      <NhaDam />
       <W>
         <Slider slides={[{ img: UPLOADS + "revslider/loisongslider2/anh-loi-song.webp", title: "Lối sống" }]} {...BANNER} className="boxed" />
       </W>

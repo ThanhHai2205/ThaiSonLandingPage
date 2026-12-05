@@ -2,17 +2,19 @@ import { useEffect, useState } from "react";
 import TS from "../content/site.js";
 import { Icon, Socials, UPLOADS, ext } from "./ui.jsx";
 import logo from "../assets/images/brand/logo-thai-son.webp";
+import logoTop from "../assets/images/brand/logo-thai-son-xanh.webp";
 import menuLoiSong from "../assets/images/menu/loi-song.webp";
 import menuMonNgon from "../assets/images/menu/mon-ngon-que-viet.webp";
 import menuTraiNghiem from "../assets/images/menu/trai-nghiem.webp";
 import menuShop from "../assets/images/menu/shop-la-xanh.webp";
 
 /* Mục lục dạng ảnh chữ (src/assets/images/menu).
-   r = chiều cao ảnh / chiều cao chữ hoa trong ảnh, để 3 mục chữ hiển thị cùng cỡ chữ. */
+   r = chiều cao ảnh / chiều cao chữ hoa trong ảnh. 3 ảnh chữ được chừa cùng một khoảng
+   trên và dưới chân chữ, nên dùng chung r thì chữ cùng cỡ và chân chữ thẳng hàng. */
 const IMG = {
-  "loi-song": { src: menuLoiSong, r: 635 / 440 },
-  "mon-ngon-que-viet": { src: menuMonNgon, r: 658 / 475 },
-  "trai-nghiem": { src: menuTraiNghiem, r: 498 / 355 },
+  "loi-song": { src: menuLoiSong, r: 1.785 },
+  "mon-ngon-que-viet": { src: menuMonNgon, r: 1.785 },
+  "trai-nghiem": { src: menuTraiNghiem, r: 1.785 },
   shop: { src: menuShop, logo: true },
 };
 const MENU = [...TS.sections.map((s) => ({ id: s.id, name: s.name, url: s.url })), { id: "shop", name: "Shop Lá Xanh", url: TS.shop }];
@@ -40,7 +42,7 @@ export function Header({ current }) {
     <header>
       <div className="top"><Socials className="w" /></div>
       <div className="logo">
-        <a href="#/" aria-label="Thái Sơn Foods"><img src={logo} alt="Thái Sơn Foods" width="271" height="81" /></a>
+        <a href="#/" aria-label="Thái Sơn Foods"><img src={logoTop} alt="Thái Sơn Foods" width="271" height="81" /></a>
       </div>
       <nav className="nav" aria-label="Menu chính">
         {MENU.map((m) => <a key={m.id} className={current === m.id ? "on" : undefined} {...menuLink(m)}><MenuImg m={m} /></a>)}
@@ -48,7 +50,7 @@ export function Header({ current }) {
 
       <div className="mhead">
         <button type="button" aria-label="Mở menu" onClick={() => setOpen(true)}><Burger /></button>
-        <a href="#/" aria-label="Thái Sơn Foods"><img src={logo} alt="Thái Sơn Foods" /></a>
+        <a href="#/" aria-label="Thái Sơn Foods"><img src={logoTop} alt="Thái Sơn Foods" /></a>
       </div>
       <div className={`mmenu${open ? " open" : ""}`} aria-hidden={!open}>
         <div className="mmenu-in">
