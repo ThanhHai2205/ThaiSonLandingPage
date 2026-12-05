@@ -3,7 +3,7 @@
 import DATES from "./post-dates.js";
 
 export const UPLOADS = "uploads/";
-export const SHOP = "https://shop.thaisonfoods.vn/";
+export const SHOP = "https://thai-son-foods-9bbq.vercel.app/";
 
 /* Một bài viết: tiêu đề, slug (= tên file trong content/articles), ảnh thu nhỏ 324×160 */
 const p = (title, slug, thumb) => ({ title, slug, url: `#/bai/${slug}`, img: UPLOADS + thumb, date: DATES[slug] || "" });
