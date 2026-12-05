@@ -12,12 +12,13 @@ import docSuaBapNep from "../assets/images/loi-song/doc-sua-bap-nep.webp";
 import docSuaGaoLut from "../assets/images/loi-song/doc-sua-gao-lut.webp";
 import docSuaHatSen from "../assets/images/loi-song/doc-sua-hat-sen.webp";
 import bannerSuaGaoLut from "../assets/images/mon-ngon/banner-sua-gao-lut.webp";
+import docTaoDo from "../assets/images/trai-nghiem/doc-tao-do.webp";
+import docNhaDam from "../assets/images/trai-nghiem/doc-nha-dam.webp";
 import logoGroup from "../assets/images/brand/logo-thai-son-group.webp";
 
-/* Ảnh tràn hết chiều ngang (1425×668 ở khung 1440) */
-const Bleed = ({ src, href }) => <Pic src={UPLOADS + src} w={1600} h={750} href={href} className={`bleed${src.startsWith("revslider/") || src.includes("MNQV_BANNE") ? " responsive-bleed" : ""}`} />;
-/* Ảnh dài cạnh danh sách bài (cột 324px) */
-const Side = ({ src, h = 550, pos, href, contain }) => <Pic src={UPLOADS + src} w={324} h={h} pos={pos} href={href} contain={contain} style={{ height: h }} className="side blk" />;
+/* Mọi banner sản phẩm cùng cỡ 1100×440 */
+const BANNER = { w: 1100, h: 440 };
+const Bleed = ({ src, href }) => <Pic src={UPLOADS + src} {...BANNER} href={href} className={`bleed${src.startsWith("revslider/") || src.includes("MNQV_BANNE") ? " responsive-bleed" : ""}`} />;
 /* Logo vuông cạnh danh sách bài */
 const Logo = ({ src, alt }) => <div className="side blk"><img className="sq-img" src={src} alt={alt} loading="lazy" decoding="async" /></div>;
 
@@ -55,7 +56,7 @@ const DOI_TAC = [
 ];
 
 const LOI_SONG_SLIDES = [
-  { img: slideCoHoa, url: "#/bai/cung-co-hoa-thay-mau-ao-moi", title: "Cùng cỏ hoa thay màu áo mới" },
+  { img: slideCoHoa, pos: "50% 20%", url: "#/bai/cung-co-hoa-thay-mau-ao-moi", title: "Cùng cỏ hoa thay màu áo mới" },
   { img: slideHatSen, url: "#/bai/huong-sen-dat-viet", title: "Hương sen đất Việt" },
 ];
 
@@ -65,7 +66,7 @@ function LoiSong() {
     <>
       <W>
         <S32 />
-        <Slider slides={LOI_SONG_SLIDES} w={1620} h={800} className="boxed" />
+        <Slider slides={LOI_SONG_SLIDES} {...BANNER} className="boxed" />
         <S32 />
         <Group sid={id} i={0} pager={false} side={<MilkScene name="gaoLut" className="side blk" />} />
         <S32 />
@@ -78,18 +79,18 @@ function LoiSong() {
         <Group sid={id} i={1} side={<MilkScene name="hatSen" className="side blk" />} />
         <S32 />
       </W>
-      <W><Pic src={bannerSuaHatSen} w={2000} h={800} className="bleed" label="Sữa hạt sen Mekong Xanh" /></W>
+      <W><Pic src={bannerSuaHatSen} {...BANNER} className="bleed" label="Sữa hạt sen Mekong Xanh" /></W>
       <W>
         <S32 />
-        <Slider slides={[{ img: UPLOADS + "2021/02/net-dan-da.webp", title: "Nét dân dã" }]} w={1000} h={346} className="boxed capped" />
+        <Slider slides={[{ img: UPLOADS + "2021/02/net-dan-da.webp", title: "Nét dân dã", size: "contain" }]} {...BANNER} className="boxed" />
         <S32 />
         <Group sid={id} i={2} sideLeft pager={false} desc="none" side={<Logo src={UPLOADS + "2018/12/thai-son-1.webp"} alt="Thái Sơn" />} />
         <hr className="line" />
         <S32 />
-        <a className="img-link" href="https://trasuaciao.vn/" {...ext}><img src={UPLOADS + "2026/06/ciao-2286x1000-1.webp"} loading="lazy" decoding="async" alt="Trà sữa Ciao" width="1068" height="467" style={{ aspectRatio: "1068 / 467" }} /></a>
+        <a className="img-link" href="https://trasuaciao.vn/" {...ext}><img src={UPLOADS + "2026/06/ciao-2286x1000-1.webp"} loading="lazy" decoding="async" alt="Trà sữa Ciao" width="1100" height="440" style={{ aspectRatio: "1100 / 440" }} /></a>
         <S32 />
       </W>
-      <W><Pic src={bannerThaiSonGroup} w={2000} h={800} className="bleed" label="Thái Sơn Group – Uống một bữa ăn ngon lành" /></W>
+      <W><Pic src={bannerThaiSonGroup} {...BANNER} className="bleed" label="Thái Sơn Group – Uống một bữa ăn ngon lành" /></W>
       <S32 />
     </>
   );
@@ -118,7 +119,7 @@ function MonNgon() {
       </W>
       <W><Bleed src="revslider/mon-ngon-que-viet-slider2/Nha-dam-mu-trom-thai-son-01.webp" /></W>
       <W>
-        <Slider slides={[{ img: UPLOADS + "revslider/loisongslider2/anh-loi-song.webp", title: "Lối sống" }]} w={1000} h={418} className="boxed capped" />
+        <Slider slides={[{ img: UPLOADS + "revslider/loisongslider2/anh-loi-song.webp", title: "Lối sống" }]} {...BANNER} className="boxed" />
       </W>
     </>
   );
@@ -136,7 +137,7 @@ function TraiNghiem() {
           <iframe src="https://www.youtube.com/embed/Pv2ftquzcp0?playlist=Pv2ftquzcp0&loop=1&rel=0" title="Thái Sơn Foods" referrerPolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen />
         </div>
         <S32 />
-        <Group sid={id} i={0} sideLeft side={<Side src="2026/03/td-625x958-1.webp" h={500} />} />
+        <Group sid={id} i={0} sideLeft side={<Pic src={docTaoDo} w={324} h={500} style={{ height: 500 }} label="Nước giải khát Táo đỏ hạt chia Thái Sơn" className="side blk" />} />
         <p className="lead">{s.lead}</p>
         <S32 />
         <div className="sq3 tn zoom-row">
@@ -151,10 +152,10 @@ function TraiNghiem() {
         <Desc>{G(id, 1).desc}</Desc>
         <S32 />
         <BlockTitle solo href={G(id, 2).url}>{G(id, 2).name}</BlockTitle>
-        <Slider slides={[{ img: UPLOADS + "2021/02/TRAI-NGHIEM-LANG-NGHE-4-1.webp", title: "Làng nghề" }]} w={1000} h={346} className="boxed capped" />
+        <Slider slides={[{ img: UPLOADS + "2021/02/TRAI-NGHIEM-LANG-NGHE-4-1.webp", title: "Làng nghề", size: "contain" }]} {...BANNER} className="boxed" />
         <S32 />
         <Group sid={id} i={2} title={false} desc="none" sideLeft side={<MilkScene name="gaoLut" className="side blk" />} />
-        <Group sid={id} i={3} desc="none" side={<Magnifier src={UPLOADS + "2026/03/nd-625x958-1.webp"} iw={625} ih={958} w={324} h={500} label="Nước giải khát Nha đam mủ trôm Thái Sơn" className="side blk" style={{ height: 500 }} />} />
+        <Group sid={id} i={3} desc="none" side={<Magnifier src={docNhaDam} iw={760} ih={1165} w={324} h={500} label="Nước giải khát Nha đam mủ trôm Thái Sơn" className="side blk" style={{ height: 500 }} />} />
       </W>
     </>
   );

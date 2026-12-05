@@ -70,7 +70,7 @@ export default function Home() {
 
       <BlockTitle solo href={mn.url}>Món ngon quê Việt</BlockTitle>
       <Posts posts={sectionPosts(mn)} cols={3} className="blk" more={allUrl(mn.id)} />
-      <Pic src={UPLOADS + "2021/01/banner-mon-ngon-que-viet-3.webp"} w={1068} h={350} pos="50% 0" className="blk hide-m" />
+      <Pic src={UPLOADS + "2021/01/banner-mon-ngon-que-viet-3.webp"} w={1100} h={440} pos="50% 100%" contain className="blk hide-m" />
       <S32 />
 
       <BlockTitle solo href={tn.url}>Trải nghiệm</BlockTitle>

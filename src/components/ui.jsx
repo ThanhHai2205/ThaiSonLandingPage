@@ -91,9 +91,9 @@ export function Slider({ slides, w, h, className = "", delay = 5000 }) {
     return () => clearInterval(t);
   }, [slides.length, delay, i]); // bấm dấu chấm thì đếm giờ lại từ đầu
   return (
-    <div className={`slider ${className}`.trim()} style={{ aspectRatio: `${w} / ${h}`, maxHeight: className.includes("capped") ? h : undefined }}>
+    <div className={`slider ${className}`.trim()} style={{ aspectRatio: `${w} / ${h}` }}>
       {slides.map((s, k) => {
-        const props = { className: `slide${k === i ? " on" : ""}`, style: { backgroundImage: `url("${s.img}")`, backgroundPosition: s.pos }, "aria-label": s.title, "aria-hidden": k !== i };
+        const props = { className: `slide${k === i ? " on" : ""}`, style: { backgroundImage: `url("${s.img}")`, backgroundPosition: s.pos, backgroundSize: s.size }, "aria-label": s.title, "aria-hidden": k !== i };
         return s.url ? <a key={s.img} {...props} {...link(s.url)} /> : <div key={s.img} {...props} role="img" />;
       })}
       {slides.length > 1 && (
