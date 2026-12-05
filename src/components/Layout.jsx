@@ -40,7 +40,7 @@ export function Header({ current }) {
     <header>
       <div className="top"><Socials className="w" /></div>
       <div className="logo">
-        <a href="#/" aria-label="Thái Sơn Foods"><img src={logo} alt="Thái Sơn Foods" width="271" height="84" /></a>
+        <a href="#/" aria-label="Thái Sơn Foods"><img src={logo} alt="Thái Sơn Foods" width="271" height="81" /></a>
       </div>
       <nav className="nav" aria-label="Menu chính">
         {MENU.map((m) => <a key={m.id} className={current === m.id ? "on" : undefined} {...menuLink(m)}><MenuImg m={m} /></a>)}
