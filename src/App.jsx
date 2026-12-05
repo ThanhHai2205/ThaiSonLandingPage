@@ -1,12 +1,14 @@
 import { Suspense, lazy, useLayoutEffect } from "react";
-/* Giao diện giống thaisonfoods.vn */
-import { Footer, Header, Up } from "./site/Layout.jsx";
-import { GroupPage, Home, SectionPage } from "./site/Pages.jsx";
-import { findPost } from "./data.js";
-import { useRoute } from "./router.js";
-import { loadChunk } from "./chunk.js";
+import { Footer, Header, Up } from "./components/Layout.jsx";
+import Home from "./pages/Home.jsx";
+import SectionPage from "./pages/SectionPage.jsx";
+import GroupPage from "./pages/GroupPage.jsx";
+import { findPost } from "./content/site.js";
+import { useRoute } from "./lib/router.js";
+import { loadChunk } from "./lib/chunk.js";
 
-const Article = lazy(loadChunk(() => import("./site/ArticlePage.jsx")));
+/* Trang bài viết tải riêng khi cần (kèm nội dung bài) */
+const Article = lazy(loadChunk(() => import("./pages/ArticlePage.jsx")));
 
 export default function App() {
   const route = useRoute();

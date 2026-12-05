@@ -1,8 +1,8 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import App from "./App.jsx";
-import { reloadOnce } from "./chunk.js";
-import "./site/site.css";
+import { reloadOnce } from "./lib/chunk.js";
+import "./styles/site.css";
 
 /* Vite báo lỗi nạp file phụ thuộc: xử lý như file code cũ */
 window.addEventListener("vite:preloadError", (e) => {

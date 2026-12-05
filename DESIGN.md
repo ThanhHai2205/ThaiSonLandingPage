@@ -1,6 +1,6 @@
 # Thái Sơn Foods — reference design
 
-Reference: https://thaisonfoods.vn/ (captured 2026-12-04). The existing React/Vite implementation is retained. The reference, rather than a new visual direction, defines the design.
+Reference: the original WordPress site at thaisonfoods.vn (captured 2026-12-04), which this project replaces. The reference defines the design.
 
 ## Measured tokens
 
