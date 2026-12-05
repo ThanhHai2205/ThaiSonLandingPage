@@ -186,12 +186,15 @@ button { font: inherit; }
 .foot .addr p span { display: block; white-space: nowrap; }
 .foot p { text-wrap: balance; }
 .foot .pol { display: inline-block; margin-top: 20px; font: 700 16px/17px var(--f); color: var(--c); padding: 5px 0 6px; }
-.foot .fsoc { display: grid; grid-template-columns: 75px 75px; gap: 10px; justify-content: start; padding: 5px 0 13px; }
-.foot .fsoc a { display: grid; place-items: center; width: 75px; height: 75px; border-radius: 50%; background: var(--c); color: #fff; }
-.foot .fsoc svg { width: 32px; height: 32px; fill: currentColor; }
-.foot .fsoc .social-icon { font-size: 50px; }
-.foot .fsoc .social-icon-pinterest { font-size: 40px; }
-.foot .qr { display: block; position: absolute; right: 24px; top: 55px; width: 130px; height: 130px; background: #fff center / contain no-repeat; }
+/* Mạng xã hội 2×2 và mã QR nằm cạnh nhau; mã QR luôn bằng đúng khối 4 nút.
+   --s: cỡ một nút tròn, co theo bề ngang cột (tối đa 75px) */
+.foot .fconn { --s: min(75px, calc((25vw - 92px) / 4)); display: flex; justify-content: center; align-items: flex-start; gap: 16px; padding: 5px 0 13px; }
+.foot .fsoc { display: grid; grid-template-columns: var(--s) var(--s); gap: 10px; }
+.foot .fsoc a { display: grid; place-items: center; width: var(--s); height: var(--s); border-radius: 50%; background: var(--c); color: #fff; }
+.foot .fsoc svg { width: calc(var(--s) * .43); height: calc(var(--s) * .43); fill: currentColor; }
+.foot .fsoc .social-icon { font-size: calc(var(--s) * .667); }
+.foot .fsoc .social-icon-pinterest { font-size: calc(var(--s) * .533); }
+.foot .qr { flex: none; display: block; width: calc(var(--s) * 2 + 10px); height: calc(var(--s) * 2 + 10px); background: #fff center / contain no-repeat; }
 
 /* Nút lên đầu trang */
 .up { position: fixed; right: 5px; bottom: 4px; z-index: 50; width: 40px; height: 40px; border: 0; background: var(--c); color: #fff; cursor: pointer; display: grid; place-items: center; opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s; }
@@ -265,11 +268,8 @@ button { font: inherit; }
   :root { --wrap: 980px; }
   .art, .related { width: 1000px; }
   .art { grid-template-columns: 2fr 1fr; }
-  .foot .fsoc { grid-template-columns: 52px 52px; }
-  .foot .fsoc a { width: 52px; height: 52px; }
-  .foot .fsoc .social-icon { font-size: 40px; }
-  .foot .fsoc .social-icon-pinterest { font-size: 32px; }
-  .foot .qr { top: 60px; width: 100px; height: 100px; }
+  /* Cột chân trang hẹp: mã QR xuống dưới khối mạng xã hội, vẫn rộng bằng khối đó */
+  .foot .fconn { --s: 52px; flex-direction: column; align-items: center; gap: 10px; padding-top: 0; }
   .home > .sq3 .pic { height: 300px; }
 }
 @media (max-width: 1239px) and (min-width: 1024px) {
@@ -290,10 +290,6 @@ button { font: inherit; }
   .foot { padding: 40px 0 30px; }
   .foot > div { padding: 0 10px; }
   .foot .flogo img { width: 160px; height: auto; }
-  .foot .fsoc { grid-template-columns: 52px 52px; margin-top: 0; justify-content: center; }
-  .foot .fsoc a { width: 52px; height: 52px; }
-  .foot .fsoc svg { width: 24px; height: 24px; }
-  .foot .qr { position: static; margin: 10px auto 0; }
 }
 
 /* ---------- Điện thoại ---------- */
@@ -337,12 +333,7 @@ button { font: inherit; }
   .foot p { max-width: none; }
   .foot .pol { display: block; margin-top: 29px; margin-bottom: 30px; padding: 5px 0 6px; }
   /* Hai khối nằm ngang: mạng xã hội 2×2 | mã QR cao bằng khối mạng xã hội */
-  .foot .fconn { --s: min(72px, calc((100vw - 66px) / 4)); display: flex; justify-content: center; align-items: center; gap: 16px; padding: 5px 0; }
-  .foot .fsoc { display: grid; grid-template-columns: var(--s) var(--s); gap: 10px; padding: 0; }
-  .foot .fsoc a { width: var(--s); height: var(--s); }
-  .foot .fsoc .social-icon { font-size: calc(var(--s) * .64); }
-  .foot .fsoc .social-icon-pinterest { font-size: calc(var(--s) * .52); }
-  .foot .qr { flex: none; width: calc(var(--s) * 2 + 10px); height: calc(var(--s) * 2 + 10px); margin: 0; }
+  .foot .fconn { --s: min(72px, calc((100vw - 66px) / 4)); flex-direction: row; align-items: center; gap: 16px; padding: 5px 0; }
   .art { display: block; padding-top: 32px; }
   .art-main, .art-side { width: 100%; padding: 0 20px; }
   /* Ảnh bìa cao theo đúng tỉ lệ ảnh, tiêu đề nằm hẳn bên dưới (không đè lên ảnh) */

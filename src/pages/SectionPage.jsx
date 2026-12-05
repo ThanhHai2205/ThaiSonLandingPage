@@ -4,12 +4,14 @@ import Magnifier from "../components/Magnifier.jsx";
 import slideCoHoa from "../assets/images/loi-song/slide-co-hoa.webp";
 import slideHatSen from "../assets/images/loi-song/slide-hat-sen.webp";
 import bannerSuaGaoLut from "../assets/images/mon-ngon/banner-sua-gao-lut.webp";
+import logoGroup from "../assets/images/brand/logo-thai-son-group.webp";
 
 /* Ảnh tràn hết chiều ngang (1425×668 ở khung 1440) */
 const Bleed = ({ src, href }) => <Pic src={UPLOADS + src} w={1600} h={750} href={href} className={`bleed${src.startsWith("revslider/") || src.includes("MNQV_BANNE") ? " responsive-bleed" : ""}`} />;
 /* Ảnh dài cạnh danh sách bài (cột 324px) */
 const Side = ({ src, h = 550, pos, href, contain }) => <Pic src={UPLOADS + src} w={324} h={h} pos={pos} href={href} contain={contain} style={{ height: h }} className="side blk" />;
-const Logo = ({ src, alt }) => <div className="side blk"><img className="sq-img" src={UPLOADS + src} alt={alt} loading="lazy" decoding="async" /></div>;
+/* Logo vuông cạnh danh sách bài */
+const Logo = ({ src, alt }) => <div className="side blk"><img className="sq-img" src={src} alt={alt} loading="lazy" decoding="async" /></div>;
 
 const G = (sid, i) => section(sid).groups[i];
 
@@ -59,7 +61,7 @@ function LoiSong() {
         <S32 />
         <Slider slides={[{ img: UPLOADS + "2021/02/net-dan-da.webp", title: "Nét dân dã" }]} w={1000} h={346} className="boxed capped" />
         <S32 />
-        <Group sid={id} i={2} sideLeft pager={false} desc="none" side={<Logo src="2018/12/thai-son-1.webp" alt="Thái Sơn" />} />
+        <Group sid={id} i={2} sideLeft pager={false} desc="none" side={<Logo src={UPLOADS + "2018/12/thai-son-1.webp"} alt="Thái Sơn" />} />
         <hr className="line" />
         <S32 />
         <a className="img-link" href="https://trasuaciao.vn/" {...ext}><img src={UPLOADS + "2026/06/ciao-2286x1000-1.webp"} loading="lazy" decoding="async" alt="Trà sữa Ciao" width="1068" height="467" style={{ aspectRatio: "1068 / 467" }} /></a>
@@ -80,7 +82,7 @@ function MonNgon() {
         <S32 />
         <Group sid={id} i={0} side={<MilkScene name="hatSen" className="side blk" />} />
         <S32 />
-        <Group sid={id} i={1} sideLeft side={<Logo src="2023/10/Logo-Thai-Son-Group-NEW.webp" alt="Thái Sơn Group" />} />
+        <Group sid={id} i={1} sideLeft side={<Logo src={logoGroup} alt="Thái Sơn Group" />} />
         <S32 />
       </W>
       <W><Bleed src="2022/12/MNQV_BANNE-1600x700-SAM-LA-HAN-221202.webp" /></W>
@@ -103,7 +105,7 @@ function MonNgon() {
 function TraiNghiem() {
   const id = "trai-nghiem";
   const s = section(id);
-  const logo = <Logo src="2023/10/Logo-Thai-Son-Group-NEW.webp" alt="Thái Sơn Group" />;
+  const logo = <Logo src={logoGroup} alt="Thái Sơn Group" />;
   return (
     <>
       <W>

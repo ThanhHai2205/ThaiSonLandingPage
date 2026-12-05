@@ -1,7 +1,8 @@
 import { Fragment, useEffect, useState } from "react";
 import { findPost } from "../content/site.js";
 import { reloadOnce } from "../lib/chunk.js";
-import { Post, Posts, UPLOADS, link, sectionPosts } from "../components/ui.jsx";
+import { Post, Posts, link, sectionPosts } from "../components/ui.jsx";
+import logoGroup from "../assets/images/brand/logo-thai-son-group.webp";
 
 /* Mỗi bài một file JSON (nội dung + bố cục cột bên), chỉ tải khi mở bài */
 const loaders = import.meta.glob("../content/articles/*.json");
@@ -104,7 +105,7 @@ export default function ArticlePage({ slug, page = false }) {
           </div>
         </div>
         <aside className="art-side">
-          <img className="side-badge" src={UPLOADS + "2020/10/huy-hieu-tat-nien-2019-06-1-1.webp"} alt="Thái Sơn" width="341" height="341" />
+          <img className="side-badge" src={logoGroup} alt="Thái Sơn Group" width="341" height="341" />
           <Posts key={slug} posts={others} cols={1} per={4} center className="side-list" />
         </aside>
       </div>
