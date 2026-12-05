@@ -106,7 +106,13 @@ button { font: inherit; }
 .pager svg { width: 8px; height: 8px; stroke: currentColor; stroke-width: 1.6; fill: none; }
 
 /* Hàng cuối khối: nút chuyển trang bên trái, "Xem tất cả bài viết" bên phải */
-.bfoot { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: -11px; }
+.bfoot { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 4px; padding-top: 14px; border-top: 1px solid var(--line); }
+/* "Xem tất cả N bài viết" + mũi tên trong vòng tròn */
+.see-all { display: inline-flex; align-items: center; gap: 12px; margin-left: auto; color: var(--c); font: 700 13px/1 var(--f); letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; }
+.sa-txt { padding: 4px 0 3px; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; }
+.see-all b { display: inline-grid; place-items: center; min-width: 26px; height: 20px; margin: 0 3px; padding: 0 7px; border-radius: 10px; background: rgba(165, 56, 0, .1); font-size: 12px; letter-spacing: 0; vertical-align: 1px; }
+.sa-ic { display: grid; place-items: center; width: 34px; height: 34px; border: 1.5px solid var(--c); border-radius: 50%; }
+.sa-ic svg { width: 9px; height: 9px; stroke: currentColor; stroke-width: 1.8; fill: none; margin-left: 1px; }
 .bfoot .pager { margin: 0; }
 .more { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; height: 34px; padding: 0 14px; border: 2px solid var(--c); font: 700 13px/1 var(--f); color: var(--c); text-transform: uppercase; white-space: nowrap; }
 .more svg { width: 8px; height: 8px; stroke: currentColor; stroke-width: 1.8; fill: none; }

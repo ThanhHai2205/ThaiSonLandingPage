@@ -52,8 +52,9 @@ export function Post({ p, center, badge, last }) {
   );
 }
 
-/* Lưới bài có nút trang trước / sau (như các khối ajax của tagDiv) */
-export function Posts({ posts, cols = 3, per = cols, pager = true, center, className = "", more }) {
+/* Lưới bài có nút trang trước / sau (như các khối ajax của tagDiv).
+   more: đường dẫn "Xem tất cả"; total: tổng số bài ở trang đó (mặc định = số bài của khối) */
+export function Posts({ posts, cols = 3, per = cols, pager = true, center, className = "", more, total = posts.length }) {
   const [page, setPage] = useState(0);
   const pages = Math.max(1, Math.ceil(posts.length / per));
   const shown = posts.slice(page * per, page * per + per);
@@ -71,7 +72,10 @@ export function Posts({ posts, cols = 3, per = cols, pager = true, center, class
       {more ? (
         <div className="bfoot">
           {nav}
-          <a className="more" href={more}>Xem tất cả bài viết <Chev /></a>
+          <a className="see-all" href={more} aria-label={`Xem tất cả ${total} bài viết`}>
+            <span className="sa-txt">Xem tất cả <b>{total}</b> bài viết</span>
+            <span className="sa-ic" aria-hidden="true"><Chev /></span>
+          </a>
         </div>
       ) : nav}
     </div>

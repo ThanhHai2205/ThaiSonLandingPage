@@ -6,12 +6,14 @@ import GroupPage from "./pages/GroupPage.jsx";
 import { findPost } from "./content/site.js";
 import { useRoute } from "./lib/router.js";
 import { loadChunk } from "./lib/chunk.js";
+import { useReveal } from "./lib/reveal.js";
 
 /* Trang bài viết tải riêng khi cần (kèm nội dung bài) */
 const Article = lazy(loadChunk(() => import("./pages/ArticlePage.jsx")));
 
 export default function App() {
   const route = useRoute();
+  useReveal();
 
   useLayoutEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
@@ -31,7 +33,10 @@ export default function App() {
     <>
       <Header current={current} />
       <main>
-        <Suspense fallback={<div className="loading" />}>{page}</Suspense>
+        {/* Mỗi lần đổi trang, nội dung mới hiện mờ dần */}
+        <div className="pg" key={`${route.name}/${route.section || ""}/${route.group || ""}/${route.slug || ""}`}>
+          <Suspense fallback={<div className="loading" />}>{page}</Suspense>
+        </div>
       </main>
       <Footer />
       <Up />

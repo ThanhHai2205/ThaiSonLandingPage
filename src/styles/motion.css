@@ -1,0 +1,125 @@
+/* ==========================================================
+   Chuyển động toàn trang: nhẹ, chậm vừa phải, không gây rối mắt.
+   - .rv: khối hiện dần khi cuộn tới (lib/reveal.js thêm class)
+   - hiệu ứng rê chuột cho ảnh bài, tiêu đề, nút, mạng xã hội
+   - chuyển trang mờ dần, đầu trang xuất hiện lần lượt khi mở web
+   Người xem bật "giảm chuyển động" thì tắt hết.
+   ========================================================== */
+:root {
+  --ease: cubic-bezier(.22, .61, .36, 1);
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+}
+
+/* ---------- Hiện dần khi cuộn tới ---------- */
+.rv {
+  opacity: 0;
+  transition: opacity .9s var(--ease) var(--rv-d, 0ms), transform 1s var(--ease-out) var(--rv-d, 0ms);
+}
+.rv-up { transform: translate3d(0, 26px, 0); }
+.rv-img { transform: translate3d(0, 34px, 0) scale(.97); }
+.rv.in { opacity: 1; transform: none; }
+.rv.done { transition: filter .45s var(--ease), box-shadow .45s var(--ease); }
+
+/* Tiêu đề khối: nhãn màu trượt vào từ trái, gạch chân kéo dài ra */
+.bt { position: relative; }
+.bt.rv-up { transform: none; }
+.bt.rv > * { transform: translate3d(-22px, 0, 0); opacity: 0; transition: transform .8s var(--ease-out) calc(var(--rv-d, 0ms) + 120ms), opacity .6s var(--ease) calc(var(--rv-d, 0ms) + 120ms), background-color .3s; }
+.bt.rv.in > * { transform: none; opacity: 1; }
+.bt.rv { border-bottom-color: transparent; }
+.bt.rv::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px; background: var(--c);
+  transform: scaleX(0); transform-origin: 0 50%; transition: transform 1.1s var(--ease-out) var(--rv-d, 0ms);
+}
+.bt.rv.in::after { transform: none; }
+
+/* ---------- Đổi trang ---------- */
+.pg { animation: pg-in .55s var(--ease) both; }
+@keyframes pg-in { from { opacity: 0; } to { opacity: 1; } }
+
+/* ---------- Đầu trang khi mở web ---------- */
+.logo img { animation: drop-in .9s var(--ease-out) both; }
+.nav a { animation: drop-in .8s var(--ease-out) both; }
+.nav a:nth-child(1) { animation-delay: .15s; }
+.nav a:nth-child(2) { animation-delay: .23s; }
+.nav a:nth-child(3) { animation-delay: .31s; }
+.nav a:nth-child(4) { animation-delay: .39s; }
+.top a { animation: fade-in .8s var(--ease) .3s both; }
+.mhead img { animation: drop-in .8s var(--ease-out) both; }
+@keyframes drop-in { from { opacity: 0; transform: translate3d(0, -14px, 0); } to { opacity: 1; transform: none; } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+
+/* Gạch dưới mục lục: kéo dài từ giữa ra */
+.nav a::after { opacity: 1; transform: scaleX(0); transition: transform .35s var(--ease); }
+.nav a.on::after, .nav a:hover::after { transform: none; }
+.nav .mi { transition: transform .35s var(--ease); }
+.nav a:hover .mi { transform: translate3d(0, -2px, 0); }
+
+/* Menu điện thoại: các mục trượt vào lần lượt */
+.mmenu nav a, .mmenu-bar { opacity: 0; transform: translate3d(-18px, 0, 0); transition: opacity .4s var(--ease), transform .5s var(--ease-out); }
+.mmenu.open nav a, .mmenu.open .mmenu-bar { opacity: 1; transform: none; }
+.mmenu.open .mmenu-bar { transition-delay: .05s; }
+.mmenu.open nav a:nth-child(1) { transition-delay: .1s; }
+.mmenu.open nav a:nth-child(2) { transition-delay: .16s; }
+.mmenu.open nav a:nth-child(3) { transition-delay: .22s; }
+.mmenu.open nav a:nth-child(4) { transition-delay: .28s; }
+
+/* ---------- Rê chuột ---------- */
+/* Ảnh bài phóng nhẹ, tên bài gạch chân chạy ra */
+.mod .th img { transition: transform .9s var(--ease-out), filter .5s var(--ease); }
+.mod:hover .th img { transform: scale(1.06); filter: saturate(1.08); }
+.mod h3 a {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size .45s var(--ease), color .3s;
+}
+.mod:hover h3 a { background-size: 100% 1px; }
+
+/* Ảnh có liên kết: sáng lên, nổi nhẹ */
+a.pic:hover, .shop-card:hover { filter: brightness(1.05) saturate(1.06); box-shadow: 0 14px 30px -14px rgba(0, 0, 0, .35); }
+.img-link { overflow: hidden; }
+.img-link img { transition: transform 1s var(--ease-out); }
+.img-link:hover img { transform: scale(1.03); }
+.slider a.slide { transition: opacity 1s ease, filter .45s var(--ease); }
+.slider a.slide:hover { filter: brightness(1.04); }
+
+/* Nút */
+.more, .pager button, .bt a { transition: background-color .3s var(--ease), color .3s var(--ease), border-color .3s; }
+.more svg { transition: transform .3s var(--ease); }
+.more:hover svg { transform: translate3d(4px, 0, 0); }
+.bt a:hover { background-color: #873000; }
+/* "Xem tất cả": gạch chân chạy ra, vòng tròn tô màu, mũi tên nhích sang */
+.sa-txt { transition: background-size .45s var(--ease); }
+.see-all b, .sa-ic { transition: background-color .35s var(--ease), color .35s var(--ease), transform .45s var(--ease-out); }
+.sa-ic svg { transition: transform .35s var(--ease); }
+.see-all:hover .sa-txt { background-size: 100% 1px; }
+.see-all:hover b { background-color: var(--c); color: #fff; }
+.see-all:hover .sa-ic { background-color: var(--c); color: #fff; transform: scale(1.06); }
+.see-all:hover .sa-ic svg { transform: translate3d(2px, 0, 0); }
+.see-all:active .sa-ic { transform: scale(.94); }
+.pager button:active:not(:disabled), .more:active { transform: scale(.96); }
+
+/* Mạng xã hội, nút lên đầu trang */
+.top a, .foot .fsoc a, .mmenu-soc a, .foot .qr { transition: transform .35s var(--ease-out), background-color .3s, box-shadow .35s; }
+.top a:hover, .mmenu-soc a:hover { transform: translate3d(0, -2px, 0); }
+.foot .fsoc a:hover { transform: translate3d(0, -4px, 0); background-color: #873000; box-shadow: 0 10px 18px -8px rgba(165, 56, 0, .6); }
+.foot .qr:hover { transform: scale(1.04); }
+.foot .pol, .prevnext a, .art-cat a { transition: color .3s, opacity .3s; }
+.foot .pol:hover, .prevnext a:hover, .art-cat a:hover { opacity: .75; }
+.up { transition: opacity .3s, visibility .3s, transform .35s var(--ease-out); transform: translate3d(0, 10px, 0); }
+.up.show { transform: none; }
+.up:hover { transform: translate3d(0, -3px, 0); }
+
+/* Ô mua hàng: biểu tượng xe đẩy lắc nhẹ */
+.shop-card { transition: filter .45s var(--ease), box-shadow .45s var(--ease); }
+.shop-card svg { transition: transform .45s var(--ease-out); }
+
+/* Không có chuột (điện thoại): bỏ hiệu ứng rê chuột để chạm không bị "dính" */
+@media (hover: none) {
+  .mod:hover .th img { transform: none; filter: none; }
+  a.pic:hover, .shop-card:hover { filter: none; box-shadow: none; }
+}
+
+/* ---------- Giảm chuyển động ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
+  .rv, .bt.rv > * { opacity: 1 !important; transform: none !important; }
+}

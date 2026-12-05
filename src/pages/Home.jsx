@@ -52,7 +52,7 @@ export default function Home() {
         <Pic src={xanhLotusMilk} w={324} h={550} pos="50% 0" className="side blk" />
         <div className="two">
           <BlockTitle>Bài viết mới nhất</BlockTitle>
-          <Posts posts={allPosts().slice(0, 4)} cols={2} per={4} pager={false} className="blk" more={allUrl("moi-nhat")} />
+          <Posts posts={allPosts().slice(0, 4)} cols={2} per={4} pager={false} className="blk" more={allUrl("moi-nhat")} total={allPosts().length} />
         </div>
       </div>
 
