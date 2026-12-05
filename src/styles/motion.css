@@ -108,6 +108,26 @@ a.pic:hover, .shop-card:hover { filter: brightness(1.05) saturate(1.06); box-sha
 .up.show { transform: none; }
 .up:hover { transform: translate3d(0, -3px, 0); }
 
+/* 3 ảnh quảng cáo trang chủ: ảnh đang rê chuột ra giữa và phóng to, 2 ảnh kia ẩn đi.
+   Ô .z-cell đứng yên để giữ trạng thái rê chuột, chỉ lớp ảnh .z-img bên trong di chuyển. */
+.zoom3 { --g: 40px; --z: 1.3; }
+.zoom3 .z-img { transition: transform .65s var(--ease-out), opacity .4s var(--ease), box-shadow .65s var(--ease); }
+@media (hover: hover) and (min-width: 1019px) {
+  .zoom3 .z-cell:hover { z-index: 2; }
+  .zoom3 .z-cell:hover .z-img { transform: scale(var(--z)); box-shadow: 0 26px 50px -20px rgba(0, 0, 0, .45); }
+  .zoom3 .z-cell:first-child:hover .z-img { transform: translate3d(calc(100% + var(--g)), 0, 0) scale(var(--z)); }
+  .zoom3 .z-cell:last-child:hover .z-img { transform: translate3d(calc(-100% - var(--g)), 0, 0) scale(var(--z)); }
+  .zoom3:has(.z-cell:hover) .z-cell:not(:hover) .z-img { opacity: 0; transform: scale(.9); }
+}
+
+/* 3 ảnh dọc trang Lối sống: ảnh đang rê chuột phóng to, nổi lên trên 2 ảnh bên cạnh */
+.tall3 .pic { position: relative; }
+/* thu nhỏ lại xong mới hạ lớp, để ảnh không bị 2 ảnh bên cạnh che giữa chừng */
+.tall3 .pic.done { transition: transform .6s var(--ease-out), box-shadow .6s var(--ease), z-index 0s .6s; }
+@media (hover: hover) {
+  .tall3 .pic:hover { z-index: 2; transform: scale(1.1); box-shadow: 0 24px 44px -18px rgba(0, 0, 0, .45); transition: transform .6s var(--ease-out), box-shadow .6s var(--ease), z-index 0s; }
+}
+
 /* Ô mua hàng: biểu tượng xe đẩy lắc nhẹ */
 .shop-card { transition: filter .45s var(--ease), box-shadow .45s var(--ease); }
 .shop-card svg { transition: transform .45s var(--ease-out); }

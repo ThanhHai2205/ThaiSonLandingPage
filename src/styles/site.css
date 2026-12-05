@@ -147,6 +147,7 @@ button { font: inherit; }
 .sq-img { width: 100%; height: auto; }
 .sq3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 40px; }
 .sq3.tn { column-gap: 19px; margin-bottom: 40px; }
+.z-img { width: 100%; height: 100%; background: center / cover no-repeat; }
 .sq-row { margin-bottom: 24px; }
 .tall3 { display: flex; justify-content: center; padding: 41px 0 30px; }
 .tall3 .pic { width: 329px; }
@@ -158,7 +159,7 @@ button { font: inherit; }
 
 /* Trang chủ */
 .home::after { content: ""; display: block; height: 1px; background: var(--line); }
-.home > .sq3 .pic { height: 330px; aspect-ratio: auto !important; }
+.home > .sq3 .z-cell { height: 330px; }
 .h-latest > .side { margin-top: 70px; }
 .h-latest > .two { padding-top: 32px; }
 
@@ -270,7 +271,7 @@ button { font: inherit; }
   .art { grid-template-columns: 2fr 1fr; }
   /* Cột chân trang hẹp: mã QR xuống dưới khối mạng xã hội, vẫn rộng bằng khối đó */
   .foot .fconn { --s: 52px; flex-direction: column; align-items: center; gap: 10px; padding-top: 0; }
-  .home > .sq3 .pic { height: 300px; }
+  .home > .sq3 .z-cell { height: 300px; }
 }
 @media (max-width: 1239px) and (min-width: 1024px) {
   .responsive-bleed { aspect-ratio: 1240 / 500 !important; }
@@ -285,7 +286,7 @@ button { font: inherit; }
   :root { --wrap: 740px; --gap: 22px; }
   .mod h3 { font-size: 17px; line-height: 21px; }
   .art, .related { width: 760px; }
-  .home > .sq3 .pic { height: 220px; }
+  .home > .sq3 .z-cell { height: 220px; }
   .connect iframe { height: 360px; }
   .foot { padding: 40px 0 30px; }
   .foot > div { padding: 0 10px; }
@@ -320,7 +321,7 @@ button { font: inherit; }
   .h-latest > .side { margin-top: 32px; height: 550px; aspect-ratio: auto !important; }
   .h-latest > .two { padding-top: 0; }
   .home > .sq3 { grid-template-columns: minmax(0, 1fr); gap: 5px; padding: 10px 10px 15px; }
-  .home > .sq3 .pic { height: 350px; aspect-ratio: auto !important; }
+  .home > .sq3 .z-cell { height: 350px; }
   .grid.sq-row { row-gap: 11px; padding-bottom: 11px; margin-bottom: 0; }
   .hide-m { display: none !important; }
   .pager { margin: 13px 0 0; }

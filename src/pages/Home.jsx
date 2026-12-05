@@ -1,4 +1,5 @@
 import TS from "../content/site.js";
+import Magnifier from "../components/Magnifier.jsx";
 import { BlockTitle, Desc, Pic, Posts, S32, Slider, UPLOADS, W, allPosts, allUrl, ext, sectionPosts, useTitle } from "../components/ui.jsx";
 import slide1 from "../assets/images/home/slide-1.webp";
 import slide2 from "../assets/images/home/slide-2.webp";
@@ -49,7 +50,7 @@ export default function Home() {
       <Slider slides={HERO} w={1100} h={440} className="boxed" />
 
       <div className="split h-latest">
-        <Pic src={xanhLotusMilk} w={324} h={550} pos="50% 0" className="side blk" />
+        <Magnifier src={xanhLotusMilk} iw={648} ih={1080} w={324} h={550} label="Sữa hạt sen Mekong Xanh" className="side blk" />
         <div className="two">
           <BlockTitle>Bài viết mới nhất</BlockTitle>
           <Posts posts={allPosts().slice(0, 4)} cols={2} per={4} pager={false} className="blk" more={allUrl("moi-nhat")} total={allPosts().length} />
@@ -61,9 +62,9 @@ export default function Home() {
       <S32 />
       <Posts posts={sectionPosts(ls)} cols={3} className="blk" more={allUrl(ls.id)} />
 
-      <Pic src={taoDo} w={1920} h={880} className="blk h-td" label="Nước giải khát táo đỏ hạt chia Thái Sơn" />
-      <div className="sq3 blk">
-        {ADS.map((s) => <Pic key={s} src={UPLOADS + s} w={329} h={330} />)}
+      <Pic src={taoDo} w={1100} h={440} className="blk h-td" label="Nước giải khát táo đỏ hạt chia Thái Sơn" />
+      <div className="sq3 blk zoom3">
+        {ADS.map((s) => <div key={s} className="z-cell"><div className="z-img" style={{ backgroundImage: `url("${UPLOADS + s}")` }} /></div>)}
       </div>
       <S32 />
 

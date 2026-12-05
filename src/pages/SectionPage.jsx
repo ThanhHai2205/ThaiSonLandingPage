@@ -3,6 +3,9 @@ import MilkScene from "../components/MilkScene.jsx";
 import Magnifier from "../components/Magnifier.jsx";
 import slideCoHoa from "../assets/images/loi-song/slide-co-hoa.webp";
 import slideHatSen from "../assets/images/loi-song/slide-hat-sen.webp";
+import docSuaBapNep from "../assets/images/loi-song/doc-sua-bap-nep.webp";
+import docSuaHatSen from "../assets/images/loi-song/doc-sua-hat-sen.webp";
+import docSuaHatSen2 from "../assets/images/loi-song/doc-sua-hat-sen-2.webp";
 import bannerSuaGaoLut from "../assets/images/mon-ngon/banner-sua-gao-lut.webp";
 import logoGroup from "../assets/images/brand/logo-thai-son-group.webp";
 
@@ -15,10 +18,10 @@ const Logo = ({ src, alt }) => <div className="side blk"><img className="sq-img"
 
 const G = (sid, i) => section(sid).groups[i];
 
-/* Một danh mục con: tiêu đề + lời dẫn + (ảnh | lưới 2 cột) */
-function Group({ sid, i, side, sideLeft, pager = true, desc = "before", title = true }) {
+/* Một danh mục con: tiêu đề + lời dẫn + (ảnh | lưới 2 cột); more: thêm nút "Xem tất cả" tới trang danh mục con */
+function Group({ sid, i, side, sideLeft, pager = true, desc = "before", title = true, more }) {
   const g = G(sid, i);
-  const posts = <div className="two"><Posts posts={groupPosts(g)} cols={2} per={4} pager={pager} className="blk" /></div>;
+  const posts = <div className="two"><Posts posts={groupPosts(g)} cols={2} per={4} pager={pager} className="blk" more={more ? g.url : undefined} /></div>;
   return (
     <>
       {title && <BlockTitle solo href={g.url}>{g.name}</BlockTitle>}
@@ -32,6 +35,13 @@ function Group({ sid, i, side, sideLeft, pager = true, desc = "before", title = 
 }
 
 /* ================= Trang chuyên mục ================= */
+/* 3 ảnh dọc dưới ảnh nha đam; pos: ảnh dài hơn khung thì cắt bớt đáy để giữ nắp chai */
+const LOI_SONG_TALL = [
+  { img: docSuaBapNep, label: "Sữa bắp nếp Thái Sơn" },
+  { img: docSuaHatSen, label: "Sữa hạt sen Mekong Xanh", pos: "50% 30%" },
+  { img: docSuaHatSen2, label: "Sữa hạt sen Mekong Xanh – Hương đồng gió nội" },
+];
+
 const LOI_SONG_SLIDES = [
   { img: slideCoHoa, url: "#/bai/cung-co-hoa-thay-mau-ao-moi", title: "Cùng cỏ hoa thay màu áo mới" },
   { img: slideHatSen, url: "#/bai/huong-sen-dat-viet", title: "Hương sen đất Việt" },
@@ -50,7 +60,7 @@ function LoiSong() {
       </W>
       <W><Bleed src="revslider/mon-ngon-que-viet-slider2/Nha-dam-mu-trom-thai-son-01.webp" /></W>
       <div className="tall3">
-        {["2026/03/sb-625x958-1.webp", "2026/03/sgl-625x958-1.webp", "2026/03/shs-625x958-1.webp"].map((s) => <Pic key={s} src={UPLOADS + s} w={329} h={460} />)}
+        {LOI_SONG_TALL.map((t) => <Pic key={t.img} src={t.img} w={329} h={460} pos={t.pos} label={t.label} />)}
       </div>
       <W>
         <Group sid={id} i={1} side={<MilkScene name="hatSen" className="side blk" />} />
@@ -92,7 +102,7 @@ function MonNgon() {
           {["2020/10/Sua-Bap-Nep-Thai-Son-Ministop.webp", "2021/02/Sieu-thi-2021-thang-1-04.webp", "2021/02/Sieu-thi-2021-thang-1-06.webp"].map((s) => <Pic key={s} src={UPLOADS + s} w={324} h={324} />)}
         </div>
         <S32 />
-        <Group sid={id} i={2} sideLeft desc="after" side={<Side src="2026/02/hinh-website-doc-sgl-2026.webp" />} />
+        <Group sid={id} i={2} sideLeft desc="after" more side={<MilkScene name="gaoLut" className="side blk" />} />
       </W>
       <W><Bleed src="revslider/mon-ngon-que-viet-slider2/Nha-dam-mu-trom-thai-son-01.webp" /></W>
       <W>
