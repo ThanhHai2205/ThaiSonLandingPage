@@ -1,6 +1,7 @@
 import { Suspense, lazy, useLayoutEffect } from "react";
 import { Footer, Header, Up } from "./components/Layout.jsx";
 import Home from "./pages/Home.jsx";
+import ShopBadge from "./components/ShopBadge.jsx";
 import SectionPage from "./pages/SectionPage.jsx";
 import GroupPage from "./pages/GroupPage.jsx";
 import { findPost } from "./content/site.js";
@@ -23,6 +24,9 @@ export default function App() {
     route.name === "article" ? findPost(route.slug)?.section.id :
     route.name === "category" ? route.section : null;
 
+  /* 4 trang chính: Trang chủ, Lối sống, Món ngon quê Việt, Trải nghiệm */
+  const mainPage = route.name === "home" || (route.name === "category" && !route.group);
+
   let page;
   if (route.name === "article") page = <Article slug={route.slug} />;
   else if (route.name === "page") page = <Article slug={route.slug} page />;
@@ -39,6 +43,7 @@ export default function App() {
         </div>
       </main>
       <Footer />
+      {mainPage && <ShopBadge />}
       <Up />
     </>
   );

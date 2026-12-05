@@ -1,0 +1,43 @@
+/* Huy hiệu Shop Lá Xanh nổi (components/ShopBadge.jsx). Nằm ngay trên nút "Lên đầu trang" */
+.sbadge { --g: #5a9a0c; --size: 136px; position: fixed; right: 14px; bottom: 56px; z-index: 45; width: var(--size); height: var(--size); border-radius: 50%; animation: sb-in .8s .5s cubic-bezier(.34, 1.56, .64, 1) backwards; }
+.sb-body { position: relative; display: block; width: 100%; height: 100%; border-radius: 50%; animation: sb-float 4s ease-in-out infinite; transition: scale .35s var(--ease-out); }
+
+/* Quầng sáng lan ra */
+.sbadge::before { content: ""; position: absolute; inset: 6px; border-radius: 50%; border: 2px solid var(--g); animation: sb-pulse 2.6s ease-out infinite; pointer-events: none; }
+
+/* Vòng chữ xanh xoay chậm */
+.sb-ring { display: block; width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle at 32% 26%, #86c42c, var(--g) 55%, #3f7405); box-shadow: 0 10px 24px rgba(48, 92, 4, .38), inset 0 0 0 2px rgba(255, 255, 255, .55); animation: sb-spin 18s linear infinite; }
+.sb-ring text { fill: #fff; font: 700 11.5px/1 var(--f); letter-spacing: 1.65px; }
+
+/* Lõi trắng giữ logo đứng yên */
+.sb-core { position: absolute; inset: 16.5%; display: grid; place-items: center; border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px rgba(255, 255, 255, .45); }
+.sb-core img { width: 82%; height: auto; }
+
+.sb-tip { position: absolute; right: calc(100% + 10px); top: 50%; padding: 9px 14px; border-radius: 20px; background: var(--g); color: #fff; font: 700 13px/1 var(--f); white-space: nowrap; box-shadow: 0 6px 16px rgba(48, 92, 4, .3); opacity: 0; translate: 8px -50%; pointer-events: none; transition: opacity .3s, translate .35s var(--ease-out); }
+
+.sbadge:hover .sb-body, .sbadge:focus-visible .sb-body { scale: 1.1; }
+.sbadge:hover .sb-tip, .sbadge:focus-visible .sb-tip { opacity: 1; translate: 0 -50%; }
+.sbadge:focus-visible { outline: 3px solid var(--g); outline-offset: 4px; }
+
+@keyframes sb-in { from { opacity: 0; scale: .3; rotate: -90deg; } }
+@keyframes sb-float { 50% { transform: translateY(-9px); } }
+@keyframes sb-spin { to { transform: rotate(360deg); } }
+@keyframes sb-pulse { from { opacity: .7; scale: 1; } 70%, to { opacity: 0; scale: 1.35; } }
+
+/* Màn hình không còn lề trống đủ rộng: thu nhỏ để bớt che nội dung */
+@media (max-width: 1399px) {
+  .sbadge { --size: 112px; }
+}
+@media (max-width: 767px) {
+  .sbadge { --size: 94px; right: 8px; bottom: 52px; }
+  .sb-core img { width: 85%; }
+  .sb-tip { display: none; }
+}
+@media (hover: none) {
+  .sbadge:hover .sb-body { scale: 1; }
+  .sbadge:active .sb-body { scale: .94; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sbadge, .sbadge::before, .sb-body, .sb-ring { animation: none; }
+  .sbadge::before { opacity: 0; }
+}
