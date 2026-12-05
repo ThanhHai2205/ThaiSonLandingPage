@@ -7,9 +7,11 @@ import bannerSuaHatSen from "../assets/images/loi-song/banner-sua-hat-sen.webp";
 import bannerNhaDam from "../assets/images/loi-song/banner-nha-dam.webp";
 import bannerThaiSonGroup from "../assets/images/loi-song/banner-thai-son-group.webp";
 import bannerUongMotBua from "../assets/images/loi-song/banner-uong-mot-bua-an.webp";
-import doiTacMinistop from "../assets/images/mon-ngon/doi-tac-ministop.webp";
-import doiTacEmart from "../assets/images/mon-ngon/doi-tac-emart.webp";
-import doiTacWinMart from "../assets/images/mon-ngon/doi-tac-winmart.webp";
+import logoEmart from "../assets/images/doi-tac/emart.webp";
+import logoCoopmart from "../assets/images/doi-tac/coopmart.webp";
+import logoWinMart from "../assets/images/doi-tac/winmart.webp";
+import logoGs25 from "../assets/images/doi-tac/gs25.webp";
+import logoKingfood from "../assets/images/doi-tac/kingfood.webp";
 import bannerSamLaHan from "../assets/images/mon-ngon/banner-sam-la-han.webp";
 import docSuaBapNep from "../assets/images/loi-song/doc-sua-bap-nep.webp";
 import docSuaGaoLut from "../assets/images/loi-song/doc-sua-gao-lut.webp";
@@ -17,11 +19,11 @@ import docSuaHatSen from "../assets/images/loi-song/doc-sua-hat-sen.webp";
 import bannerSuaGaoLut from "../assets/images/mon-ngon/banner-sua-gao-lut.webp";
 import docTaoDo from "../assets/images/trai-nghiem/doc-tao-do.webp";
 import docNhaDam from "../assets/images/trai-nghiem/doc-nha-dam.webp";
+import bannerTraiNghiem from "../assets/images/trai-nghiem/banner-trai-nghiem.webp";
 import logoGroup from "../assets/images/brand/logo-thai-son-group.webp";
 
 /* Mọi banner sản phẩm cùng cỡ 1100×440 */
 const BANNER = { w: 1100, h: 440 };
-const Bleed = ({ src }) => <Pic src={UPLOADS + src} {...BANNER} className="bleed" />;
 /* Banner nha đam mủ trôm dùng chung cho trang Lối sống và Món ngon quê Việt */
 const NhaDam = () => <W><Pic src={bannerNhaDam} {...BANNER} className="bleed responsive-bleed" label="Nước giải khát Nha đam mủ trôm Thái Sơn" /></W>;
 /* Logo vuông cạnh danh sách bài */
@@ -53,12 +55,27 @@ const LOI_SONG_TALL = [
   { img: docSuaHatSen, pos: "50% 38%", label: "Sữa hạt sen Mekong Xanh" },
 ];
 
-/* Hàng 3 ảnh nơi bán (trang Món ngon quê Việt và Trải nghiệm) */
+/* Hàng logo nơi bán (trang Món ngon quê Việt và Trải nghiệm). WinMart+ ở giữa, lớn nhất;
+   hai bên là Co.opmart và GS25 nhỏ hơn; ngoài cùng là Emart và Kingfood nhỏ nhất (cỡ ở site.css) */
 const DOI_TAC = [
-  { img: doiTacMinistop, label: "Thái Sơn tại Ministop" },
-  { img: doiTacEmart, label: "Thái Sơn tại Emart" },
-  { img: doiTacWinMart, label: "Thái Sơn tại WinMart+" },
+  { id: "emart", img: logoEmart, name: "Emart" },
+  { id: "coopmart", img: logoCoopmart, name: "Co.opmart" },
+  { id: "winmart", img: logoWinMart, name: "WinMart+" },
+  { id: "gs25", img: logoGs25, name: "GS25" },
+  { id: "kingfood", img: logoKingfood, name: "Kingfood" },
 ];
+const Partners = () => (
+  <section className="partners" aria-label="Nơi bán sản phẩm Thái Sơn">
+    <h2 className="pt-title"><span>Thái Sơn đã có mặt tại</span></h2>
+    <ul className="pt-row">
+      {DOI_TAC.map((d) => (
+        <li key={d.id} className={`pt pt-${d.id}`}>
+          <div className="pt-card"><img src={d.img} alt={d.name} loading="lazy" decoding="async" /></div>
+        </li>
+      ))}
+    </ul>
+  </section>
+);
 
 const LOI_SONG_SLIDES = [
   { img: slideCoHoa, pos: "50% 20%", url: "#/bai/cung-co-hoa-thay-mau-ao-moi", title: "Cùng cỏ hoa thay màu áo mới" },
@@ -116,9 +133,7 @@ function MonNgon() {
       <W><Pic src={bannerSamLaHan} {...BANNER} className="bleed responsive-bleed" label="Sâm la hán hoa cúc Thái Sơn – Mát gan, thanh nhiệt" /></W>
       <W>
         <S32 />
-        <div className="grid sq-row zoom-row">
-          {DOI_TAC.map((d) => <Pic key={d.img} src={d.img} w={324} h={324} label={d.label} />)}
-        </div>
+        <Partners />
         <S32 />
         <Group sid={id} i={2} sideLeft desc="after" side={<MilkScene name="gaoLut" className="side blk" />} />
       </W>
@@ -145,13 +160,12 @@ function TraiNghiem() {
         <Group sid={id} i={0} sideLeft side={<Magnifier src={docTaoDo} iw={760} ih={1164} w={324} h={500} label="Nước giải khát Táo đỏ hạt chia Thái Sơn" className="side blk" style={{ height: 500 }} />} />
         <p className="lead">{s.lead}</p>
         <S32 />
-        <div className="sq3 tn zoom-row">
-          {DOI_TAC.map((d) => <Pic key={d.img} src={d.img} w={343} h={343} label={d.label} />)}
-        </div>
+        <Partners />
+        <S32 />
         <Group sid={id} i={1} desc="none" side={logo} />
         <S32 />
       </W>
-      <W><Bleed src="2026/02/Banner-trai-nghiem.webp" /></W>
+      <W><Pic src={bannerTraiNghiem} {...BANNER} className="bleed" label="Trải nghiệm cùng sự quyết tâm" /></W>
       <W>
         <S32 />
         <Desc>{G(id, 1).desc}</Desc>

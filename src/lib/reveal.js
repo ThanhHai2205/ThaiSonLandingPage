@@ -7,11 +7,11 @@ import { useEffect } from "react";
 /* Ảnh: trồi lên + thu nhỏ nhẹ về cỡ thật */
 const IMG = [
   ".slider", ".pic", ".img-link", ".mn-hero", ".video", ".milk", ".mag", ".z-cell",
-  ".art-cover", ".side-badge", ".body .img", ".body .gal", ".connect > *", ".cat-side > *",
+  ".art-cover", ".side-badge", ".body .img", ".body .gal", ".connect > *", ".cat-side > *", ".pt-row > *",
 ].join(",");
 /* Chữ và khối bài: trồi lên */
 const TEXT = [
-  ".bt", ".desc", ".lead", ".mod", ".bfoot", ".pager", ".cat-more", ".line",
+  ".bt", ".pt-title", ".desc", ".lead", ".mod", ".bfoot", ".pager", ".cat-more", ".line",
   ".art h1", ".art-cat", ".sep", ".prevnext", ".rel-title",
   ".body > p", ".body > h2", ".body > h3", ".body > h4", ".body > ul", ".body > ol", ".body > blockquote", ".page h1",
 ].join(",");

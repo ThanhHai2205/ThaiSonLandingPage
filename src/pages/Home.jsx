@@ -33,7 +33,7 @@ function ShopCard() {
     <a className="shop-card" href={TS.shop} {...ext}>
       <span className="sc-in">
         <b className="sc-title">MUA NGAY TẠI</b>
-        <b className="sc-url">SHOP.THAISONFOODS.VN</b>
+        <b className="sc-url">SHOP LÁ XANH</b>
         <svg viewBox="0 0 24 24" aria-hidden="true">
           <path d="M2 3h3l2.7 11.4a1.5 1.5 0 0 0 1.5 1.1h8.6a1.5 1.5 0 0 0 1.5-1.1L21.5 7H6" />
           <circle cx="9.5" cy="20" r="1.6" />

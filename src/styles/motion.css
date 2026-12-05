@@ -120,12 +120,37 @@ a.pic:hover, .shop-card:hover { filter: brightness(1.05) saturate(1.06); box-sha
   .zoom3:has(.z-cell:hover) .z-cell:not(:hover) .z-img { opacity: 0; transform: scale(.9); }
 }
 
-/* 3 ảnh dọc trang Lối sống và hàng ảnh nơi bán: ảnh đang rê chuột phóng to, nổi lên trên 2 ảnh bên cạnh */
-.tall3 .pic, .zoom-row .pic { position: relative; }
-/* thu nhỏ lại xong mới hạ lớp, để ảnh không bị 2 ảnh bên cạnh che giữa chừng */
-.tall3 .pic.done, .zoom-row .pic.done { transition: transform .6s var(--ease-out), box-shadow .6s var(--ease), z-index 0s .6s; }
+/* Nơi bán: các thẻ bồng bềnh lệch nhịp, vệt sáng lướt qua, thẻ WinMart+ toả vòng sáng.
+   Rê chuột thì thẻ lớn lên (dùng scale riêng để không giành transform của nhịp bồng bềnh) */
+.pt-card { animation: pt-float 4.6s ease-in-out infinite; transition: scale .45s var(--ease-out), box-shadow .45s var(--ease); }
+.pt-card img { transition: scale .45s var(--ease-out); }
+.pt-card::after { content: ""; position: absolute; top: -20%; bottom: -20%; left: 0; width: 45%; pointer-events: none; transform: translateX(-180%) skewX(-18deg); background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .85), transparent); animation: pt-shine 5.5s ease-in-out infinite; }
+.pt-emart .pt-card { animation-delay: -.4s; }
+.pt-coopmart .pt-card { animation-delay: -1.5s; }
+.pt-gs25 .pt-card { animation-delay: -2.6s; }
+.pt-kingfood .pt-card { animation-delay: -3.7s; }
+.pt-coopmart .pt-card::after { animation-delay: .25s; }
+.pt-winmart .pt-card::after { animation-delay: .5s; }
+.pt-gs25 .pt-card::after { animation-delay: .75s; }
+.pt-kingfood .pt-card::after { animation-delay: 1s; }
+.pt-winmart .pt-card { animation: pt-float 4.6s ease-in-out infinite, pt-glow 2.4s ease-out infinite; }
+@keyframes pt-float { 0%, 100% { transform: none; } 50% { transform: translateY(-7px); } }
+@keyframes pt-shine { 0%, 55% { transform: translateX(-180%) skewX(-18deg); } 85%, 100% { transform: translateX(340%) skewX(-18deg); } }
+@keyframes pt-glow { 0% { box-shadow: 0 0 0 0 rgba(236, 50, 55, .4), 0 18px 34px -18px rgba(236, 50, 55, .8); } 100% { box-shadow: 0 0 0 14px rgba(236, 50, 55, 0), 0 18px 34px -18px rgba(236, 50, 55, .8); } }
 @media (hover: hover) {
-  .tall3 .pic:hover, .zoom-row .pic:hover { z-index: 2; transform: scale(1.1); box-shadow: 0 24px 44px -18px rgba(0, 0, 0, .45); transition: transform .6s var(--ease-out), box-shadow .6s var(--ease), z-index 0s; }
+  .pt-card:hover { scale: 1.07; animation-play-state: paused; box-shadow: 0 24px 38px -18px var(--b), 0 4px 12px rgba(0, 0, 0, .08); }
+  .pt-card:hover img { scale: 1.08; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pt-card, .pt-winmart .pt-card, .pt-card::after { animation: none; }
+}
+
+/* 3 ảnh dọc trang Lối sống: ảnh đang rê chuột phóng to, nổi lên trên 2 ảnh bên cạnh */
+.tall3 .pic { position: relative; }
+/* thu nhỏ lại xong mới hạ lớp, để ảnh không bị 2 ảnh bên cạnh che giữa chừng */
+.tall3 .pic.done { transition: transform .6s var(--ease-out), box-shadow .6s var(--ease), z-index 0s .6s; }
+@media (hover: hover) {
+  .tall3 .pic:hover { z-index: 2; transform: scale(1.1); box-shadow: 0 24px 44px -18px rgba(0, 0, 0, .45); transition: transform .6s var(--ease-out), box-shadow .6s var(--ease), z-index 0s; }
 }
 
 /* Ô mua hàng: biểu tượng xe đẩy lắc nhẹ */

@@ -147,9 +147,29 @@ button { font: inherit; }
 .side { width: 100%; }
 .sq-img { width: 100%; height: auto; }
 .sq3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 40px; }
-.sq3.tn { column-gap: 19px; margin-bottom: 40px; }
+/* Nơi bán: khung nền màu, mỗi logo một thẻ. Thẻ giữa (WinMart+) lớn nhất, hai bên nhỏ hơn,
+   ngoài cùng nhỏ nhất. --b là màu của từng thương hiệu */
+.partners { position: relative; padding: 24px 24px 28px; border-radius: 24px; overflow: hidden;
+  background: radial-gradient(60% 120% at 50% 62%, rgba(236, 50, 55, .13), transparent 70%), linear-gradient(115deg, #fff6df, #fff0f3 34%, #fffaf4 62%, #e9f6ff); }
+.pt-title { display: flex; justify-content: center; align-items: center; gap: 16px; margin: 0 0 18px; color: var(--c); font: 700 20px/28px var(--f); text-transform: uppercase; letter-spacing: .08em; text-align: center; }
+.pt-title::before, .pt-title::after { content: ""; flex: 0 1 140px; height: 2px; background: linear-gradient(90deg, transparent, var(--c)); }
+.pt-title::after { transform: scaleX(-1); }
+.pt-row { display: flex; align-items: center; gap: 16px; margin: 0; padding: 0; list-style: none; }
+.pt { flex: 1 1 0; min-width: 0; }
+.pt-coopmart, .pt-gs25 { flex-grow: 1.25; }
+.pt-winmart { flex-grow: 2; }
+.pt-card { position: relative; display: grid; place-items: center; height: 92px; border-radius: 18px; overflow: hidden; background: #fff; border-bottom: 4px solid var(--b); box-shadow: 0 14px 26px -18px var(--b), 0 2px 8px rgba(0, 0, 0, .05); }
+.pt-coopmart .pt-card, .pt-gs25 .pt-card { height: 116px; }
+.pt-winmart .pt-card { height: 154px; border: 3px solid var(--b); border-bottom-width: 7px; border-radius: 22px; }
+.pt-card img { display: block; width: 68%; height: auto; }
+.pt-winmart img { width: 80%; }
+.pt-gs25 img, .pt-kingfood img { width: 74%; }
+.pt-emart { --b: #fdb71a; }
+.pt-coopmart { --b: #e5006e; }
+.pt-winmart { --b: #ec3237; }
+.pt-gs25 { --b: #0080ff; }
+.pt-kingfood { --b: #f26f27; }
 .z-img { width: 100%; height: 100%; background: center / cover no-repeat; }
-.sq-row { margin-bottom: 24px; }
 .tall3 { display: flex; justify-content: center; gap: 24px; width: var(--wrap); max-width: 100%; margin: 0 auto; padding: 41px 0 30px; }
 .tall3 .pic { width: 33.3334%; }
 .line { height: 1px; border: 0; background: var(--line); margin: 0 -5px; }
@@ -316,7 +336,23 @@ button { font: inherit; }
   .h-latest > .two { padding-top: 0; }
   .home > .sq3 { grid-template-columns: minmax(0, 1fr); gap: 5px; padding: 10px 10px 15px; }
   .home > .sq3 .z-cell { height: 350px; }
-  .grid.sq-row { row-gap: 11px; padding-bottom: 11px; margin-bottom: 0; }
+  /* Điện thoại: WinMart+ một hàng riêng ở trên, rồi hàng Co.opmart – GS25, rồi Emart – Kingfood */
+  .partners { padding: 18px 12px 20px; border-radius: 18px; }
+  .pt-title { gap: 10px; margin-bottom: 14px; font-size: 15px; line-height: 22px; letter-spacing: .04em; }
+  .pt-title::before, .pt-title::after { flex-basis: 28px; }
+  .pt-row { flex-wrap: wrap; gap: 12px; }
+  .pt { flex: 0 0 calc(50% - 6px); }
+  .pt-winmart { order: 1; flex-basis: 100%; }
+  .pt-coopmart { order: 2; }
+  .pt-gs25 { order: 3; }
+  .pt-emart { order: 4; }
+  .pt-kingfood { order: 5; }
+  .pt-card, .pt-coopmart .pt-card, .pt-gs25 .pt-card { height: 92px; }
+  .pt-emart .pt-card, .pt-kingfood .pt-card { height: 72px; }
+  .pt-winmart .pt-card { height: 120px; }
+  .pt-card img { width: 66%; }
+  .pt-winmart img { width: 78%; }
+  .pt-gs25 img { width: 72%; }
   .hide-m { display: none !important; }
   .pager { margin: 13px 0 0; }
   .connect > :first-child { grid-column: auto; }
