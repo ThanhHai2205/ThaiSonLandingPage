@@ -3,9 +3,11 @@ import MilkScene from "../components/MilkScene.jsx";
 import Magnifier from "../components/Magnifier.jsx";
 import slideCoHoa from "../assets/images/loi-song/slide-co-hoa.webp";
 import slideHatSen from "../assets/images/loi-song/slide-hat-sen.webp";
+import bannerSuaHatSen from "../assets/images/loi-song/banner-sua-hat-sen.webp";
+import bannerThaiSonGroup from "../assets/images/loi-song/banner-thai-son-group.webp";
 import docSuaBapNep from "../assets/images/loi-song/doc-sua-bap-nep.webp";
+import docSuaGaoLut from "../assets/images/loi-song/doc-sua-gao-lut.webp";
 import docSuaHatSen from "../assets/images/loi-song/doc-sua-hat-sen.webp";
-import docSuaHatSen2 from "../assets/images/loi-song/doc-sua-hat-sen-2.webp";
 import bannerSuaGaoLut from "../assets/images/mon-ngon/banner-sua-gao-lut.webp";
 import logoGroup from "../assets/images/brand/logo-thai-son-group.webp";
 
@@ -35,11 +37,11 @@ function Group({ sid, i, side, sideLeft, pager = true, desc = "before", title = 
 }
 
 /* ================= Trang chuyên mục ================= */
-/* 3 ảnh dọc dưới ảnh nha đam; pos: ảnh dài hơn khung thì cắt bớt đáy để giữ nắp chai */
+/* 3 ảnh dọc dưới ảnh nha đam */
 const LOI_SONG_TALL = [
   { img: docSuaBapNep, label: "Sữa bắp nếp Thái Sơn" },
-  { img: docSuaHatSen, label: "Sữa hạt sen Mekong Xanh", pos: "50% 30%" },
-  { img: docSuaHatSen2, label: "Sữa hạt sen Mekong Xanh – Hương đồng gió nội" },
+  { img: docSuaGaoLut, label: "Sữa gạo lứt Mekong Xanh" },
+  { img: docSuaHatSen, label: "Sữa hạt sen Mekong Xanh – Hương đồng gió nội" },
 ];
 
 const LOI_SONG_SLIDES = [
@@ -66,7 +68,7 @@ function LoiSong() {
         <Group sid={id} i={1} side={<MilkScene name="hatSen" className="side blk" />} />
         <S32 />
       </W>
-      <W><Bleed src="2026/03/shs-1.webp" /></W>
+      <W><Pic src={bannerSuaHatSen} w={2000} h={800} className="bleed" label="Sữa hạt sen Mekong Xanh" /></W>
       <W>
         <S32 />
         <Slider slides={[{ img: UPLOADS + "2021/02/net-dan-da.webp", title: "Nét dân dã" }]} w={1000} h={346} className="boxed capped" />
@@ -77,7 +79,7 @@ function LoiSong() {
         <a className="img-link" href="https://trasuaciao.vn/" {...ext}><img src={UPLOADS + "2026/06/ciao-2286x1000-1.webp"} loading="lazy" decoding="async" alt="Trà sữa Ciao" width="1068" height="467" style={{ aspectRatio: "1068 / 467" }} /></a>
         <S32 />
       </W>
-      <W><Bleed src="2026/07/1920x909-TRANG-CHU-TSG-1.webp" /></W>
+      <W><Pic src={bannerThaiSonGroup} w={2000} h={800} className="bleed" label="Thái Sơn Group – Uống một bữa ăn ngon lành" /></W>
       <S32 />
     </>
   );
