@@ -5,6 +5,9 @@ import slideCoHoa from "../assets/images/loi-song/slide-co-hoa.webp";
 import slideHatSen from "../assets/images/loi-song/slide-hat-sen.webp";
 import bannerSuaHatSen from "../assets/images/loi-song/banner-sua-hat-sen.webp";
 import bannerThaiSonGroup from "../assets/images/loi-song/banner-thai-son-group.webp";
+import doiTacMinistop from "../assets/images/mon-ngon/doi-tac-ministop.webp";
+import doiTacEmart from "../assets/images/mon-ngon/doi-tac-emart.webp";
+import doiTacFamilyMart from "../assets/images/mon-ngon/doi-tac-familymart.webp";
 import docSuaBapNep from "../assets/images/loi-song/doc-sua-bap-nep.webp";
 import docSuaGaoLut from "../assets/images/loi-song/doc-sua-gao-lut.webp";
 import docSuaHatSen from "../assets/images/loi-song/doc-sua-hat-sen.webp";
@@ -42,6 +45,13 @@ const LOI_SONG_TALL = [
   { img: docSuaBapNep, label: "Sữa bắp nếp Thái Sơn" },
   { img: docSuaGaoLut, label: "Sữa gạo lứt Mekong Xanh" },
   { img: docSuaHatSen, label: "Sữa hạt sen Mekong Xanh – Hương đồng gió nội" },
+];
+
+/* Hàng 3 ảnh nơi bán (trang Món ngon quê Việt và Trải nghiệm) */
+const DOI_TAC = [
+  { img: doiTacMinistop, label: "Thái Sơn tại Ministop" },
+  { img: doiTacEmart, label: "Thái Sơn tại Emart" },
+  { img: doiTacFamilyMart, label: "Thái Sơn tại FamilyMart" },
 ];
 
 const LOI_SONG_SLIDES = [
@@ -100,8 +110,8 @@ function MonNgon() {
       <W><Bleed src="2022/12/MNQV_BANNE-1600x700-SAM-LA-HAN-221202.webp" /></W>
       <W>
         <S32 />
-        <div className="grid sq-row">
-          {["2020/10/Sua-Bap-Nep-Thai-Son-Ministop.webp", "2021/02/Sieu-thi-2021-thang-1-04.webp", "2021/02/Sieu-thi-2021-thang-1-06.webp"].map((s) => <Pic key={s} src={UPLOADS + s} w={324} h={324} />)}
+        <div className="grid sq-row zoom-row">
+          {DOI_TAC.map((d) => <Pic key={d.img} src={d.img} w={324} h={324} label={d.label} />)}
         </div>
         <S32 />
         <Group sid={id} i={2} sideLeft desc="after" more side={<MilkScene name="gaoLut" className="side blk" />} />
@@ -129,8 +139,8 @@ function TraiNghiem() {
         <Group sid={id} i={0} sideLeft side={<Side src="2026/03/td-625x958-1.webp" h={500} />} />
         <p className="lead">{s.lead}</p>
         <S32 />
-        <div className="sq3 tn">
-          {["2021/02/Sieu-thi-2021-thang-1-04.webp", "2021/02/Sieu-thi-2021-thang-1-05.webp", "2021/02/Sieu-thi-2021-thang-1-06.webp"].map((x) => <Pic key={x} src={UPLOADS + x} w={343} h={343} />)}
+        <div className="sq3 tn zoom-row">
+          {DOI_TAC.map((d) => <Pic key={d.img} src={d.img} w={343} h={343} label={d.label} />)}
         </div>
         <Group sid={id} i={1} desc="none" side={logo} />
         <S32 />

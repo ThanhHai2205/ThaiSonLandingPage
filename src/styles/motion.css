@@ -120,12 +120,12 @@ a.pic:hover, .shop-card:hover { filter: brightness(1.05) saturate(1.06); box-sha
   .zoom3:has(.z-cell:hover) .z-cell:not(:hover) .z-img { opacity: 0; transform: scale(.9); }
 }
 
-/* 3 ảnh dọc trang Lối sống: ảnh đang rê chuột phóng to, nổi lên trên 2 ảnh bên cạnh */
-.tall3 .pic { position: relative; }
+/* 3 ảnh dọc trang Lối sống và hàng ảnh nơi bán: ảnh đang rê chuột phóng to, nổi lên trên 2 ảnh bên cạnh */
+.tall3 .pic, .zoom-row .pic { position: relative; }
 /* thu nhỏ lại xong mới hạ lớp, để ảnh không bị 2 ảnh bên cạnh che giữa chừng */
-.tall3 .pic.done { transition: transform .6s var(--ease-out), box-shadow .6s var(--ease), z-index 0s .6s; }
+.tall3 .pic.done, .zoom-row .pic.done { transition: transform .6s var(--ease-out), box-shadow .6s var(--ease), z-index 0s .6s; }
 @media (hover: hover) {
-  .tall3 .pic:hover { z-index: 2; transform: scale(1.1); box-shadow: 0 24px 44px -18px rgba(0, 0, 0, .45); transition: transform .6s var(--ease-out), box-shadow .6s var(--ease), z-index 0s; }
+  .tall3 .pic:hover, .zoom-row .pic:hover { z-index: 2; transform: scale(1.1); box-shadow: 0 24px 44px -18px rgba(0, 0, 0, .45); transition: transform .6s var(--ease-out), box-shadow .6s var(--ease), z-index 0s; }
 }
 
 /* Ô mua hàng: biểu tượng xe đẩy lắc nhẹ */
