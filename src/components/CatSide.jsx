@@ -1,6 +1,6 @@
 import { useState } from "react";
 import TS from "../content/site.js";
-import { ALL, Chev, UPLOADS, allPosts, allUrl, ext, sectionPosts } from "./ui.jsx";
+import { ALL, Chev, UPLOADS, allUrl, ext } from "./ui.jsx";
 import logoMonNgon from "../assets/images/brand/logo-mon-ngon-que-viet.webp";
 import slogan from "../assets/images/brand/uong-mot-bua-an-ngon-lanh.webp";
 import suaBapNep from "../assets/images/loi-song/doc-sua-bap-nep.webp";
@@ -33,18 +33,18 @@ export function CatTree({ sid, slug, collapsible }) {
         : <div className="cbox-h">Danh mục bài viết</div>}
       {show && (
         <div className="cbox-b">
-          <a href={allUrl("moi-nhat")} {...here(sid === "moi-nhat")}><span>Tất cả bài viết</span><b>{allPosts().length}</b></a>
+          <a href={allUrl("moi-nhat")} {...here(sid === "moi-nhat")}><span>Tất cả bài viết</span></a>
           <ul>
             {TS.sections.map((s) => (
               <li key={s.id}>
                 <div className="t-row">
                   <button type="button" className="t-tg" aria-expanded={open[s.id]} aria-label={`Mở danh mục ${s.name}`} onClick={() => setOpen({ ...open, [s.id]: !open[s.id] })}><Chev /></button>
-                  <a href={allUrl(s.id)} {...here(sid === s.id && slug === ALL)}><span>{s.name}</span><b>{sectionPosts(s).length}</b></a>
+                  <a href={allUrl(s.id)} {...here(sid === s.id && slug === ALL)}><span>{s.name}</span></a>
                 </div>
                 {open[s.id] && (
                   <ul>
                     {s.groups.map((g) => (
-                      <li key={g.slug}><a href={g.url} {...here(sid === s.id && slug === g.slug)}><span>{g.name}</span><b>{g.posts.length}</b></a></li>
+                      <li key={g.slug}><a href={g.url} {...here(sid === s.id && slug === g.slug)}><span>{g.name}</span></a></li>
                     ))}
                   </ul>
                 )}

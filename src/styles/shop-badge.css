@@ -24,10 +24,12 @@
 @keyframes sb-spin { to { transform: rotate(360deg); } }
 @keyframes sb-pulse { from { opacity: .7; scale: 1; } 70%, to { opacity: 0; scale: 1.35; } }
 
+/* Cuộn tới chân trang thì ẩn huy hiệu, khỏi chồng lên mã QR / mạng xã hội */
+.sbadge { transition: opacity .3s, visibility .3s; }
+.sbadge.at-foot { opacity: 0; visibility: hidden; }
 /* Màn hình không còn lề trống đủ rộng: thu nhỏ để bớt che nội dung */
 @media (max-width: 1399px) {
-  .sbadge { --size: 112px; transition: opacity .3s, visibility .3s; }
-  .sbadge.at-foot { opacity: 0; visibility: hidden; }
+  .sbadge { --size: 112px; }
 }
 @media (max-width: 767px) {
   .sbadge { --size: 94px; right: 8px; bottom: 52px; }

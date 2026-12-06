@@ -38,11 +38,11 @@ button { font: inherit; }
 .w { width: var(--wrap); max-width: 100%; margin: 0 auto; }
 
 /* ---------- Thanh trên cùng ---------- */
-.top { height: 41px; background: #fff; border-bottom: 1px solid var(--line); }
-.top .w { display: flex; justify-content: flex-end; height: 40px; }
-.top a { display: grid; place-items: center; width: 42px; height: 40px; color: var(--c); margin-left: 4px; }
-.top .social-icon { font-size: 26px; }
-.top .social-icon-pinterest { font-size: 23px; }
+.top { height: 53px; background: #fff; border-bottom: 1px solid var(--line); }
+.top .w { display: flex; justify-content: flex-end; height: 52px; }
+.top a { display: grid; place-items: center; width: 62px; height: 52px; color: var(--c); margin-left: 4px; }
+.top .social-icon { font-size: 44px; }
+.top .social-icon-pinterest { font-size: 39px; }
 
 /* ---------- Logo + menu ---------- */
 .logo { display: flex; justify-content: center; padding: 25px 0 24px; }
@@ -66,10 +66,10 @@ button { font: inherit; }
 .mmenu.open .mmenu-in { transform: none; }
 .mmenu-bar { display: flex; justify-content: space-between; align-items: center; height: 70px; border-bottom: 1px solid rgba(165, 56, 0, .14); }
 .mmenu-soc { display: flex; gap: 6px; margin-left: -10px; }
-.mmenu-soc a { display: grid; place-items: center; width: 46px; height: 46px; color: var(--c); }
+.mmenu-soc a { display: grid; place-items: center; width: 52px; height: 52px; color: var(--c); }
 .mmenu-soc svg { width: 22px; height: 22px; fill: currentColor; }
-.mmenu-soc .social-icon { font-size: 24px; }
-.mmenu-soc .social-icon-pinterest { font-size: 21px; }
+.mmenu-soc .social-icon { font-size: 32px; }
+.mmenu-soc .social-icon-pinterest { font-size: 28px; }
 .mmenu-x { width: 44px; height: 44px; border: 0; background: none; color: var(--c); cursor: pointer; display: grid; place-items: center; }
 .mmenu-x svg { width: 26px; height: 26px; stroke: currentColor; stroke-width: 2; fill: none; }
 .mmenu nav { --cap: 17px; }
@@ -106,12 +106,11 @@ button { font: inherit; }
 .pager button:disabled { cursor: default; }
 .pager svg { width: 8px; height: 8px; stroke: currentColor; stroke-width: 1.6; fill: none; }
 
-/* Hàng cuối khối: nút chuyển trang bên trái, "Xem tất cả bài viết" bên phải */
+/* Hàng cuối khối: nút chuyển trang bên trái, "Xem tất cả" bên phải */
 .bfoot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-top: 4px; padding-top: 14px; border-top: 1px solid var(--line); }
-/* "Xem tất cả N bài viết" + mũi tên trong vòng tròn */
+/* "Xem tất cả" + mũi tên trong vòng tròn */
 .see-all { display: inline-flex; align-items: center; gap: 12px; margin-left: auto; color: var(--c); font: 700 13px/1 var(--f); letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; }
 .sa-txt { padding: 4px 0 3px; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; }
-.see-all b { display: inline-grid; place-items: center; min-width: 26px; height: 20px; margin: 0 3px; padding: 0 7px; border-radius: 10px; background: rgba(165, 56, 0, .1); font-size: 12px; letter-spacing: 0; vertical-align: 1px; }
 .sa-ic { display: grid; place-items: center; width: 34px; height: 34px; border: 1.5px solid var(--c); border-radius: 50%; }
 .sa-ic svg { width: 9px; height: 9px; stroke: currentColor; stroke-width: 1.8; fill: none; margin-left: 1px; }
 .bfoot .pager { margin: 0; }
@@ -148,8 +147,8 @@ button { font: inherit; }
 .doc-side { height: 500px; }
 .sq-img { width: 100%; height: auto; }
 .sq3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 40px; }
-/* Nơi bán: khung nền màu, mỗi logo một thẻ. Thẻ giữa (WinMart+) lớn nhất, hai bên nhỏ hơn,
-   ngoài cùng nhỏ nhất. --b là màu của từng thương hiệu */
+/* Nơi bán: khung nền màu, mỗi logo một thẻ, cả 5 thẻ bằng nhau (rê chuột mới phóng to).
+   --b là màu của từng thương hiệu */
 .partners { position: relative; padding: 24px 24px 28px; border-radius: 24px; overflow: hidden;
   background: radial-gradient(60% 120% at 50% 62%, rgba(236, 50, 55, .13), transparent 70%), linear-gradient(115deg, #fff6df, #fff0f3 34%, #fffaf4 62%, #e9f6ff); }
 .pt-title { display: flex; justify-content: center; align-items: center; gap: 16px; margin: 0 0 18px; color: var(--c); font: 700 20px/28px var(--f); text-transform: uppercase; letter-spacing: .08em; text-align: center; }
@@ -157,14 +156,9 @@ button { font: inherit; }
 .pt-title::after { transform: scaleX(-1); }
 .pt-row { display: flex; align-items: center; gap: 16px; margin: 0; padding: 0; list-style: none; }
 .pt { flex: 1 1 0; min-width: 0; }
-.pt-coopmart, .pt-gs25 { flex-grow: 1.25; }
-.pt-winmart { flex-grow: 2; }
-.pt-card { position: relative; display: grid; place-items: center; height: 92px; border-radius: 18px; overflow: hidden; background: #fff; border-bottom: 4px solid var(--b); box-shadow: 0 14px 26px -18px var(--b), 0 2px 8px rgba(0, 0, 0, .05); }
-.pt-coopmart .pt-card, .pt-gs25 .pt-card { height: 116px; }
-.pt-winmart .pt-card { height: 154px; border: 3px solid var(--b); border-bottom-width: 7px; border-radius: 22px; }
+.pt-card { position: relative; display: grid; place-items: center; height: 116px; border-radius: 18px; overflow: hidden; background: #fff; border-bottom: 4px solid var(--b); box-shadow: 0 14px 26px -18px var(--b), 0 2px 8px rgba(0, 0, 0, .05); }
 .pt-card img { display: block; width: 68%; height: auto; }
-.pt-winmart img { width: 80%; }
-.pt-gs25 img, .pt-kingfood img { width: 74%; }
+.pt-winmart img, .pt-gs25 img, .pt-kingfood img { width: 74%; }
 .pt-emart { --b: #fdb71a; }
 .pt-coopmart { --b: #e5006e; }
 .pt-winmart { --b: #ec3237; }
@@ -200,13 +194,16 @@ button { font: inherit; }
 .shop-card:hover svg { transform: translateX(6px); }
 
 /* ---------- Chân trang ---------- */
-.foot { position: relative; padding: 50px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.foot { position: relative; padding: 50px 0 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto minmax(0, 1fr); }
 .foot > div { padding: 0 24px; text-align: center; font: 700 16px/25.6px var(--f); color: var(--c); }
 .foot .flogo { display: inline-block; margin-top: 20px; }
-.foot .flogo img { width: 271px; height: auto; }
+.foot .flogo img { width: min(271px, 100%); height: auto; }
 .foot p { max-width: 308px; margin: 0 auto; }
 .foot .addr p { max-width: none; margin: 0; }
-.foot .addr p span { display: block; white-space: nowrap; }
+.foot .addr p > span { display: block; white-space: nowrap; }
+.foot .addr p > span > span { display: inline; }
+/* Cột địa chỉ rộng vừa đủ để "TP. Hồ Chí Minh" nằm cùng dòng; cỡ chữ co theo bề ngang màn hình */
+@media (min-width: 768px) { .foot > div.addr { padding: 0 12px; font-size: clamp(10px, 1.15vw, 16px); line-height: 1.6; } }
 .foot p { text-wrap: balance; }
 .foot .pol { display: inline-block; margin-top: 20px; font: 700 16px/17px var(--f); color: var(--c); padding: 5px 0 6px; }
 /* Mạng xã hội 2×2 và mã QR nằm cạnh nhau; mã QR luôn bằng đúng khối 4 nút.
@@ -217,6 +214,16 @@ button { font: inherit; }
 .foot .fsoc svg { width: calc(var(--s) * .43); height: calc(var(--s) * .43); fill: currentColor; }
 .foot .fsoc .social-icon { font-size: calc(var(--s) * .667); }
 .foot .fsoc .social-icon-pinterest { font-size: calc(var(--s) * .533); }
+/* Màn hình rộng: 5 khối (logo, giới thiệu, địa chỉ, mạng xã hội, mã QR) cách đều nhau */
+@media (min-width: 1441px) {
+  .foot { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; padding-inline: 48px; }
+  .foot > div { padding: 0; }
+  .foot > div:nth-child(1) { flex: 0 1 271px; min-width: 0; }
+  .foot > div:nth-child(2) { flex: 0 1 308px; min-width: 0; }
+  .foot > div.addr { flex: none; padding: 0; }
+  .foot .fconn { display: contents; }
+  .foot .fsoc, .foot .qr { margin: 5px 0 13px; }
+}
 .foot .qr { flex: none; display: block; width: calc(var(--s) * 2 + 10px); height: calc(var(--s) * 2 + 10px); background: #fff center / contain no-repeat; }
 
 /* Nút lên đầu trang */
@@ -305,6 +312,7 @@ button { font: inherit; }
   .connect iframe { height: 360px; }
   .foot { padding: 40px 0 30px; }
   .foot > div { padding: 0 10px; }
+  .foot > div:nth-child(2) { font-size: 13px; line-height: 21px; }
   .foot .flogo img { width: 160px; height: auto; }
 }
 
@@ -339,23 +347,15 @@ button { font: inherit; }
   .doc-side { height: auto; max-width: 440px; margin-inline: auto; aspect-ratio: 760 / 1164 !important; }
   .home > .sq3 { grid-template-columns: minmax(0, 1fr); gap: 5px; padding: 10px 10px 15px; }
   .home > .sq3 .z-cell { height: 350px; }
-  /* Điện thoại: WinMart+ một hàng riêng ở trên, rồi hàng Co.opmart – GS25, rồi Emart – Kingfood */
+  /* Điện thoại: 3 thẻ hàng trên, 2 thẻ hàng dưới, mọi thẻ cùng cỡ */
   .partners { padding: 18px 12px 20px; border-radius: 18px; }
   .pt-title { gap: 10px; margin-bottom: 14px; font-size: 15px; line-height: 22px; letter-spacing: .04em; }
   .pt-title::before, .pt-title::after { flex-basis: 28px; }
   .pt-row { flex-wrap: wrap; gap: 12px; }
-  .pt { flex: 0 0 calc(50% - 6px); }
-  .pt-winmart { order: 1; flex-basis: 100%; }
-  .pt-coopmart { order: 2; }
-  .pt-gs25 { order: 3; }
-  .pt-emart { order: 4; }
-  .pt-kingfood { order: 5; }
-  .pt-card, .pt-coopmart .pt-card, .pt-gs25 .pt-card { height: 92px; }
-  .pt-emart .pt-card, .pt-kingfood .pt-card { height: 72px; }
-  .pt-winmart .pt-card { height: 120px; }
-  .pt-card img { width: 66%; }
-  .pt-winmart img { width: 78%; }
-  .pt-gs25 img { width: 72%; }
+  .pt { flex: 0 0 calc((100% - 24px) / 3); }
+  .pt:nth-child(n+4) { flex-basis: calc(50% - 6px); }
+  .pt-card { height: 84px; }
+  .pt-card img, .pt-winmart img, .pt-gs25 img, .pt-kingfood img { width: 72%; }
   .hide-m { display: none !important; }
   .pager { margin: 13px 0 0; }
   .connect > :first-child { grid-column: auto; }
@@ -393,10 +393,6 @@ button { font: inherit; }
   .page { padding-top: 24px; }
 }
 
-/* Cột chân trang hẹp: chữ nhỏ lại để địa chỉ không bị tràn, rớt dòng */
-@media (max-width: 1239px) and (min-width: 768px) {
-  .foot .addr { padding: 0 4px; font-size: 12px; line-height: 21px; }
-}
 @media (max-width: 1018px) {
   .connect .c-side { padding-top: 78px; }
   .shop-card { height: 360px; }
@@ -415,8 +411,8 @@ button { font: inherit; }
   /* Món ngon quê Việt: đoạn mô tả canh đều hai lề, mép phải thẳng với khối nội dung */
   .sec-mon-ngon-que-viet .desc { text-align: justify; text-wrap: pretty; }
   .foot > div.addr { font-size: 14px; }
+  /* Điện thoại hẹp: được ngắt dòng, nhưng "TP. Hồ Chí Minh" và phần số nhà luôn nguyên cụm */
+  .foot .addr p > span { white-space: normal; }
+  .foot .addr p > span > span { white-space: nowrap; }
 }
-/* Máy tính bảng: cột chân trang quá hẹp, cho phép địa chỉ xuống dòng để không tràn */
-@media (max-width: 1018px) and (min-width: 768px) {
-  .foot .addr p span { white-space: normal; }
-}
+

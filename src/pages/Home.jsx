@@ -55,7 +55,7 @@ export default function Home() {
         <Magnifier src={xanhLotusMilk} iw={648} ih={1080} w={324} h={550} label="Sữa hạt sen Mekong Xanh" className="side blk" />
         <div className="two">
           <BlockTitle>Bài viết mới nhất</BlockTitle>
-          <Posts posts={allPosts().slice(0, 4)} cols={2} per={4} pager={false} className="blk" more={allUrl("moi-nhat")} total={allPosts().length} />
+          <Posts posts={allPosts().slice(0, 4)} cols={2} per={4} pager={false} className="blk" more={allUrl("moi-nhat")} />
         </div>
       </div>
 

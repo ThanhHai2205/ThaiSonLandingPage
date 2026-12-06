@@ -7,7 +7,7 @@ import "../styles/shop-badge.css";
 /* Huy hiệu "Shop Lá Xanh" nổi ở góc phải dưới của 4 trang chính (xem App.jsx):
    vòng chữ xanh xoay chậm quanh logo, rê chuột vào hiện nhãn "Mua ngay" */
 export default function ShopBadge() {
-  /* Cuộn tới chân trang: đánh dấu để màn hình hẹp ẩn huy hiệu, khỏi che mã QR */
+  /* Cuộn tới chân trang: đánh dấu để ẩn huy hiệu, khỏi che mã QR */
   const [atFoot, setAtFoot] = useState(false);
   useEffect(() => {
     const foot = document.querySelector(".foot");

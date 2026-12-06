@@ -66,10 +66,10 @@ export function Header({ current }) {
   );
 }
 
-/* Địa chỉ xuống dòng đúng chỗ: "số nhà, phường" / "thành phố" */
-const addressLines = (address) => {
-  const i = address.lastIndexOf(", ");
-  return [address.slice(0, i), address.slice(i + 2)];
+/* Địa chỉ nằm trên một dòng; chỉ khi màn hình quá hẹp mới xuống dòng, và chỉ ngắt trước thành phố */
+const Address = ({ text }) => {
+  const i = text.lastIndexOf(", ");
+  return <span><span>{text.slice(0, i + 1)}</span> <span>{text.slice(i + 2)}</span></span>;
 };
 
 export function Footer() {
@@ -80,7 +80,10 @@ export function Footer() {
       <div><p>{TS.connect}</p></div>
       <div className="addr">
         <p>
-          {["VĂN PHÒNG KINH DOANH", ...addressLines(c.address), c.email, `Hotline: ${c.hotline}`].map((line) => <span key={line}>{line}</span>)}
+          <span>VĂN PHÒNG KINH DOANH</span>
+          <Address text={c.address} />
+          <span>{c.email}</span>
+          <span>Hotline: {c.hotline}</span>
         </p>
         <a className="pol" href={c.policy}>CHÍNH SÁCH BÁN HÀNG</a>
       </div>

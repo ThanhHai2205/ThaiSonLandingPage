@@ -112,14 +112,14 @@ export default function ArticlePage({ slug, page = false }) {
         </div>
         <aside className="art-side">
           <img className="side-badge" src={logoGroup} alt="Thái Sơn Group" width="341" height="341" />
-          <Posts key={slug} posts={others} cols={1} per={4} center className="side-list" more={allUrl(s.id)} total={list.length} />
+          <Posts key={slug} posts={others} cols={1} per={4} center className="side-list" more={allUrl(s.id)} />
         </aside>
       </div>
       {related.length > 0 && (
         <div className="related">
           <div className="rel-title">Bạn có thể thích</div>
           <div className="grid">{related.map((p) => <Post key={p.slug} p={p} center />)}</div>
-          <div className="bfoot"><SeeAll href={g.url} total={g.posts.length} /></div>
+          <div className="bfoot"><SeeAll href={g.url} /></div>
         </div>
       )}
     </>
