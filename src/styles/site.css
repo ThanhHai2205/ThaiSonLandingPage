@@ -145,6 +145,7 @@ button { font: inherit; }
 .img-link { display: block; }
 .img-link img { width: 100%; height: auto; object-fit: cover; }
 .side { width: 100%; }
+.doc-side { height: 500px; }
 .sq-img { width: 100%; height: auto; }
 .sq3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 40px; }
 /* Nơi bán: khung nền màu, mỗi logo một thẻ. Thẻ giữa (WinMart+) lớn nhất, hai bên nhỏ hơn,
@@ -334,6 +335,8 @@ button { font: inherit; }
   .grid .mod:last-child, .grid.multi .mod.last:last-child { padding-bottom: 1px; }
   .h-latest > .side { margin-top: 32px; height: 550px; aspect-ratio: auto !important; }
   .h-latest > .two { padding-top: 0; }
+  /* Ảnh chai dọc (trang Trải nghiệm): giữ đúng tỉ lệ gốc, khung cao cố định sẽ cắt mất nắp chai */
+  .doc-side { height: auto; max-width: 440px; margin-inline: auto; aspect-ratio: 760 / 1164 !important; }
   .home > .sq3 { grid-template-columns: minmax(0, 1fr); gap: 5px; padding: 10px 10px 15px; }
   .home > .sq3 .z-cell { height: 350px; }
   /* Điện thoại: WinMart+ một hàng riêng ở trên, rồi hàng Co.opmart – GS25, rồi Emart – Kingfood */
@@ -409,6 +412,8 @@ button { font: inherit; }
   }
   .cat .mod h3 { font-size: min(17px, calc((100vw - 40px) / 24.6)); }
   .art h1, .desc, .lead { text-wrap: balance; }
+  /* Món ngon quê Việt: đoạn mô tả canh đều hai lề, mép phải thẳng với khối nội dung */
+  .sec-mon-ngon-que-viet .desc { text-align: justify; text-wrap: pretty; }
   .foot > div.addr { font-size: 14px; }
 }
 /* Máy tính bảng: cột chân trang quá hẹp, cho phép địa chỉ xuống dòng để không tràn */

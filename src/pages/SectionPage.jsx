@@ -157,7 +157,7 @@ function TraiNghiem() {
           <iframe src="https://www.youtube.com/embed/Pv2ftquzcp0?playlist=Pv2ftquzcp0&loop=1&rel=0" title="Thái Sơn Foods" referrerPolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen />
         </div>
         <S32 />
-        <Group sid={id} i={0} sideLeft side={<Magnifier src={docTaoDo} iw={760} ih={1164} w={324} h={500} label="Nước giải khát Táo đỏ hạt chia Thái Sơn" className="side blk" style={{ height: 500 }} />} />
+        <Group sid={id} i={0} sideLeft side={<Magnifier src={docTaoDo} iw={760} ih={1164} w={324} h={500} label="Nước giải khát Táo đỏ hạt chia Thái Sơn" className="side blk doc-side" />} />
         <p className="lead">{s.lead}</p>
         <S32 />
         <Partners />
@@ -174,7 +174,7 @@ function TraiNghiem() {
         <Slider slides={[{ img: UPLOADS + "2021/02/TRAI-NGHIEM-LANG-NGHE-4-1.webp", title: "Làng nghề", size: "contain" }]} {...BANNER} className="boxed" />
         <S32 />
         <Group sid={id} i={2} title={false} desc="none" sideLeft side={<MilkScene name="gaoLut" className="side blk" />} />
-        <Group sid={id} i={3} desc="none" side={<Magnifier src={docNhaDam} iw={760} ih={1165} w={324} h={500} label="Nước giải khát Nha đam mủ trôm Thái Sơn" className="side blk" style={{ height: 500 }} />} />
+        <Group sid={id} i={3} desc="none" side={<Magnifier src={docNhaDam} iw={760} ih={1165} w={324} h={500} label="Nước giải khát Nha đam mủ trôm Thái Sơn" className="side blk doc-side" />} />
       </W>
     </>
   );
@@ -186,5 +186,5 @@ export default function SectionPage({ id }) {
   const s = section(id);
   useTitle(s?.name);
   const P = SECTIONS[id];
-  return P ? <div className="sec">{<P />}</div> : null;
+  return P ? <div className={`sec sec-${id}`}>{<P />}</div> : null;
 }

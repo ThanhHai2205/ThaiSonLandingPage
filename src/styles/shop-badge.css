@@ -26,7 +26,8 @@
 
 /* Màn hình không còn lề trống đủ rộng: thu nhỏ để bớt che nội dung */
 @media (max-width: 1399px) {
-  .sbadge { --size: 112px; }
+  .sbadge { --size: 112px; transition: opacity .3s, visibility .3s; }
+  .sbadge.at-foot { opacity: 0; visibility: hidden; }
 }
 @media (max-width: 767px) {
   .sbadge { --size: 94px; right: 8px; bottom: 52px; }
