@@ -1,4 +1,6 @@
+import { Fragment } from "react";
 import { BlockTitle, Desc, Pic, Posts, S32, Slider, UPLOADS, W, groupPosts, section, useTitle } from "../components/ui.jsx";
+import { SLOTS } from "../lib/live.js";
 import MilkScene from "../components/MilkScene.jsx";
 import Magnifier from "../components/Magnifier.jsx";
 import slideCoHoa from "../assets/images/loi-song/slide-co-hoa.webp";
@@ -30,6 +32,25 @@ const NhaDam = () => <W><Pic src={bannerNhaDam} {...BANNER} className="bleed res
 const Logo = ({ src, alt }) => <div className="side blk"><img className="sq-img" src={src} alt={alt} loading="lazy" decoding="async" /></div>;
 
 const G = (sid, i) => section(sid).groups[i];
+
+/* Danh mục do admin thêm sau (ngoài các vị trí đã thiết kế sẵn) hiện thành khối cuối trang chuyên mục */
+function ExtraGroups({ sid }) {
+  const extra = section(sid).groups.slice(SLOTS[sid] ?? 0);
+  if (!extra.length) return null;
+  return (
+    <W>
+      {extra.map((g) => (
+        <Fragment key={g.slug}>
+          <S32 />
+          <BlockTitle solo href={g.url}>{g.name}</BlockTitle>
+          {g.desc && <><Desc>{g.desc}</Desc><S32 /></>}
+          <Posts posts={groupPosts(g)} cols={3} per={3} className="blk" more={g.url} />
+        </Fragment>
+      ))}
+      <S32 />
+    </W>
+  );
+}
 
 /* Một danh mục con: tiêu đề + lời dẫn + (ảnh | lưới 2 cột + nút "Xem tất cả" tới trang danh mục con) */
 function Group({ sid, i, side, sideLeft, pager = true, desc = "before", title = true }) {
@@ -114,6 +135,7 @@ function LoiSong() {
       </W>
       <W><Pic src={bannerThaiSonGroup} {...BANNER} className="bleed" label="Thái Sơn Group – Uống một bữa ăn ngon lành" /></W>
       <S32 />
+      <ExtraGroups sid={id} />
     </>
   );
 }
@@ -141,6 +163,7 @@ function MonNgon() {
       <W>
         <Slider slides={[{ img: UPLOADS + "revslider/loisongslider2/anh-loi-song.webp", title: "Lối sống" }]} {...BANNER} className="boxed" />
       </W>
+      <ExtraGroups sid={id} />
     </>
   );
 }
@@ -176,6 +199,7 @@ function TraiNghiem() {
         <Group sid={id} i={2} title={false} desc="none" sideLeft side={<MilkScene name="gaoLut" className="side blk" />} />
         <Group sid={id} i={3} desc="none" side={<Magnifier src={docNhaDam} iw={760} ih={1165} w={324} h={500} label="Nước giải khát Nha đam mủ trôm Thái Sơn" className="side blk doc-side" />} />
       </W>
+      <ExtraGroups sid={id} />
     </>
   );
 }

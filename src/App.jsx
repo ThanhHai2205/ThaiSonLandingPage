@@ -7,18 +7,26 @@ import GroupPage from "./pages/GroupPage.jsx";
 import { findPost } from "./content/site.js";
 import { useRoute } from "./lib/router.js";
 import { loadChunk } from "./lib/chunk.js";
+import { useContentVersion } from "./lib/live.js";
 import { useReveal } from "./lib/reveal.js";
 
 /* Trang bài viết tải riêng khi cần (kèm nội dung bài) */
 const Article = lazy(loadChunk(() => import("./pages/ArticlePage.jsx")));
+/* Trang quản trị tải riêng (kèm thư viện Supabase), khách không phải tải */
+const Admin = lazy(loadChunk(() => import("./pages/admin/AdminPage.jsx")));
 
 export default function App() {
   const route = useRoute();
+  useContentVersion(); // nội dung từ Supabase vừa cập nhật thì vẽ lại
   useReveal();
 
   useLayoutEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
   }, [route.name, route.slug, route.section, route.group]);
+
+  if (route.name === "admin") {
+    return <Suspense fallback={<div className="loading" />}><Admin route={route} /></Suspense>;
+  }
 
   const current =
     route.name === "article" ? findPost(route.slug)?.section.id :

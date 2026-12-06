@@ -1,6 +1,7 @@
 import { Fragment, useEffect, useState } from "react";
-import { findPost } from "../content/site.js";
+import TS, { findPost } from "../content/site.js";
 import { reloadOnce } from "../lib/chunk.js";
+import { fetchArticle, imgUrl } from "../lib/live.js";
 import { Post, Posts, SeeAll, allUrl, link, sectionPosts } from "../components/ui.jsx";
 import logoGroup from "../assets/images/brand/logo-thai-son-group.webp";
 
@@ -20,7 +21,7 @@ function Rich({ segs = [] }) {
 }
 
 const Cap = ({ c }) => (c?.length ? <figcaption><Rich segs={c} /></figcaption> : null);
-const Im = ({ im }) => <img src={im.src} alt={im.alt || ""} width={im.w} height={im.h} loading="lazy" decoding="async" />;
+const Im = ({ im }) => <img src={imgUrl(im.src)} alt={im.alt || ""} width={im.w} height={im.h} loading="lazy" decoding="async" />;
 
 function Block({ b, figures = [] }) {
   switch (b.type) {
@@ -50,11 +51,16 @@ export default function ArticlePage({ slug, page = false }) {
     let alive = true;
     setA(null);
     setMissing(false);
+    /* Bài viết lấy từ Supabase; trang tĩnh (Chính sách) và chế độ dự phòng lấy từ file JSON */
+    if (TS.source === "db" && !page) {
+      fetchArticle(slug).then((r) => alive && (r ? setA(r) : setMissing(true))).catch(() => alive && setMissing(true));
+      return () => { alive = false; };
+    }
     const load = loaders[`../content/articles/${slug}.json`];
     if (!load) { setMissing(true); return; }
     load().catch(reloadOnce).then((m) => alive && setA(m.default || m)).catch(() => alive && setMissing(true));
     return () => { alive = false; };
-  }, [slug]);
+  }, [slug, page]);
 
   const title = ctx?.post.title || a?.title;
   useEffect(() => { if (title) document.title = `${title} | Thái Sơn Foods`; }, [title]);

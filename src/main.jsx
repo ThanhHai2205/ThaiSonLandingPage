@@ -2,6 +2,7 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import App from "./App.jsx";
 import { reloadOnce } from "./lib/chunk.js";
+import { initContent } from "./lib/live.js";
 import "./styles/site.css";
 import "./styles/motion.css";
 
@@ -11,8 +12,11 @@ window.addEventListener("vite:preloadError", (e) => {
   reloadOnce(e.payload).catch(() => {});
 });
 
-createRoot(document.getElementById("root")).render(
-  <StrictMode>
-    <App />
-  </StrictMode>
-);
+/* Nạp nội dung từ Supabase (nếu có) rồi mới vẽ trang; lỗi thì dùng dữ liệu tĩnh */
+initContent().finally(() => {
+  createRoot(document.getElementById("root")).render(
+    <StrictMode>
+      <App />
+    </StrictMode>
+  );
+});

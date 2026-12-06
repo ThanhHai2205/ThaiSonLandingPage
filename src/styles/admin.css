@@ -1,0 +1,92 @@
+/* Trang quản trị (pages/admin). Tách khỏi giao diện trang khách: không có đầu / chân trang */
+.adm { --b: #d9d9d9; display: flow-root; min-height: 100vh; background: #f6f4f2; color: #222; font: 14px/1.5 var(--f); }
+.adm * { box-sizing: border-box; }
+.adm h1 { font-size: 22px; margin: 0; }
+.adm h2 { font-size: 17px; margin: 0; }
+.adm a { color: var(--c); }
+.adm small { display: block; margin-top: 3px; color: #777; font-size: 12px; font-weight: 400; }
+.adm code { background: #eee; padding: 1px 5px; border-radius: 3px; }
+
+.adm-top { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; padding: 10px 24px; background: var(--c); color: #fff; }
+.adm-top nav { display: flex; gap: 6px; flex: 1; }
+.adm-top nav a { color: #fff; text-decoration: none; padding: 6px 12px; border-radius: 4px; }
+.adm-top nav a.on, .adm-top nav a:hover { background: rgba(255, 255, 255, .22); }
+.adm-user { font-size: 13px; opacity: .9; }
+.adm-top .adm-btn { background: transparent; color: #fff; border-color: rgba(255, 255, 255, .6); }
+
+.adm-main { max-width: 1040px; margin: 0 auto; padding: 24px 20px 90px; }
+.adm-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+.adm-card { background: #fff; border: 1px solid var(--b); border-radius: 8px; padding: 16px 18px; margin-bottom: 18px; }
+.adm-card > .adm-bar { margin-bottom: 8px; }
+.adm-note { margin: 0 0 14px; padding: 9px 12px; background: #fff7e6; border: 1px solid #f1dcae; border-radius: 6px; font-size: 13px; }
+.adm-err { margin: 8px 0; padding: 9px 12px; background: #fdecea; border: 1px solid #f3b9b3; border-radius: 6px; color: #a11; }
+.adm-empty { padding: 18px; text-align: center; color: #777; }
+.adm-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+/* Nút */
+.adm-btn { display: inline-block; padding: 7px 13px; border: 1px solid var(--b); border-radius: 5px; background: #fff; color: #222; font: inherit; text-decoration: none; cursor: pointer; }
+.adm-btn:hover:not(:disabled) { border-color: var(--c); color: var(--c); }
+.adm-btn:disabled { opacity: .45; cursor: not-allowed; }
+.adm .adm-btn.pri { background: var(--c); border-color: var(--c); color: #fff; }
+.adm .adm-btn.pri:hover:not(:disabled) { background: #8a2e00; color: #fff; }
+.adm .adm-btn.del { color: #b3261e; }
+.adm .adm-btn.del:hover:not(:disabled) { border-color: #b3261e; color: #b3261e; background: #fdecea; }
+
+/* Form */
+.adm input:not([type="checkbox"]):not([type="file"]), .adm select, .adm textarea { width: 100%; padding: 8px 10px; border: 1px solid var(--b); border-radius: 5px; background: #fff; font: inherit; }
+.adm input:focus, .adm select:focus, .adm textarea:focus { outline: 2px solid rgba(165, 56, 0, .35); border-color: var(--c); }
+.adm textarea { resize: vertical; }
+.adm-form { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; }
+.adm-form label, .adm-cover { display: block; font-weight: 600; }
+.adm-form label > input, .adm-form label > select, .adm-form label > textarea { margin-top: 5px; font-weight: 400; }
+.adm-form .wide { grid-column: 1 / -1; }
+.adm-form.inline { margin: 8px 0 12px; padding: 12px; background: #faf8f6; border: 1px dashed var(--b); border-radius: 6px; }
+.adm-cover .adm-row { margin-top: 6px; font-weight: 400; }
+.adm-cover img.cover { height: 90px; border-radius: 4px; border: 1px solid var(--b); }
+.adm-cover img.thumb { height: 60px; border-radius: 4px; border: 1px solid var(--b); }
+.adm-check { display: flex; align-items: center; gap: 6px; font-weight: 400; margin-bottom: 6px; }
+
+/* Danh sách bài */
+.adm-filters { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+.adm-scroll { overflow-x: auto; background: #fff; border: 1px solid var(--b); border-radius: 8px; }
+.adm-table { width: 100%; border-collapse: collapse; }
+.adm-table th, .adm-table td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #eee; vertical-align: middle; }
+.adm-table th { background: #faf8f6; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: #666; }
+.adm-table tr:last-child td { border-bottom: 0; }
+.adm-table td:first-child { min-width: 240px; }
+.adm-act { display: flex; gap: 6px; justify-content: flex-end; white-space: nowrap; }
+.adm-tag { padding: 2px 9px; border-radius: 10px; font-size: 12px; background: #eee; }
+.adm-tag.published { background: #e3f4e0; color: #256b1c; }
+.adm-tag.draft { background: #fff1d6; color: #8a5a00; }
+.adm-pager { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 14px; }
+
+/* Danh mục */
+.adm-list { list-style: none; margin: 0; padding: 0; }
+.adm-list > li { border-top: 1px solid #eee; padding: 9px 0; }
+.adm-li { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.adm-li small { display: inline; margin-left: 6px; }
+
+/* Soạn bài */
+.adm-h2 { margin: 24px 0 8px; font-size: 17px; }
+.adm-block { background: #fff; border: 1px solid var(--b); border-radius: 8px; padding: 12px 14px; margin-bottom: 12px; display: grid; gap: 8px; }
+.adm-bh { display: flex; align-items: center; justify-content: space-between; }
+.adm-preview { padding: 8px 10px; background: #faf8f6; border-left: 3px solid var(--c); border-radius: 3px; font-size: 14px; line-height: 1.6; color: #444; }
+.adm-img { max-width: 320px; max-height: 220px; border-radius: 4px; border: 1px solid var(--b); }
+.adm .grow { flex: 1; min-width: 160px; }
+.adm-add { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 6px 0 20px; }
+.adm-save { position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 24px; background: #fff; border-top: 1px solid var(--b); box-shadow: 0 -4px 14px rgba(0, 0, 0, .07); }
+.adm-save .adm-err { margin: 0; flex: 1 1 100%; }
+.adm-busy { color: #666; }
+.adm-save .del { margin-left: auto; }
+
+/* Đăng nhập */
+.adm-login { display: grid; gap: 14px; width: min(380px, calc(100% - 32px)); margin: 12vh auto 0; padding: 26px 24px; background: #fff; border: 1px solid var(--b); border-radius: 10px; box-shadow: 0 8px 28px rgba(0, 0, 0, .08); }
+.adm-login label { display: grid; gap: 5px; font-weight: 600; }
+.adm-login .adm-err { margin: 0; }
+
+@media (max-width: 700px) {
+  .adm-form { grid-template-columns: 1fr; }
+  .adm-filters { grid-template-columns: 1fr; }
+  .adm-top { padding: 10px 14px; gap: 10px; }
+  .adm-main { padding: 18px 12px 120px; }
+}
