@@ -1,7 +1,7 @@
 {
  "slug": "am-no-nhung-hat-ngoc-troi",
  "title": "ẤM NO NHỮNG HẠT NGỌC TRỜI",
- "cover": "uploads/2019/06/Sua-Bap-Thai-Son-Am-No-Nhung-Hat-Ngoc-Troi-03.webp",
+ "cover": "/uploads/2019/06/Sua-Bap-Thai-Son-Am-No-Nhung-Hat-Ngoc-Troi-03.webp",
  "date": null,
  "blocks": [
   {
@@ -38,7 +38,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2019/06/Sua-Bap-Thai-Son-Hat-ngoc-troi-02-1-1024x576.webp",
+   "src": "/uploads/2019/06/Sua-Bap-Thai-Son-Hat-ngoc-troi-02-1-1024x576.webp",
    "alt": "ẤM NO NHỮNG HẠT NGỌC TRỜI - 02",
    "w": 1024,
    "h": 576,
@@ -62,7 +62,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2019/06/Sua-Bap-Thai-Son-Hat-ngoc-troi-03-1-1024x683.webp",
+   "src": "/uploads/2019/06/Sua-Bap-Thai-Son-Hat-ngoc-troi-03-1-1024x683.webp",
    "alt": "Sữa-Bắp-Thái-Sơn-Hạt-ngọc-trời-03",
    "w": 1024,
    "h": 683,
@@ -109,48 +109,48 @@
   "categories": [
    {
     "title": "Lối sống",
-    "url": "#/chuyen-muc/loi-song/xu-huong"
+    "url": "/chuyen-muc/loi-song/xu-huong"
    }
   ],
   "previous": {
    "title": "ĐẬM ĐÀ VỊ MẮM QUÊ HƯƠNG",
-   "url": "#/bai/nho-huong-mam-nhi-da-long-bang-khuang"
+   "url": "/bai/nho-huong-mam-nhi-da-long-bang-khuang"
   },
   "next": {
    "title": "NIỀM VUI NGÀY MÙA",
-   "url": "#/bai/niem-vui-ngay-mua"
+   "url": "/bai/niem-vui-ngay-mua"
   },
   "side": [
    {
     "slug": "huong-que-vuong-van-niu-chan-ai",
-    "img": "uploads/2026/07/Bia-web-1600x800-1-696x348.webp"
+    "img": "/uploads/2026/07/Bia-web-1600x800-1-696x348.webp"
    },
    {
     "slug": "ngon-mai-mon-qua-que",
-    "img": "uploads/2026/07/ngon-mai-mon-qua-que-324x160.webp"
+    "img": "/uploads/2026/07/ngon-mai-mon-qua-que-324x160.webp"
    },
    {
     "slug": "ngot-lam-tinh-que",
-    "img": "uploads/2026/04/ANH-BAI-VIET-696x344.webp"
+    "img": "/uploads/2026/04/ANH-BAI-VIET-696x344.webp"
    },
    {
     "slug": "cung-co-hoa-thay-mau-ao-moi",
-    "img": "uploads/2026/02/anh-2-2-696x344.webp"
+    "img": "/uploads/2026/02/anh-2-2-696x344.webp"
    }
   ],
   "figures": [],
   "recommended": [
    {
     "slug": "soi-nho-soi-thuong",
-    "img": "uploads/2018/03/Sua-Bap-Nep-Thai-Son-Soi-Nho-Soi-Thuong-02-1-324x160.webp"
+    "img": "/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Soi-Nho-Soi-Thuong-02-1-324x160.webp"
    },
    {
     "slug": "rong-choi-tren-dat-bac",
-    "img": "uploads/2019/06/Sua-Bap-Thai-Son-Rong-Choi-Tren-Dat-Bac-01-324x160.webp"
+    "img": "/uploads/2019/06/Sua-Bap-Thai-Son-Rong-Choi-Tren-Dat-Bac-01-324x160.webp"
    },
    {
     "slug": "ngot-bui-nhu-tinh-me",
-    "img": "uploads/2018/03/Nha-Dam-Thai-Son-Ngot-Bui-Nhu-Tinh-Me-01-2-324x160.webp"
+    "img": "/uploads/2018/03/Nha-Dam-Thai-Son-Ngot-Bui-Nhu-Tinh-Me-01-2-324x160.webp"
    }
   ]
  }

@@ -1,7 +1,7 @@
 {
  "slug": "hat-muoi-huyen-thoai",
  "title": "HẠT MUỐI HUYỀN THOẠI",
- "cover": "uploads/2018/03/Sua-bap-thai-son-hat-muoi-huyen-thoai-2.webp",
+ "cover": "/uploads/2018/03/Sua-bap-thai-son-hat-muoi-huyen-thoai-2.webp",
  "date": null,
  "blocks": [
   {
@@ -22,7 +22,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2018/03/Nha-Dam-Mu-Trom-Thai-Son-Hat-Muoi-Huyen-Thoai-02-1.webp",
+   "src": "/uploads/2018/03/Nha-Dam-Mu-Trom-Thai-Son-Hat-Muoi-Huyen-Thoai-02-1.webp",
    "alt": "Nha-Đam-Mủ-Trôm-Thái-Sơn-Hạt-Muối-Huyền-Thoại-02",
    "w": 1333,
    "h": 1000,
@@ -77,48 +77,48 @@
   "categories": [
    {
     "title": "Món ngon quê Việt",
-    "url": "#/chuyen-muc/mon-ngon-que-viet"
+    "url": "/chuyen-muc/mon-ngon-que-viet"
    }
   ],
   "previous": {
    "title": "BÁNH MÌ SÀI GÒN",
-   "url": "#/bai/banh-mi-sai-gon"
+   "url": "/bai/banh-mi-sai-gon"
   },
   "next": {
    "title": "NGỌT BÙI NHƯ TÌNH MẸ",
-   "url": "#/bai/ngot-bui-nhu-tinh-me"
+   "url": "/bai/ngot-bui-nhu-tinh-me"
   },
   "side": [
    {
     "slug": "lieu-ai-do-co-cam-long",
-    "img": "uploads/2022/05/bunchahanoi-2-696x344.webp"
+    "img": "/uploads/2022/05/bunchahanoi-2-696x344.webp"
    },
    {
     "slug": "bun-cha-ca-quy-nhon",
-    "img": "uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
+    "img": "/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
    },
    {
     "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
-    "img": "uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
+    "img": "/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
    },
    {
     "slug": "doc-dao-dac-san-vung-tay-nguyen",
-    "img": "uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.webp"
+    "img": "/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.webp"
    }
   ],
   "figures": [],
   "recommended": [
    {
     "slug": "huong-xua-ngay-cu",
-    "img": "uploads/2019/01/Sua-Bap-Nep-Thai-Son-Huong-Xua-Ngay-Cu-01-324x160.webp"
+    "img": "/uploads/2019/01/Sua-Bap-Nep-Thai-Son-Huong-Xua-Ngay-Cu-01-324x160.webp"
    },
    {
     "slug": "dac-san-ben-dong-sa-giang",
-    "img": "uploads/2019/07/Mon-Ngon-Que-Viet-Dac-San-Ben-Dong-Sa-Giang-01-1-324x160.webp"
+    "img": "/uploads/2019/07/Mon-Ngon-Que-Viet-Dac-San-Ben-Dong-Sa-Giang-01-1-324x160.webp"
    },
    {
     "slug": "vi-dang-thanh-tao",
-    "img": "uploads/2018/07/Nha-Dam-Mu-Trom-Thai-Son-Vi-Dang-Thanh-Tao_02-1-324x160.webp"
+    "img": "/uploads/2018/07/Nha-Dam-Mu-Trom-Thai-Son-Vi-Dang-Thanh-Tao_02-1-324x160.webp"
    }
   ]
  }

@@ -1,6 +1,7 @@
 import { Fragment, useEffect, useState } from "react";
 import TS, { findPost } from "../content/site.js";
 import { reloadOnce } from "../lib/chunk.js";
+import { navigate } from "../lib/router.js";
 import { fetchArticle, imgUrl } from "../lib/live.js";
 import { Post, Posts, SeeAll, allUrl, link, sectionPosts } from "../components/ui.jsx";
 import logoGroup from "../assets/images/brand/logo-thai-son-group.webp";
@@ -64,7 +65,7 @@ export default function ArticlePage({ slug, page = false }) {
 
   const title = ctx?.post.title || a?.title;
   useEffect(() => { if (title) document.title = `${title} | Thái Sơn Foods`; }, [title]);
-  useEffect(() => { if (missing) window.location.hash = "#/"; }, [missing]);
+  useEffect(() => { if (missing) navigate("/", { replace: true }); }, [missing]);
 
   if (missing) return null;
   if (!a) return <div className="loading" />;
@@ -94,7 +95,7 @@ export default function ArticlePage({ slug, page = false }) {
     const p = findPost(item.slug)?.post;
     return p && { ...p, thumbnail: item.img };
   }).filter(Boolean) : sectionPosts(s).filter((p) => p.slug !== slug && !others.slice(0, 4).some(item => item.slug === p.slug)).slice(0, 3);
-  const cover = a.cover || post.img;
+  const cover = imgUrl(a.cover) || post.img;
 
   return (
     <>

@@ -3,8 +3,8 @@ import TS from "../content/site.js";
 
 export { UPLOADS } from "../content/site.js";
 export const ext = { target: "_blank", rel: "noopener noreferrer" };
-/* Trang nội bộ (#/...) mở tại chỗ, liên kết ngoài mở tab mới */
-export const link = (url) => (url && !url.startsWith("#") ? { href: url, ...ext } : { href: url || undefined });
+/* Trang nội bộ (/bai/..., /chuyen-muc/...) mở tại chỗ, liên kết ngoài mở tab mới */
+export const link = (url) => (url && !(url.startsWith("/") && !url.startsWith("//")) ? { href: url, ...ext } : { href: url || undefined });
 
 /* ---------- Biểu tượng ---------- */
 export const SOCIAL = ["facebook", "instagram", "pinterest", "youtube"];
@@ -130,7 +130,7 @@ export function useTitle(name) {
 
 /* Đường dẫn trang "Xem tất cả": theo mục, hoặc "moi-nhat" = mọi bài */
 export const ALL = "tat-ca";
-export const allUrl = (sid) => `#/chuyen-muc/${sid}/${ALL}`;
+export const allUrl = (sid) => `/chuyen-muc/${sid}/${ALL}`;
 
 /* true khi màn hình khớp media query (vd. điện thoại), tự cập nhật khi xoay / đổi cỡ */
 export function useMedia(query) {

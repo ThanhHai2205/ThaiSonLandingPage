@@ -1,7 +1,7 @@
 {
  "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
  "title": "RỰC RỠ SẮC MÀU LÀNG CỔ",
- "cover": "uploads/2023/01/cover-lua.webp",
+ "cover": "/uploads/2023/01/cover-lua.webp",
  "date": null,
  "blocks": [
   {
@@ -14,7 +14,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2023/01/trang-phia-trong-lua-1.webp",
+   "src": "/uploads/2023/01/trang-phia-trong-lua-1.webp",
    "alt": "Caption hình: Trải Nghiệm – Rực Rỡ Sắc Màu Làng Cổ 02",
    "w": 1000,
    "h": 1000,
@@ -38,7 +38,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2023/01/to-lua-colorful.webp",
+   "src": "/uploads/2023/01/to-lua-colorful.webp",
    "alt": "Caption hình: Trải Nghiệm – Rực Rỡ Sắc Màu Làng Cổ 03",
    "w": 1000,
    "h": 1000,
@@ -77,48 +77,48 @@
   "categories": [
    {
     "title": "Trải Nghiệm",
-    "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+    "url": "/chuyen-muc/trai-nghiem/ven-duong"
    }
   ],
   "previous": {
    "title": "PHỐ NÚI CÙNG NHỮNG MÙA HOA",
-   "url": "#/bai/pho-nui-cung-nhung-mua-hoa"
+   "url": "/bai/pho-nui-cung-nhung-mua-hoa"
   },
   "next": null,
   "side": [
    {
     "slug": "pho-nui-cung-nhung-mua-hoa",
-    "img": "uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.webp"
+    "img": "/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.webp"
    },
    {
     "slug": "trong-nang-mien-cao-mua-vang-da-den",
-    "img": "uploads/2020/09/Sua-Bap-Thai-Son-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.webp"
+    "img": "/uploads/2020/09/Sua-Bap-Thai-Son-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.webp"
    },
    {
     "slug": "tham-xu-hoa-vang-voi-co-xanh",
-    "img": "uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.webp"
+    "img": "/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.webp"
    },
    {
     "slug": "ve-mien-nang-gio-than-thuong",
-    "img": "uploads/2020/03/Nha-Dam-Thai-Son-Ve-Mien-Nang-Gio-Than-Thuong-01-696x344.webp"
+    "img": "/uploads/2020/03/Nha-Dam-Thai-Son-Ve-Mien-Nang-Gio-Than-Thuong-01-696x344.webp"
    }
   ],
   "figures": [
-   "uploads/2023/01/trang-phia-trong-lua-1.webp",
-   "uploads/2023/01/to-lua-colorful.webp"
+   "/uploads/2023/01/trang-phia-trong-lua-1.webp",
+   "/uploads/2023/01/to-lua-colorful.webp"
   ],
   "recommended": [
    {
     "slug": "hat-muoi-huyen-thoai",
-    "img": "uploads/2018/03/Sua-bap-thai-son-hat-muoi-huyen-thoai-2-324x160.webp"
+    "img": "/uploads/2018/03/Sua-bap-thai-son-hat-muoi-huyen-thoai-2-324x160.webp"
    },
    {
     "slug": "lieu-ai-do-co-cam-long",
-    "img": "uploads/2022/05/bunchahanoi-2-324x160.webp"
+    "img": "/uploads/2022/05/bunchahanoi-2-324x160.webp"
    },
    {
     "slug": "rong-choi-tren-dat-bac",
-    "img": "uploads/2019/06/Sua-Bap-Thai-Son-Rong-Choi-Tren-Dat-Bac-01-324x160.webp"
+    "img": "/uploads/2019/06/Sua-Bap-Thai-Son-Rong-Choi-Tren-Dat-Bac-01-324x160.webp"
    }
   ]
  }

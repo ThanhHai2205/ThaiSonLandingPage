@@ -25,7 +25,7 @@ npm run img -- <ảnh hoặc thư mục> [thư mục đích] [--width=1920] [--c
   Supabase local (`supabase start`) tự áp dụng; trên cloud thì dán vào SQL Editor.
 - `node scripts/seed-supabase.mjs`: chuyển 3 chuyên mục, 10 danh mục, 84 bài từ file vào database
   (hỏi email / mật khẩu admin lúc chạy, không lưu). Chạy lại không bị trùng.
-- Trang quản trị: `#/admin` (đăng nhập bằng tài khoản tạo trong Supabase Auth; tắt đăng ký công khai).
+- Trang quản trị: `/admin` (đăng nhập bằng tài khoản tạo trong Supabase Auth; tắt đăng ký công khai).
   Thêm, sửa, xoá bài viết và danh mục, tải ảnh (tự đổi WebP, thu nhỏ).
 - Trang khách đọc dữ liệu từ Supabase (có bộ nhớ đệm); chưa cấu hình, database trống hoặc lỗi mạng thì dùng dữ liệu tĩnh
   trong `src/content`. Danh mục thêm sau hiện ở khối cuối trang chuyên mục.
@@ -39,7 +39,7 @@ public/
   uploads/YYYY/MM/*.webp  ảnh bài viết, ảnh thu nhỏ, banner (giữ cấu trúc thư mục của WordPress cũ)
 src/
   main.jsx, App.jsx      khởi động và định tuyến trang
-  lib/                   router.js (định tuyến #/...), chunk.js (tự tải lại khi có bản mới), supabase.js (kết nối backend)
+  lib/                   router.js (định tuyến theo địa chỉ thật: /bai/..., /chuyen-muc/...), chunk.js (tự tải lại khi có bản mới), supabase.js (kết nối backend)
   content/
     site.js              chuyên mục, danh mục con, danh sách bài, liên hệ, mạng xã hội
     post-dates.js        ngày đăng từng bài

@@ -1,7 +1,7 @@
 {
  "slug": "niem-vui-ngay-mua",
  "title": "NIỀM VUI NGÀY MÙA",
- "cover": "uploads/2019/07/Sua-Bap-Thai-Son-Mon-Ngon-Que-Viet-03.webp",
+ "cover": "/uploads/2019/07/Sua-Bap-Thai-Son-Mon-Ngon-Que-Viet-03.webp",
  "date": null,
  "blocks": [
   {
@@ -38,7 +38,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2019/07/Sua-Bap-Thai-Son-Niem-Vui-Ngay-Mua-03-1024x595.webp",
+   "src": "/uploads/2019/07/Sua-Bap-Thai-Son-Niem-Vui-Ngay-Mua-03-1024x595.webp",
    "alt": "Bắp Chắc Đều Một Màu Vàng Óng Mùa Thu Hoạch",
    "w": 1024,
    "h": 595,
@@ -78,7 +78,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2019/07/Sua-Bap-Thai-Son-Niem-Vui-Ngay-Mua-02.webp",
+   "src": "/uploads/2019/07/Sua-Bap-Thai-Son-Niem-Vui-Ngay-Mua-02.webp",
    "alt": "Sữa Bắp Nếp Thái Sơn Một Sản Phẩm Giàu Dinh Dưỡng Từ Bắp Tươi Vừa Thu Hoạch",
    "w": 800,
    "h": 800,
@@ -97,51 +97,51 @@
   "categories": [
    {
     "title": "Lối sống",
-    "url": "#/chuyen-muc/loi-song/xu-huong"
+    "url": "/chuyen-muc/loi-song/xu-huong"
    }
   ],
   "previous": {
    "title": "ẤM NO NHỮNG HẠT NGỌC TRỜI",
-   "url": "#/bai/am-no-nhung-hat-ngoc-troi"
+   "url": "/bai/am-no-nhung-hat-ngoc-troi"
   },
   "next": {
    "title": "XANH LŨY TRE LÀNG",
-   "url": "#/bai/xanh-luy-tre-lang"
+   "url": "/bai/xanh-luy-tre-lang"
   },
   "side": [
    {
     "slug": "huong-que-vuong-van-niu-chan-ai",
-    "img": "uploads/2026/07/Bia-web-1600x800-1-696x348.webp"
+    "img": "/uploads/2026/07/Bia-web-1600x800-1-696x348.webp"
    },
    {
     "slug": "ngon-mai-mon-qua-que",
-    "img": "uploads/2026/07/ngon-mai-mon-qua-que-324x160.webp"
+    "img": "/uploads/2026/07/ngon-mai-mon-qua-que-324x160.webp"
    },
    {
     "slug": "ngot-lam-tinh-que",
-    "img": "uploads/2026/04/ANH-BAI-VIET-696x344.webp"
+    "img": "/uploads/2026/04/ANH-BAI-VIET-696x344.webp"
    },
    {
     "slug": "cung-co-hoa-thay-mau-ao-moi",
-    "img": "uploads/2026/02/anh-2-2-696x344.webp"
+    "img": "/uploads/2026/02/anh-2-2-696x344.webp"
    }
   ],
   "figures": [
-   "uploads/2019/07/Sua-Bap-Thai-Son-Niem-Vui-Ngay-Mua-03-1024x595.webp",
-   "uploads/2019/07/Sua-Bap-Thai-Son-Niem-Vui-Ngay-Mua-02.webp"
+   "/uploads/2019/07/Sua-Bap-Thai-Son-Niem-Vui-Ngay-Mua-03-1024x595.webp",
+   "/uploads/2019/07/Sua-Bap-Thai-Son-Niem-Vui-Ngay-Mua-02.webp"
   ],
   "recommended": [
    {
     "slug": "lam-nen-tieng-vong-nghin-xua",
-    "img": "uploads/2018/09/Nha-Dam-Mu-Trom-Thai-Son-Lam-Nen-Tieng-Vong-Ngan-Xua-01-324x160.webp"
+    "img": "/uploads/2018/09/Nha-Dam-Mu-Trom-Thai-Son-Lam-Nen-Tieng-Vong-Ngan-Xua-01-324x160.webp"
    },
    {
     "slug": "mam-com-mien-son-cuoc",
-    "img": "uploads/2018/12/Sua-Bap-Thai-Son-Mam-Com-Mien-Son-Cuoc-01-1-324x160.webp"
+    "img": "/uploads/2018/12/Sua-Bap-Thai-Son-Mam-Com-Mien-Son-Cuoc-01-1-324x160.webp"
    },
    {
     "slug": "chu-du-dinh-chieu-lau-thi",
-    "img": "uploads/2019/06/Sua-Bap-Thai-Son-Ha-Giang-Chu-Du-Tren-Dinh-Chieu-Lau-Thi_04-324x160.webp"
+    "img": "/uploads/2019/06/Sua-Bap-Thai-Son-Ha-Giang-Chu-Du-Tren-Dinh-Chieu-Lau-Thi_04-324x160.webp"
    }
   ]
  }

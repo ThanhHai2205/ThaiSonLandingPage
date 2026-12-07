@@ -1,7 +1,7 @@
 {
  "slug": "nem-qua-bien-khoi",
  "title": "NẾM QUÀ BIỂN KHƠI",
- "cover": "uploads/2018/03/Nha-Dam-Mu-Trom-Thai-Son-Nem-Qua-Bien-Khoi-01.webp",
+ "cover": "/uploads/2018/03/Nha-Dam-Mu-Trom-Thai-Son-Nem-Qua-Bien-Khoi-01.webp",
  "date": null,
  "blocks": [
   {
@@ -14,7 +14,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2018/03/Nha-Dam-Mu-Trom-Thai-Son-Nem-Qua-Bien-Khoi-02.webp",
+   "src": "/uploads/2018/03/Nha-Dam-Mu-Trom-Thai-Son-Nem-Qua-Bien-Khoi-02.webp",
    "alt": "",
    "w": 1600,
    "h": 1000,
@@ -46,7 +46,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2018/03/Sua-Bap-Thai-Son-Nem-Qua-Bien-Khoi-03-1.webp",
+   "src": "/uploads/2018/03/Sua-Bap-Thai-Son-Nem-Qua-Bien-Khoi-03-1.webp",
    "alt": "Sữa Bắp Thái Sơn_Nếm Quà Biển Khơi_03",
    "w": 1600,
    "h": 1077,
@@ -93,45 +93,45 @@
   "categories": [
    {
     "title": "Lối sống",
-    "url": "#/chuyen-muc/loi-song/xu-huong"
+    "url": "/chuyen-muc/loi-song/xu-huong"
    }
   ],
   "previous": null,
   "next": {
    "title": "NHỚ LẮM SẤU ƠI",
-   "url": "#/bai/nho-lam-sau-oi"
+   "url": "/bai/nho-lam-sau-oi"
   },
   "side": [
    {
     "slug": "huong-que-vuong-van-niu-chan-ai",
-    "img": "uploads/2026/07/Bia-web-1600x800-1-696x348.webp"
+    "img": "/uploads/2026/07/Bia-web-1600x800-1-696x348.webp"
    },
    {
     "slug": "ngon-mai-mon-qua-que",
-    "img": "uploads/2026/07/ngon-mai-mon-qua-que-324x160.webp"
+    "img": "/uploads/2026/07/ngon-mai-mon-qua-que-324x160.webp"
    },
    {
     "slug": "ngot-lam-tinh-que",
-    "img": "uploads/2026/04/ANH-BAI-VIET-696x344.webp"
+    "img": "/uploads/2026/04/ANH-BAI-VIET-696x344.webp"
    },
    {
     "slug": "cung-co-hoa-thay-mau-ao-moi",
-    "img": "uploads/2026/02/anh-2-2-696x344.webp"
+    "img": "/uploads/2026/02/anh-2-2-696x344.webp"
    }
   ],
   "figures": [],
   "recommended": [
    {
     "slug": "am-thuc-xu-hue",
-    "img": "uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1-324x160.webp"
+    "img": "/uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1-324x160.webp"
    },
    {
     "slug": "mon-ngon-giua-chon-ha-thanh",
-    "img": "uploads/2019/05/Mon-Ngon-Giua-Chon-Ha-Thanh-Mon-Ngon-Que-Viet-001-324x160.webp"
+    "img": "/uploads/2019/05/Mon-Ngon-Giua-Chon-Ha-Thanh-Mon-Ngon-Que-Viet-001-324x160.webp"
    },
    {
     "slug": "noi-khoi-len-con-gio-tinh-thuong",
-    "img": "uploads/2019/12/Nha-Dam-Thai-Son-Noi-Khoi-Len-Ngon-Gio-Tinh-Thuong-01-324x160.webp"
+    "img": "/uploads/2019/12/Nha-Dam-Thai-Son-Noi-Khoi-Len-Ngon-Gio-Tinh-Thuong-01-324x160.webp"
    }
   ]
  }

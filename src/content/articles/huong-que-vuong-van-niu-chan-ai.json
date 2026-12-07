@@ -1,7 +1,7 @@
 {
  "slug": "huong-que-vuong-van-niu-chan-ai",
  "title": "HƯƠNG QUÊ VƯƠNG VẤN NÍU CHÂN AI",
- "cover": "uploads/2026/07/Bia-web-1600x800-1.webp",
+ "cover": "/uploads/2026/07/Bia-web-1600x800-1.webp",
  "date": null,
  "blocks": [
   {
@@ -22,7 +22,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2026/07/Bia-web-1600x800-3-1024x512.webp",
+   "src": "/uploads/2026/07/Bia-web-1600x800-3-1024x512.webp",
    "alt": "",
    "w": 1024,
    "h": 512,
@@ -38,7 +38,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2026/07/Bia-web-1600x800-2-1024x512.webp",
+   "src": "/uploads/2026/07/Bia-web-1600x800-2-1024x512.webp",
    "alt": "",
    "w": 1024,
    "h": 512,
@@ -57,47 +57,47 @@
   "categories": [
    {
     "title": "Lối sống",
-    "url": "#/chuyen-muc/loi-song/xu-huong"
+    "url": "/chuyen-muc/loi-song/xu-huong"
    }
   ],
   "previous": {
    "title": "NGON MÃI MÓN QUÀ QUÊ",
-   "url": "#/bai/ngon-mai-mon-qua-que"
+   "url": "/bai/ngon-mai-mon-qua-que"
   },
   "next": null,
   "side": [
    {
     "slug": "ngon-mai-mon-qua-que",
-    "img": "uploads/2026/07/ngon-mai-mon-qua-que-324x160.webp"
+    "img": "/uploads/2026/07/ngon-mai-mon-qua-que-324x160.webp"
    },
    {
     "slug": "ngot-lam-tinh-que",
-    "img": "uploads/2026/04/ANH-BAI-VIET-696x344.webp"
+    "img": "/uploads/2026/04/ANH-BAI-VIET-696x344.webp"
    },
    {
     "slug": "cung-co-hoa-thay-mau-ao-moi",
-    "img": "uploads/2026/02/anh-2-2-696x344.webp"
+    "img": "/uploads/2026/02/anh-2-2-696x344.webp"
    },
    {
     "slug": "ngot-ngao-nhu-long-me-thien-nhien",
-    "img": "uploads/2026/01/08-696x344.webp"
+    "img": "/uploads/2026/01/08-696x344.webp"
    }
   ],
   "figures": [
-   "uploads/2026/07/Bia-web-1600x800-2-1024x512.webp"
+   "/uploads/2026/07/Bia-web-1600x800-2-1024x512.webp"
   ],
   "recommended": [
    {
     "slug": "huong-xua-ngay-cu",
-    "img": "uploads/2019/01/Sua-Bap-Nep-Thai-Son-Huong-Xua-Ngay-Cu-01-324x160.webp"
+    "img": "/uploads/2019/01/Sua-Bap-Nep-Thai-Son-Huong-Xua-Ngay-Cu-01-324x160.webp"
    },
    {
     "slug": "doi-dep-tuoi-duoi-nang-thu-vang",
-    "img": "uploads/2018/10/Nha-Dam-Thai-Son-Doi-Dep-Tuoi-Duoi-Nang-Thu-Vang_01-324x160.webp"
+    "img": "/uploads/2018/10/Nha-Dam-Thai-Son-Doi-Dep-Tuoi-Duoi-Nang-Thu-Vang_01-324x160.webp"
    },
    {
     "slug": "ngot-bui-nhu-tinh-me",
-    "img": "uploads/2018/03/Nha-Dam-Thai-Son-Ngot-Bui-Nhu-Tinh-Me-01-2-324x160.webp"
+    "img": "/uploads/2018/03/Nha-Dam-Thai-Son-Ngot-Bui-Nhu-Tinh-Me-01-2-324x160.webp"
    }
   ]
  }

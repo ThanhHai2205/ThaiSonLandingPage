@@ -1,7 +1,7 @@
 {
  "slug": "huong-thanh-cho-ngay-them-mat",
  "title": "HƯƠNG THANH CHO NGÀY THÊM MÁT",
- "cover": "uploads/2018/06/Sua-Bap-Nep-Thai-Son_Huong-Thanh-Cho-Ngay-Them-Mat_01-4.webp",
+ "cover": "/uploads/2018/06/Sua-Bap-Nep-Thai-Son_Huong-Thanh-Cho-Ngay-Them-Mat_01-4.webp",
  "date": null,
  "blocks": [
   {
@@ -22,7 +22,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2018/06/Nha-Dam-Thai-Son_Huong-Thanh-Cho-Ngay-Them-Mat_02-1.webp",
+   "src": "/uploads/2018/06/Nha-Dam-Thai-Son_Huong-Thanh-Cho-Ngay-Them-Mat_02-1.webp",
    "alt": "",
    "w": 1600,
    "h": 1964,
@@ -46,7 +46,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2018/06/Nha-Dam-Mu-Trom-Thai-Son_-Huong-Thanh-Cho-Ngay-Them-Mat_03-2-scaled-1.webp",
+   "src": "/uploads/2018/06/Nha-Dam-Mu-Trom-Thai-Son_-Huong-Thanh-Cho-Ngay-Them-Mat_03-2-scaled-1.webp",
    "alt": "",
    "w": 2560,
    "h": 1707,
@@ -93,48 +93,48 @@
   "categories": [
    {
     "title": "Món ngon quê Việt",
-    "url": "#/chuyen-muc/mon-ngon-que-viet"
+    "url": "/chuyen-muc/mon-ngon-que-viet"
    }
   ],
   "previous": {
    "title": "THƯƠNG NHỚ MIỀN TÂY",
-   "url": "#/bai/thuong-nho-mien-tay"
+   "url": "/bai/thuong-nho-mien-tay"
   },
   "next": {
    "title": "VỊ ĐẮNG THANH TAO",
-   "url": "#/bai/vi-dang-thanh-tao"
+   "url": "/bai/vi-dang-thanh-tao"
   },
   "side": [
    {
     "slug": "lieu-ai-do-co-cam-long",
-    "img": "uploads/2022/05/bunchahanoi-2-696x344.webp"
+    "img": "/uploads/2022/05/bunchahanoi-2-696x344.webp"
    },
    {
     "slug": "bun-cha-ca-quy-nhon",
-    "img": "uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
+    "img": "/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
    },
    {
     "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
-    "img": "uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
+    "img": "/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
    },
    {
     "slug": "doc-dao-dac-san-vung-tay-nguyen",
-    "img": "uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.webp"
+    "img": "/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.webp"
    }
   ],
   "figures": [],
   "recommended": [
    {
     "slug": "bong-co-ngu-sac-don-xuan-sang",
-    "img": "uploads/2019/02/Sua-Bap-Thai-Son-Bong-Co-Ngu-Sac-Don-Xuan-Sang-01-1-324x160.webp"
+    "img": "/uploads/2019/02/Sua-Bap-Thai-Son-Bong-Co-Ngu-Sac-Don-Xuan-Sang-01-1-324x160.webp"
    },
    {
     "slug": "vi-chua-thanh-mat-cho-ngay-vui",
-    "img": "uploads/2018/12/Sua-Bap-Nep-Thai-Son-Vi-Chua-Thanh-Mat-Cho-Ngay-Vui-02-324x160.webp"
+    "img": "/uploads/2018/12/Sua-Bap-Nep-Thai-Son-Vi-Chua-Thanh-Mat-Cho-Ngay-Vui-02-324x160.webp"
    },
    {
     "slug": "am-thuc-xu-hue",
-    "img": "uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1-324x160.webp"
+    "img": "/uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1-324x160.webp"
    }
   ]
  }

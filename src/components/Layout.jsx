@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import TS from "../content/site.js";
+import { useRoute } from "../lib/router.js";
 import { Icon, Socials, UPLOADS, ext } from "./ui.jsx";
 import logo from "../assets/images/brand/logo-thai-son-xanh.webp";
 import menuLoiSong from "../assets/images/menu/loi-song.webp";
@@ -28,11 +29,8 @@ const Close = () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14
 
 export function Header({ current }) {
   const [open, setOpen] = useState(false);
-  useEffect(() => {
-    const close = () => setOpen(false);
-    window.addEventListener("hashchange", close);
-    return () => window.removeEventListener("hashchange", close);
-  }, []);
+  const route = useRoute();
+  useEffect(() => { setOpen(false); }, [route]); // đổi trang thì đóng menu
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
   }, [open]);
@@ -41,7 +39,7 @@ export function Header({ current }) {
     <header>
       <div className="top"><Socials className="w" /></div>
       <div className="logo">
-        <a href="#/" aria-label="Thái Sơn Foods"><img src={logo} alt="Thái Sơn Foods" width="271" height="81" /></a>
+        <a href="/" aria-label="Thái Sơn Foods"><img src={logo} alt="Thái Sơn Foods" width="271" height="81" /></a>
       </div>
       <nav className="nav" aria-label="Menu chính">
         {MENU.map((m) => <a key={m.id} className={current === m.id ? "on" : undefined} {...menuLink(m)}><MenuImg m={m} /></a>)}
@@ -49,7 +47,7 @@ export function Header({ current }) {
 
       <div className="mhead">
         <button type="button" aria-label="Mở menu" onClick={() => setOpen(true)}><Burger /></button>
-        <a href="#/" aria-label="Thái Sơn Foods"><img src={logo} alt="Thái Sơn Foods" /></a>
+        <a href="/" aria-label="Thái Sơn Foods"><img src={logo} alt="Thái Sơn Foods" /></a>
       </div>
       <div className={`mmenu${open ? " open" : ""}`} aria-hidden={!open}>
         <div className="mmenu-in">
@@ -76,7 +74,7 @@ export function Footer() {
   const c = TS.contact;
   return (
     <footer className="foot">
-      <div><a className="flogo" href="#/" aria-label="Thái Sơn Foods"><img src={logo} alt="Thái Sơn Foods" /></a></div>
+      <div><a className="flogo" href="/" aria-label="Thái Sơn Foods"><img src={logo} alt="Thái Sơn Foods" /></a></div>
       <div><p>{TS.connect}</p></div>
       <div className="addr">
         <p>

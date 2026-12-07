@@ -1,7 +1,7 @@
 {
  "slug": "am-thuc-xu-hue",
  "title": "ẨM THỰC XỨ HUẾ",
- "cover": "uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1.webp",
+ "cover": "/uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1.webp",
  "date": null,
  "blocks": [
   {
@@ -22,7 +22,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2020/10/Nha-Dam-Thai-Son-Am-Thuc-Xu-Hue-02.webp",
+   "src": "/uploads/2020/10/Nha-Dam-Thai-Son-Am-Thuc-Xu-Hue-02.webp",
    "alt": "",
    "w": 1024,
    "h": 683,
@@ -38,7 +38,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2021/12/Nha-Dam-Thai-Son-Am-Thuc-Xu-Hue-03-1024x768.webp",
+   "src": "/uploads/2021/12/Nha-Dam-Thai-Son-Am-Thuc-Xu-Hue-03-1024x768.webp",
    "alt": "",
    "w": 1024,
    "h": 768,
@@ -85,51 +85,51 @@
   "categories": [
    {
     "title": "MIỀN TRUNG",
-    "url": "#/chuyen-muc/mon-ngon-que-viet/mien-trung"
+    "url": "/chuyen-muc/mon-ngon-que-viet/mien-trung"
    }
   ],
   "previous": {
    "title": "MÓN NGON XỨ QUẢNG",
-   "url": "#/bai/mon-ngon-xu-quang"
+   "url": "/bai/mon-ngon-xu-quang"
   },
   "next": {
    "title": "HƯƠNG TẾT MIỀN THƯƠNG",
-   "url": "#/bai/huong-tet-mien-thuong"
+   "url": "/bai/huong-tet-mien-thuong"
   },
   "side": [
    {
     "slug": "bun-cha-ca-quy-nhon",
-    "img": "uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
+    "img": "/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
    },
    {
     "slug": "huong-tet-mien-thuong",
-    "img": "uploads/2020/01/Mon-Ngon-Que-Viet-Huong-Tet-Mien-Thuong-01-696x344.webp"
+    "img": "/uploads/2020/01/Mon-Ngon-Que-Viet-Huong-Tet-Mien-Thuong-01-696x344.webp"
    },
    {
     "slug": "mon-ngon-xu-quang",
-    "img": "uploads/2019/02/Mon-Ngon-Que-Viet-Mon-Ngon-Xu-Quang-01-696x344.webp"
+    "img": "/uploads/2019/02/Mon-Ngon-Que-Viet-Mon-Ngon-Xu-Quang-01-696x344.webp"
    },
    {
     "slug": "soi-nho-soi-thuong",
-    "img": "uploads/2018/03/Sua-Bap-Nep-Thai-Son-Soi-Nho-Soi-Thuong-02-1-696x344.webp"
+    "img": "/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Soi-Nho-Soi-Thuong-02-1-696x344.webp"
    }
   ],
   "figures": [
-   "uploads/2020/10/Nha-Dam-Thai-Son-Am-Thuc-Xu-Hue-02.webp",
-   "uploads/2021/12/Nha-Dam-Thai-Son-Am-Thuc-Xu-Hue-03-1024x768.webp"
+   "/uploads/2020/10/Nha-Dam-Thai-Son-Am-Thuc-Xu-Hue-02.webp",
+   "/uploads/2021/12/Nha-Dam-Thai-Son-Am-Thuc-Xu-Hue-03-1024x768.webp"
   ],
   "recommended": [
    {
     "slug": "doi-dua-trong-van-hoa-am-thuc-viet",
-    "img": "uploads/2019/04/Sua-Bap-Thai-Son-Doi-Dua-Trong-Van-Hoa-Am-Thuc-Viet-01-2-1-324x160.webp"
+    "img": "/uploads/2019/04/Sua-Bap-Thai-Son-Doi-Dua-Trong-Van-Hoa-Am-Thuc-Viet-01-2-1-324x160.webp"
    },
    {
     "slug": "soi-bun-ngon-tham-tinh-que-viet",
-    "img": "uploads/2019/04/Sua-Bap-Thai-Son-Soi-Bun-Ngon-Tham-Tinh-Que-Viet-01-324x160.webp"
+    "img": "/uploads/2019/04/Sua-Bap-Thai-Son-Soi-Bun-Ngon-Tham-Tinh-Que-Viet-01-324x160.webp"
    },
    {
     "slug": "ru-nhau-di-cau-tom",
-    "img": "uploads/2018/06/1-XH-Ru-Nhau-Di-Cau-Tom-1-A-324x160.webp"
+    "img": "/uploads/2018/06/1-XH-Ru-Nhau-Di-Cau-Tom-1-A-324x160.webp"
    }
   ]
  }

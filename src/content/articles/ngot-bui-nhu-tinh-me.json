@@ -1,7 +1,7 @@
 {
  "slug": "ngot-bui-nhu-tinh-me",
  "title": "NGỌT BÙI NHƯ TÌNH MẸ",
- "cover": "uploads/2018/03/Nha-Dam-Thai-Son-Ngot-Bui-Nhu-Tinh-Me-01-2.webp",
+ "cover": "/uploads/2018/03/Nha-Dam-Thai-Son-Ngot-Bui-Nhu-Tinh-Me-01-2.webp",
  "date": null,
  "blocks": [
   {
@@ -22,7 +22,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2018/03/Sua-Bap-Nep-Thai-Son-Ngot-Bui-Nhu-Tinh-Me-01-1.webp",
+   "src": "/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Ngot-Bui-Nhu-Tinh-Me-01-1.webp",
    "alt": "",
    "w": 1778,
    "h": 1000,
@@ -69,48 +69,48 @@
   "categories": [
    {
     "title": "Món ngon quê Việt",
-    "url": "#/chuyen-muc/mon-ngon-que-viet"
+    "url": "/chuyen-muc/mon-ngon-que-viet"
    }
   ],
   "previous": {
    "title": "HẠT MUỐI HUYỀN THOẠI",
-   "url": "#/bai/hat-muoi-huyen-thoai"
+   "url": "/bai/hat-muoi-huyen-thoai"
   },
   "next": {
    "title": "SỢI NHỚ SỢI THƯƠNG",
-   "url": "#/bai/soi-nho-soi-thuong"
+   "url": "/bai/soi-nho-soi-thuong"
   },
   "side": [
    {
     "slug": "lieu-ai-do-co-cam-long",
-    "img": "uploads/2022/05/bunchahanoi-2-696x344.webp"
+    "img": "/uploads/2022/05/bunchahanoi-2-696x344.webp"
    },
    {
     "slug": "bun-cha-ca-quy-nhon",
-    "img": "uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
+    "img": "/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
    },
    {
     "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
-    "img": "uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
+    "img": "/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
    },
    {
     "slug": "doc-dao-dac-san-vung-tay-nguyen",
-    "img": "uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.webp"
+    "img": "/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.webp"
    }
   ],
   "figures": [],
   "recommended": [
    {
     "slug": "xanh-luy-tre-lang",
-    "img": "uploads/2019/10/Nha-Dam-Mu-Trom-Thai-Son-Xanh-Luy-Tre-Lang-02-324x160.webp"
+    "img": "/uploads/2019/10/Nha-Dam-Mu-Trom-Thai-Son-Xanh-Luy-Tre-Lang-02-324x160.webp"
    },
    {
     "slug": "noi-dat-no-thanh-hoa",
-    "img": "uploads/2019/08/Sua-Bap-Nep-Thai-Son-Noi-Dat-No-Thanh-Hoa-01-1-324x160.webp"
+    "img": "/uploads/2019/08/Sua-Bap-Nep-Thai-Son-Noi-Dat-No-Thanh-Hoa-01-1-324x160.webp"
    },
    {
     "slug": "tu-vung-chiem-trung-ngay-xua",
-    "img": "uploads/2018/03/Sua-Bap-Thai-Son_Tu-Vung-Chiem-Trung-Ngay-Xua_01-324x160.webp"
+    "img": "/uploads/2018/03/Sua-Bap-Thai-Son_Tu-Vung-Chiem-Trung-Ngay-Xua_01-324x160.webp"
    }
   ]
  }

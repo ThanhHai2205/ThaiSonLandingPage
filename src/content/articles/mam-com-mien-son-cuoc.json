@@ -1,7 +1,7 @@
 {
  "slug": "mam-com-mien-son-cuoc",
  "title": "MÂM CƠM MIỀN SƠN CƯỚC",
- "cover": "uploads/2018/12/Sua-Bap-Thai-Son-Mam-Com-Mien-Son-Cuoc-01-1.webp",
+ "cover": "/uploads/2018/12/Sua-Bap-Thai-Son-Mam-Com-Mien-Son-Cuoc-01-1.webp",
  "date": null,
  "blocks": [
   {
@@ -14,7 +14,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2018/12/Mon-Ngon-Que-Viet_Mam-Com-Mien-Son-Cuoc_-02.webp",
+   "src": "/uploads/2018/12/Mon-Ngon-Que-Viet_Mam-Com-Mien-Son-Cuoc_-02.webp",
    "alt": "Món Ngon Quê Việt_ Mâm Cơm Miền Sơn Cước_ 02",
    "w": 2161,
    "h": 1320,
@@ -38,7 +38,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2018/12/Mon-Ngon-Que-Viet-Mam-Com-Mien-Son-Cuoc-03.webp",
+   "src": "/uploads/2018/12/Mon-Ngon-Que-Viet-Mam-Com-Mien-Son-Cuoc-03.webp",
    "alt": "Món Ngon Quê Việt_ Mâm Cơm Miền Sơn Cước_ 03",
    "w": 2405,
    "h": 1772,
@@ -77,48 +77,48 @@
   "categories": [
    {
     "title": "Lối sống",
-    "url": "#/chuyen-muc/loi-song/xu-huong"
+    "url": "/chuyen-muc/loi-song/xu-huong"
    }
   ],
   "previous": {
    "title": "THƯƠNG SỢI MUỐNG XANH",
-   "url": "#/bai/thuong-soi-muong-xanh"
+   "url": "/bai/thuong-soi-muong-xanh"
   },
   "next": {
    "title": "RA ĐI MUÔN NẺO ĐÓN XUÂN VỀ",
-   "url": "#/bai/ra-di-muon-neo-don-xuan-ve"
+   "url": "/bai/ra-di-muon-neo-don-xuan-ve"
   },
   "side": [
    {
     "slug": "huong-que-vuong-van-niu-chan-ai",
-    "img": "uploads/2026/07/Bia-web-1600x800-1-696x348.webp"
+    "img": "/uploads/2026/07/Bia-web-1600x800-1-696x348.webp"
    },
    {
     "slug": "ngon-mai-mon-qua-que",
-    "img": "uploads/2026/07/ngon-mai-mon-qua-que-324x160.webp"
+    "img": "/uploads/2026/07/ngon-mai-mon-qua-que-324x160.webp"
    },
    {
     "slug": "ngot-lam-tinh-que",
-    "img": "uploads/2026/04/ANH-BAI-VIET-696x344.webp"
+    "img": "/uploads/2026/04/ANH-BAI-VIET-696x344.webp"
    },
    {
     "slug": "cung-co-hoa-thay-mau-ao-moi",
-    "img": "uploads/2026/02/anh-2-2-696x344.webp"
+    "img": "/uploads/2026/02/anh-2-2-696x344.webp"
    }
   ],
   "figures": [],
   "recommended": [
    {
     "slug": "huong-sac-que-nha",
-    "img": "uploads/2018/06/Bia-web-1600x800-6-324x160.webp"
+    "img": "/uploads/2018/06/Bia-web-1600x800-6-324x160.webp"
    },
    {
     "slug": "xuan-ve-mien-son-cuoc",
-    "img": "uploads/2020/01/Sua-Bap-Nep-Thai-Son-Xuan-Ve-Tren-Mien-Son-Cuoc-01-324x160.webp"
+    "img": "/uploads/2020/01/Sua-Bap-Nep-Thai-Son-Xuan-Ve-Tren-Mien-Son-Cuoc-01-324x160.webp"
    },
    {
     "slug": "mot-lang-nghe-dep-nhu-co-tich",
-    "img": "uploads/2018/03/Sua-Bap-Nep-Thai-Son-Mot-Lang-Nghe-Dep-Nhu-Co-Tich-002-324x160.webp"
+    "img": "/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Mot-Lang-Nghe-Dep-Nhu-Co-Tich-002-324x160.webp"
    }
   ]
  }

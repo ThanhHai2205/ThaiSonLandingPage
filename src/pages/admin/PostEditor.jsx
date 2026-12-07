@@ -1,5 +1,6 @@
 import { Fragment, useEffect, useRef, useState } from "react";
 import { supabase } from "../../lib/supabase.js";
+import { navigate } from "../../lib/router.js";
 import { imgUrl, refreshContent } from "../../lib/live.js";
 import { slugify } from "../../content/site.js";
 import { fromMarkup, toMarkup } from "./markup.js";
@@ -86,7 +87,7 @@ export default function PostEditor({ id }) {
     })();
   }, [id, isNew]);
 
-  if (err && !f) return <p className="adm-err" role="alert">{err} <a href="#/admin/bai-viet">Về danh sách</a></p>;
+  if (err && !f) return <p className="adm-err" role="alert">{err} <a href="/admin/bai-viet">Về danh sách</a></p>;
   if (!f || !cats) return <div className="loading" />;
 
   const set = (k, v) => setF((x) => ({ ...x, [k]: v, ...(k === "title" && slugAuto ? { slug: slugify(v) } : {}) }));
@@ -135,11 +136,11 @@ export default function PostEditor({ id }) {
     removeImages(trash.current.filter((p) => !used.has(p)));
     uploaded.current = [];
     refreshContent();
-    window.location.hash = thenView && published ? `#/bai/${f.slug}` : "#/admin/bai-viet";
+    navigate(thenView && published ? `/bai/${f.slug}` : "/admin/bai-viet");
     void data;
   });
 
-  const cancel = () => { removeImages(uploaded.current); window.location.hash = "#/admin/bai-viet"; };
+  const cancel = () => { removeImages(uploaded.current); navigate("/admin/bai-viet"); };
 
   const remove = () => guard("Đang xoá…", async () => {
     if (!window.confirm(`Xoá bài "${f.title}"? Không thể khôi phục.`)) return;
@@ -148,7 +149,7 @@ export default function PostEditor({ id }) {
     if (error) throw error;
     removeImages(imgs);
     refreshContent();
-    window.location.hash = "#/admin/bai-viet";
+    navigate("/admin/bai-viet");
   });
 
   const roots = cats.filter((c) => !c.parent_id);
@@ -156,7 +157,7 @@ export default function PostEditor({ id }) {
     <div className="adm-editor">
       <div className="adm-bar">
         <h1>{isNew ? "Thêm bài viết" : "Sửa bài viết"}</h1>
-        <a href="#/admin/bai-viet" onClick={(e) => { e.preventDefault(); cancel(); }}>← Về danh sách</a>
+        <a href="/admin/bai-viet" onClick={(e) => { e.preventDefault(); cancel(); }}>← Về danh sách</a>
       </div>
 
       <section className="adm-card adm-form">

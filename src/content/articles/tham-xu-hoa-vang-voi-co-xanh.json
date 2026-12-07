@@ -1,7 +1,7 @@
 {
  "slug": "tham-xu-hoa-vang-voi-co-xanh",
  "title": "THĂM XỨ HOA VÀNG VỚI CỎ XANH",
- "cover": "uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01.webp",
+ "cover": "/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01.webp",
  "date": null,
  "blocks": [
   {
@@ -30,7 +30,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2021/01/Sua-Bap-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-02-1-1024x593.webp",
+   "src": "/uploads/2021/01/Sua-Bap-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-02-1-1024x593.webp",
    "alt": "Nha-dam-mu-trom-thai-son-THĂM XỨ HOA VÀNG VỚI CỎ XANH 01",
    "w": 1024,
    "h": 593,
@@ -54,7 +54,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2021/01/Mon-Ngon-Que-Viet-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-03-1024x789.webp",
+   "src": "/uploads/2021/01/Mon-Ngon-Que-Viet-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-03-1024x789.webp",
    "alt": "Nha-dam-mu-trom-thai-son-THĂM XỨ HOA VÀNG VỚI CỎ XANH 02",
    "w": 1024,
    "h": 789,
@@ -101,51 +101,51 @@
   "categories": [
    {
     "title": "Trải Nghiệm",
-    "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+    "url": "/chuyen-muc/trai-nghiem/ven-duong"
    }
   ],
   "previous": {
    "title": "VỀ MIỀN NẮNG GIÓ THÂN THƯƠNG",
-   "url": "#/bai/ve-mien-nang-gio-than-thuong"
+   "url": "/bai/ve-mien-nang-gio-than-thuong"
   },
   "next": {
    "title": "TRONG NẮNG MIỀN CAO, MÙA VÀNG ĐÃ ĐẾN!",
-   "url": "#/bai/trong-nang-mien-cao-mua-vang-da-den"
+   "url": "/bai/trong-nang-mien-cao-mua-vang-da-den"
   },
   "side": [
    {
     "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
-    "img": "uploads/2023/01/cover-lua-696x348.webp"
+    "img": "/uploads/2023/01/cover-lua-696x348.webp"
    },
    {
     "slug": "pho-nui-cung-nhung-mua-hoa",
-    "img": "uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.webp"
+    "img": "/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.webp"
    },
    {
     "slug": "trong-nang-mien-cao-mua-vang-da-den",
-    "img": "uploads/2020/09/Sua-Bap-Thai-Son-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.webp"
+    "img": "/uploads/2020/09/Sua-Bap-Thai-Son-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.webp"
    },
    {
     "slug": "ve-mien-nang-gio-than-thuong",
-    "img": "uploads/2020/03/Nha-Dam-Thai-Son-Ve-Mien-Nang-Gio-Than-Thuong-01-696x344.webp"
+    "img": "/uploads/2020/03/Nha-Dam-Thai-Son-Ve-Mien-Nang-Gio-Than-Thuong-01-696x344.webp"
    }
   ],
   "figures": [
-   "uploads/2021/01/Sua-Bap-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-02-1-1024x593.webp",
-   "uploads/2021/01/Mon-Ngon-Que-Viet-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-03-1024x789.webp"
+   "/uploads/2021/01/Sua-Bap-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-02-1-1024x593.webp",
+   "/uploads/2021/01/Mon-Ngon-Que-Viet-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-03-1024x789.webp"
   ],
   "recommended": [
    {
     "slug": "ra-di-muon-neo-don-xuan-ve",
-    "img": "uploads/2019/01/Sua-Bap-Thai-Son-Ra-Di-Muon-Neo-Don-Xuan-Ve-02-324x160.webp"
+    "img": "/uploads/2019/01/Sua-Bap-Thai-Son-Ra-Di-Muon-Neo-Don-Xuan-Ve-02-324x160.webp"
    },
    {
     "slug": "ngon-mai-mon-qua-que",
-    "img": "uploads/2026/07/ngon-mai-mon-qua-que-324x160.webp"
+    "img": "/uploads/2026/07/ngon-mai-mon-qua-que-324x160.webp"
    },
    {
     "slug": "ru-nhau-di-cau-tom",
-    "img": "uploads/2018/06/1-XH-Ru-Nhau-Di-Cau-Tom-1-A-324x160.webp"
+    "img": "/uploads/2018/06/1-XH-Ru-Nhau-Di-Cau-Tom-1-A-324x160.webp"
    }
   ]
  }

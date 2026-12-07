@@ -84,7 +84,7 @@ export default function CatSide({ sid, slug, tree = true }) {
   return (
     <aside className="cat-side">
       <div className="cs-brand">
-        <a className="cs-logo" href="#/chuyen-muc/mon-ngon-que-viet"><img src={logoMonNgon} alt="Món ngon quê Việt" width="640" height="640" /></a>
+        <a className="cs-logo" href="/chuyen-muc/mon-ngon-que-viet"><img src={logoMonNgon} alt="Món ngon quê Việt" width="640" height="640" /></a>
         <a className="cs-slogan" href={TS.shop} {...ext}><img src={slogan} alt="Uống một bữa ăn ngon lành" width="640" height="609" /></a>
       </div>
       <div className="cs-stick">

@@ -1,7 +1,7 @@
 {
  "slug": "mon-an-huyen-thoai",
  "title": "MÓN ĂN HUYỀN THOẠI",
- "cover": "uploads/2018/10/Sua-Bap-Thai-Son_Mon-Ngon-Que-Viet_01-2.webp",
+ "cover": "/uploads/2018/10/Sua-Bap-Thai-Son_Mon-Ngon-Que-Viet_01-2.webp",
  "date": null,
  "blocks": [
   {
@@ -22,7 +22,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2018/10/Sua-Bap-Thai-Son_Mon-Ngon-Que-Viet_02-1.webp",
+   "src": "/uploads/2018/10/Sua-Bap-Thai-Son_Mon-Ngon-Que-Viet_02-1.webp",
    "alt": "Sữa Bắp Thái Sơn_Món Ngon Quê Việt_02",
    "w": 2559,
    "h": 1849,
@@ -69,48 +69,48 @@
   "categories": [
    {
     "title": "Món ngon quê Việt",
-    "url": "#/chuyen-muc/mon-ngon-que-viet"
+    "url": "/chuyen-muc/mon-ngon-que-viet"
    }
   ],
   "previous": {
    "title": "VỊ ĐẮNG THANH TAO",
-   "url": "#/bai/vi-dang-thanh-tao"
+   "url": "/bai/vi-dang-thanh-tao"
   },
   "next": {
    "title": "THƠM THO MÀU NẮNG PHƯƠNG NAM",
-   "url": "#/bai/thom-tho-mau-nang-phuong-nam"
+   "url": "/bai/thom-tho-mau-nang-phuong-nam"
   },
   "side": [
    {
     "slug": "lieu-ai-do-co-cam-long",
-    "img": "uploads/2022/05/bunchahanoi-2-696x344.webp"
+    "img": "/uploads/2022/05/bunchahanoi-2-696x344.webp"
    },
    {
     "slug": "bun-cha-ca-quy-nhon",
-    "img": "uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
+    "img": "/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
    },
    {
     "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
-    "img": "uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
+    "img": "/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
    },
    {
     "slug": "doc-dao-dac-san-vung-tay-nguyen",
-    "img": "uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.webp"
+    "img": "/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.webp"
    }
   ],
   "figures": [],
   "recommended": [
    {
     "slug": "am-thuc-xu-hue",
-    "img": "uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1-324x160.webp"
+    "img": "/uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1-324x160.webp"
    },
    {
     "slug": "nghe-nhan-phuong-duc",
-    "img": "uploads/2018/03/Sua-Bap-Thai-Son-Nghe-Nhan-Phuong-Duc-03-324x160.webp"
+    "img": "/uploads/2018/03/Sua-Bap-Thai-Son-Nghe-Nhan-Phuong-Duc-03-324x160.webp"
    },
    {
     "slug": "sac-xuan-tuoi-tham-3-mien",
-    "img": "uploads/2020/01/Sua-Bap-Thai-Son-Sac-Xuan-Tuoi-Tham-Ba-Mien-02-324x160.webp"
+    "img": "/uploads/2020/01/Sua-Bap-Thai-Son-Sac-Xuan-Tuoi-Tham-Ba-Mien-02-324x160.webp"
    }
   ]
  }

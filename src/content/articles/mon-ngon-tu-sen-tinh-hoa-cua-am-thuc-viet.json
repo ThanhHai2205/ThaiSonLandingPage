@@ -1,7 +1,7 @@
 {
  "slug": "mon-ngon-tu-sen-tinh-hoa-cua-am-thuc-viet",
  "title": "NGÁT HƯƠNG ẨM THỰC TỪ SEN",
- "cover": "uploads/2019/07/Nha-Dam-Mu-Trom-Thai-Son-Ngat-Huong-Am-Thuc-Tu-Sen-01.webp",
+ "cover": "/uploads/2019/07/Nha-Dam-Mu-Trom-Thai-Son-Ngat-Huong-Am-Thuc-Tu-Sen-01.webp",
  "date": null,
  "blocks": [
   {
@@ -46,7 +46,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2019/07/Mon-Ngon-Que-Viet-Ngat-Huong-Am-Thuc-Tu-Sen-001-1024x684.webp",
+   "src": "/uploads/2019/07/Mon-Ngon-Que-Viet-Ngat-Huong-Am-Thuc-Tu-Sen-001-1024x684.webp",
    "alt": "Chè Hạt Sen Long Nhãn Món Ngon Từ Sen Với Sự Kết Hợp Giữa Đường Phèn Và Long Nhãn",
    "w": 1024,
    "h": 684,
@@ -117,50 +117,50 @@
   "categories": [
    {
     "title": "Món ngon quê Việt",
-    "url": "#/chuyen-muc/mon-ngon-que-viet"
+    "url": "/chuyen-muc/mon-ngon-que-viet"
    }
   ],
   "previous": {
    "title": "MÓN NGON GIỮA CHỐN HÀ THÀNH",
-   "url": "#/bai/mon-ngon-giua-chon-ha-thanh"
+   "url": "/bai/mon-ngon-giua-chon-ha-thanh"
   },
   "next": {
    "title": "ĐẶC SẢN BÊN DÒNG SA GIANG",
-   "url": "#/bai/dac-san-ben-dong-sa-giang"
+   "url": "/bai/dac-san-ben-dong-sa-giang"
   },
   "side": [
    {
     "slug": "lieu-ai-do-co-cam-long",
-    "img": "uploads/2022/05/bunchahanoi-2-696x344.webp"
+    "img": "/uploads/2022/05/bunchahanoi-2-696x344.webp"
    },
    {
     "slug": "bun-cha-ca-quy-nhon",
-    "img": "uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
+    "img": "/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
    },
    {
     "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
-    "img": "uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
+    "img": "/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
    },
    {
     "slug": "doc-dao-dac-san-vung-tay-nguyen",
-    "img": "uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.webp"
+    "img": "/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.webp"
    }
   ],
   "figures": [
-   "uploads/2019/07/Mon-Ngon-Que-Viet-Ngat-Huong-Am-Thuc-Tu-Sen-001-1024x684.webp"
+   "/uploads/2019/07/Mon-Ngon-Que-Viet-Ngat-Huong-Am-Thuc-Tu-Sen-001-1024x684.webp"
   ],
   "recommended": [
    {
     "slug": "thu-thach-tren-xu-ngan-hoa",
-    "img": "uploads/2018/03/Nha-Dam-Thai-Son_Thu-Thach-Tren-Xu-Ngan-Hoa_01-1-324x160.webp"
+    "img": "/uploads/2018/03/Nha-Dam-Thai-Son_Thu-Thach-Tren-Xu-Ngan-Hoa_01-1-324x160.webp"
    },
    {
     "slug": "tham-xu-hoa-vang-voi-co-xanh",
-    "img": "uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-324x160.webp"
+    "img": "/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-324x160.webp"
    },
    {
     "slug": "bun-cha-ca-quy-nhon",
-    "img": "uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-324x160.webp"
+    "img": "/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-324x160.webp"
    }
   ]
  }

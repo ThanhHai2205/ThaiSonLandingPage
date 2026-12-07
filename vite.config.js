@@ -13,8 +13,8 @@ const ignoredWatch = (file) => {
 
 export default defineConfig({
   plugins: [react()],
-  /* Đường dẫn tương đối: chạy được cả trên GitHub Pages lẫn tên miền riêng */
-  base: "./",
+  /* Gốc "/": trang con như /bai/<slug> vẫn tìm đúng file js, css, ảnh */
+  base: "/",
   server: { watch: { ignored: ignoredWatch } },
   build: {
     /* Ảnh nhỏ (logo, chữ mục lục) vẫn để file riêng cho trình duyệt lưu đệm */

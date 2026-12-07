@@ -1,12 +1,12 @@
 /* Nội dung trang: chuyên mục, danh mục con, bài viết, thông tin liên hệ.
-   Ảnh bài viết nằm trong public/uploads (đường dẫn tương đối "uploads/..."). */
+   Ảnh bài viết nằm trong public/uploads (đường dẫn tuyệt đối "/uploads/...", để đúng ở mọi trang). */
 import DATES from "./post-dates.js";
 
-export const UPLOADS = "uploads/";
+export const UPLOADS = "/uploads/";
 export const SHOP = "https://thai-son-foods.vercel.app/";
 
 /* Một bài viết: tiêu đề, slug (= tên file trong content/articles), ảnh thu nhỏ 324×160 */
-const p = (title, slug, thumb) => ({ title, slug, url: `#/bai/${slug}`, img: UPLOADS + thumb, date: DATES[slug] || "" });
+const p = (title, slug, thumb) => ({ title, slug, url: `/bai/${slug}`, img: UPLOADS + thumb, date: DATES[slug] || "" });
 
 const TS = {
     shop: SHOP,
@@ -16,7 +16,7 @@ const TS = {
       address: "2C Phổ Quang, Phường Tân Sơn Hòa, TP. Hồ Chí Minh",
       email: "sbnts.htkd@tsf.com.vn",
       hotline: "19006725",
-      policy: "#/chinh-sach"
+      policy: "/chinh-sach"
     },
     social: {
       facebook: "https://www.facebook.com/suabapnepthaison",
@@ -198,10 +198,10 @@ const TS = {
 /* Đường dẫn nội bộ cho chuyên mục và danh mục con */
 export const slugify = (str) => str.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 TS.sections.forEach((s) => {
-  s.url = `#/chuyen-muc/${s.id}`;
+  s.url = `/chuyen-muc/${s.id}`;
   s.groups.forEach((g) => {
     g.slug = slugify(g.name);
-    g.url = `#/chuyen-muc/${s.id}/${g.slug}`;
+    g.url = `/chuyen-muc/${s.id}/${g.slug}`;
   });
 });
 

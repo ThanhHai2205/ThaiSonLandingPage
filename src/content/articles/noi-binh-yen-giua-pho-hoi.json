@@ -1,7 +1,7 @@
 {
  "slug": "noi-binh-yen-giua-pho-hoi",
  "title": "NƠI BÌNH YÊN GIỮA PHỐ HỘI",
- "cover": "uploads/2020/03/Nha-Dam-Thai-Son-Noi-Binh-Yen-Giua-Pho-Hoi-01.webp",
+ "cover": "/uploads/2020/03/Nha-Dam-Thai-Son-Noi-Binh-Yen-Giua-Pho-Hoi-01.webp",
  "date": null,
  "blocks": [
   {
@@ -22,7 +22,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2020/03/Nha-Dam-Thai-Son-Noi-Binh-Yen-Giua-Pho-Hoi-02-1024x682.webp",
+   "src": "/uploads/2020/03/Nha-Dam-Thai-Son-Noi-Binh-Yen-Giua-Pho-Hoi-02-1024x682.webp",
    "alt": "",
    "w": 1024,
    "h": 682,
@@ -46,7 +46,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2020/03/Mon-Ngon-Que-Viet-Noi-Binh-Yen-Giua-Pho-Hoi-03-1-1024x683.webp",
+   "src": "/uploads/2020/03/Mon-Ngon-Que-Viet-Noi-Binh-Yen-Giua-Pho-Hoi-03-1-1024x683.webp",
    "alt": "",
    "w": 1024,
    "h": 683,
@@ -93,51 +93,51 @@
   "categories": [
    {
     "title": "Trải Nghiệm",
-    "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+    "url": "/chuyen-muc/trai-nghiem/ven-duong"
    }
   ],
   "previous": {
    "title": "XUÂN VỀ MIỀN SƠN CƯỚC",
-   "url": "#/bai/xuan-ve-mien-son-cuoc"
+   "url": "/bai/xuan-ve-mien-son-cuoc"
   },
   "next": {
    "title": "VỀ MIỀN NẮNG GIÓ THÂN THƯƠNG",
-   "url": "#/bai/ve-mien-nang-gio-than-thuong"
+   "url": "/bai/ve-mien-nang-gio-than-thuong"
   },
   "side": [
    {
     "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
-    "img": "uploads/2023/01/cover-lua-696x348.webp"
+    "img": "/uploads/2023/01/cover-lua-696x348.webp"
    },
    {
     "slug": "pho-nui-cung-nhung-mua-hoa",
-    "img": "uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.webp"
+    "img": "/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.webp"
    },
    {
     "slug": "trong-nang-mien-cao-mua-vang-da-den",
-    "img": "uploads/2020/09/Sua-Bap-Thai-Son-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.webp"
+    "img": "/uploads/2020/09/Sua-Bap-Thai-Son-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.webp"
    },
    {
     "slug": "tham-xu-hoa-vang-voi-co-xanh",
-    "img": "uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.webp"
+    "img": "/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.webp"
    }
   ],
   "figures": [
-   "uploads/2020/03/Nha-Dam-Thai-Son-Noi-Binh-Yen-Giua-Pho-Hoi-02-1024x682.webp",
-   "uploads/2020/03/Mon-Ngon-Que-Viet-Noi-Binh-Yen-Giua-Pho-Hoi-03-1-1024x683.webp"
+   "/uploads/2020/03/Nha-Dam-Thai-Son-Noi-Binh-Yen-Giua-Pho-Hoi-02-1024x682.webp",
+   "/uploads/2020/03/Mon-Ngon-Que-Viet-Noi-Binh-Yen-Giua-Pho-Hoi-03-1-1024x683.webp"
   ],
   "recommended": [
    {
     "slug": "thom-ngat-huong-que",
-    "img": "uploads/2018/06/Nha-Dam-Thai-Son-Thom-Ngat-Huong-Que-01-324x160.webp"
+    "img": "/uploads/2018/06/Nha-Dam-Thai-Son-Thom-Ngat-Huong-Que-01-324x160.webp"
    },
    {
     "slug": "tim-vui-mot-chon-que",
-    "img": "uploads/2018/07/Sua-Bap-Nep-Thai-Son-Tim-Vui-Mot-Chon-Que-01-324x160.webp"
+    "img": "/uploads/2018/07/Sua-Bap-Nep-Thai-Son-Tim-Vui-Mot-Chon-Que-01-324x160.webp"
    },
    {
     "slug": "huong-sac-co-do",
-    "img": "uploads/2018/02/Mon-Ngon-Que-Viet-Huong-Sac-Co-Do-01-324x160.webp"
+    "img": "/uploads/2018/02/Mon-Ngon-Que-Viet-Huong-Sac-Co-Do-01-324x160.webp"
    }
   ]
  }

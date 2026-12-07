@@ -9,7 +9,7 @@ const KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
 export const hasBackend = Boolean(BASE && KEY);
 
 /* Ảnh: "uploads/..." (ảnh có sẵn của trang) và địa chỉ đầy đủ giữ nguyên; đường dẫn khác là ảnh trong kho Supabase */
-export const imgUrl = (p) => (!p ? "" : /^(https?:|data:|blob:|\/|uploads\/)/.test(p) ? p : `${BASE}/storage/v1/object/public/media/${p}`);
+export const imgUrl = (p) => (!p ? "" : p.startsWith("uploads/") ? `/${p}` : /^(https?:|data:|blob:|\/)/.test(p) ? p : `${BASE}/storage/v1/object/public/media/${p}`);
 
 async function rest(query, signal) {
   const r = await fetch(`${BASE}/rest/v1/${query}`, { headers: { apikey: KEY }, signal });
@@ -35,14 +35,14 @@ function apply({ cats, posts }) {
   const byCat = new Map();
   for (const p of posts) {
     const list = byCat.get(p.category_id) || [];
-    list.push({ title: p.title, slug: p.slug, url: `#/bai/${p.slug}`, img: imgUrl(p.thumb_path), date: p.published_at || "" });
+    list.push({ title: p.title, slug: p.slug, url: `/bai/${p.slug}`, img: imgUrl(p.thumb_path), date: p.published_at || "" });
     byCat.set(p.category_id, list);
   }
   const order = (a, b) => a.sort_order - b.sort_order;
   const sections = cats.filter((c) => !c.parent_id).sort(order).map((r) => ({
-    id: r.slug, name: r.name, lead: r.description, url: `#/chuyen-muc/${r.slug}`,
+    id: r.slug, name: r.name, lead: r.description, url: `/chuyen-muc/${r.slug}`,
     groups: cats.filter((c) => c.parent_id === r.id).sort(order).map((g) => ({
-      id: g.id, name: g.name, desc: g.description, slug: g.slug, url: `#/chuyen-muc/${r.slug}/${g.slug}`,
+      id: g.id, name: g.name, desc: g.description, slug: g.slug, url: `/chuyen-muc/${r.slug}/${g.slug}`,
       posts: byCat.get(g.id) || [],
     })),
   }));

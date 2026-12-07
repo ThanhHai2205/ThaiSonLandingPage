@@ -99,8 +99,8 @@ const Partners = () => (
 );
 
 const LOI_SONG_SLIDES = [
-  { img: slideCoHoa, pos: "50% 20%", url: "#/bai/cung-co-hoa-thay-mau-ao-moi", title: "Cùng cỏ hoa thay màu áo mới" },
-  { img: slideHatSen, url: "#/bai/huong-sen-dat-viet", title: "Hương sen đất Việt" },
+  { img: slideCoHoa, pos: "50% 20%", url: "/bai/cung-co-hoa-thay-mau-ao-moi", title: "Cùng cỏ hoa thay màu áo mới" },
+  { img: slideHatSen, url: "/bai/huong-sen-dat-viet", title: "Hương sen đất Việt" },
 ];
 
 function LoiSong() {

@@ -1,7 +1,7 @@
 {
  "slug": "doc-dao-dac-san-vung-tay-nguyen",
  "title": "ĐỘC ĐÁO ĐẶC SẢN VÙNG TÂY NGUYÊN",
- "cover": "uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01.webp",
+ "cover": "/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01.webp",
  "date": null,
  "blocks": [
   {
@@ -22,7 +22,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2020/10/Nha-Dam-Thai-Son-Doc-Dao-Dac-San-Vung-Tay-Nguyen-02-1-1024x768.webp",
+   "src": "/uploads/2020/10/Nha-Dam-Thai-Son-Doc-Dao-Dac-San-Vung-Tay-Nguyen-02-1-1024x768.webp",
    "alt": "Nha-Đam-Thái-Sơn-Độc-Đáo-Đặc-Sản-Vùng-Tây-Nguyên-02",
    "caption": []
   },
@@ -36,7 +36,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-03-1-1024x768.webp",
+   "src": "/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-03-1-1024x768.webp",
    "alt": "Món-Ngon-Quê-Việt-Độc-Đáo-Đặc-Sản-Vùng-Tây-Nguyên-03",
    "caption": []
   },
@@ -81,51 +81,51 @@
   "categories": [
    {
     "title": "Món ngon quê Việt",
-    "url": "#/chuyen-muc/mon-ngon-que-viet"
+    "url": "/chuyen-muc/mon-ngon-que-viet"
    }
   ],
   "previous": {
    "title": "ĐẶC SẢN BÊN DÒNG SA GIANG",
-   "url": "#/bai/dac-san-ben-dong-sa-giang"
+   "url": "/bai/dac-san-ben-dong-sa-giang"
   },
   "next": {
    "title": "HƯƠNG VỊ NGÀY XUÂN ĐẤT PHƯƠNG NAM",
-   "url": "#/bai/huong-vi-ngay-xuan-dat-phuong-nam"
+   "url": "/bai/huong-vi-ngay-xuan-dat-phuong-nam"
   },
   "side": [
    {
     "slug": "lieu-ai-do-co-cam-long",
-    "img": "uploads/2022/05/bunchahanoi-2-696x344.webp"
+    "img": "/uploads/2022/05/bunchahanoi-2-696x344.webp"
    },
    {
     "slug": "bun-cha-ca-quy-nhon",
-    "img": "uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
+    "img": "/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
    },
    {
     "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
-    "img": "uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
+    "img": "/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
    },
    {
     "slug": "dac-san-ben-dong-sa-giang",
-    "img": "uploads/2019/07/Mon-Ngon-Que-Viet-Dac-San-Ben-Dong-Sa-Giang-01-1-696x344.webp"
+    "img": "/uploads/2019/07/Mon-Ngon-Que-Viet-Dac-San-Ben-Dong-Sa-Giang-01-1-696x344.webp"
    }
   ],
   "figures": [
-   "uploads/2020/10/Nha-Dam-Thai-Son-Doc-Dao-Dac-San-Vung-Tay-Nguyen-02-1-1024x768.webp",
-   "uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-03-1-1024x768.webp"
+   "/uploads/2020/10/Nha-Dam-Thai-Son-Doc-Dao-Dac-San-Vung-Tay-Nguyen-02-1-1024x768.webp",
+   "/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-03-1-1024x768.webp"
   ],
   "recommended": [
    {
     "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
-    "img": "uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-324x160.webp"
+    "img": "/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-324x160.webp"
    },
    {
     "slug": "xuan-doan-vien-tet-sum-vay",
-    "img": "uploads/2022/01/Mon-Ngon-Que-Viet-Xuan-Doan-Vien-Tet-Sum-Vay-324x160.webp"
+    "img": "/uploads/2022/01/Mon-Ngon-Que-Viet-Xuan-Doan-Vien-Tet-Sum-Vay-324x160.webp"
    },
    {
     "slug": "huong-que-vuong-van-niu-chan-ai",
-    "img": "uploads/2026/07/Bia-web-1600x800-1-324x160.webp"
+    "img": "/uploads/2026/07/Bia-web-1600x800-1-324x160.webp"
    }
   ]
  }

@@ -1,7 +1,7 @@
 {
  "slug": "trong-nang-mien-cao-mua-vang-da-den",
  "title": "TRONG NẮNG MIỀN CAO, MÙA VÀNG ĐÃ ĐẾN!",
- "cover": "uploads/2020/09/Sua-Bap-Thai-Son-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2.webp",
+ "cover": "/uploads/2020/09/Sua-Bap-Thai-Son-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2.webp",
  "date": null,
  "blocks": [
   {
@@ -22,7 +22,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2020/09/Nha-Dam-Thai-Son-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-02-1024x682.webp",
+   "src": "/uploads/2020/09/Nha-Dam-Thai-Son-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-02-1024x682.webp",
    "alt": "Nha Đam Thái Sơn – Trong Nắng Miền Cao Mùa Vàng Đã Đến 02",
    "w": 1024,
    "h": 682,
@@ -46,7 +46,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2020/09/Mon-Ngon-Que-Viet-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-03-1024x682.webp",
+   "src": "/uploads/2020/09/Mon-Ngon-Que-Viet-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-03-1024x682.webp",
    "alt": "Món Ngon Quê Việt – Trong Nắng Miền Cao Mùa Vàng Đã Đến 03",
    "w": 1024,
    "h": 682,
@@ -85,51 +85,51 @@
   "categories": [
    {
     "title": "Trải Nghiệm",
-    "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+    "url": "/chuyen-muc/trai-nghiem/ven-duong"
    }
   ],
   "previous": {
    "title": "THĂM XỨ HOA VÀNG VỚI CỎ XANH",
-   "url": "#/bai/tham-xu-hoa-vang-voi-co-xanh"
+   "url": "/bai/tham-xu-hoa-vang-voi-co-xanh"
   },
   "next": {
    "title": "PHỐ NÚI CÙNG NHỮNG MÙA HOA",
-   "url": "#/bai/pho-nui-cung-nhung-mua-hoa"
+   "url": "/bai/pho-nui-cung-nhung-mua-hoa"
   },
   "side": [
    {
     "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
-    "img": "uploads/2023/01/cover-lua-696x348.webp"
+    "img": "/uploads/2023/01/cover-lua-696x348.webp"
    },
    {
     "slug": "pho-nui-cung-nhung-mua-hoa",
-    "img": "uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.webp"
+    "img": "/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.webp"
    },
    {
     "slug": "tham-xu-hoa-vang-voi-co-xanh",
-    "img": "uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.webp"
+    "img": "/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.webp"
    },
    {
     "slug": "ve-mien-nang-gio-than-thuong",
-    "img": "uploads/2020/03/Nha-Dam-Thai-Son-Ve-Mien-Nang-Gio-Than-Thuong-01-696x344.webp"
+    "img": "/uploads/2020/03/Nha-Dam-Thai-Son-Ve-Mien-Nang-Gio-Than-Thuong-01-696x344.webp"
    }
   ],
   "figures": [
-   "uploads/2020/09/Nha-Dam-Thai-Son-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-02-1024x682.webp",
-   "uploads/2020/09/Mon-Ngon-Que-Viet-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-03-1024x682.webp"
+   "/uploads/2020/09/Nha-Dam-Thai-Son-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-02-1024x682.webp",
+   "/uploads/2020/09/Mon-Ngon-Que-Viet-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-03-1024x682.webp"
   ],
   "recommended": [
    {
     "slug": "thuong-nho-mien-tay",
-    "img": "uploads/2018/06/H-036-copy-a-324x160.webp"
+    "img": "/uploads/2018/06/H-036-copy-a-324x160.webp"
    },
    {
     "slug": "vi-dang-thanh-tao",
-    "img": "uploads/2018/07/Nha-Dam-Mu-Trom-Thai-Son-Vi-Dang-Thanh-Tao_02-1-324x160.webp"
+    "img": "/uploads/2018/07/Nha-Dam-Mu-Trom-Thai-Son-Vi-Dang-Thanh-Tao_02-1-324x160.webp"
    },
    {
     "slug": "ngot-bui-nhu-tinh-me",
-    "img": "uploads/2018/03/Nha-Dam-Thai-Son-Ngot-Bui-Nhu-Tinh-Me-01-2-324x160.webp"
+    "img": "/uploads/2018/03/Nha-Dam-Thai-Son-Ngot-Bui-Nhu-Tinh-Me-01-2-324x160.webp"
    }
   ]
  }

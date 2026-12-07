@@ -1,7 +1,7 @@
 {
  "slug": "mon-ngon-xu-quang",
  "title": "MÓN NGON XỨ QUẢNG",
- "cover": "uploads/2019/02/Mon-Ngon-Que-Viet-Mon-Ngon-Xu-Quang-01.webp",
+ "cover": "/uploads/2019/02/Mon-Ngon-Que-Viet-Mon-Ngon-Xu-Quang-01.webp",
  "date": null,
  "blocks": [
   {
@@ -22,7 +22,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2019/02/Nha-Dam-Thai-Son-Mon-Ngon-Xu-Quang-02-1.webp",
+   "src": "/uploads/2019/02/Nha-Dam-Thai-Son-Mon-Ngon-Xu-Quang-02-1.webp",
    "alt": "Nha-Đam-Thái-Sơn-Món-Ngon-Xứ-Quảng-02",
    "w": 1181,
    "h": 886,
@@ -69,48 +69,48 @@
   "categories": [
    {
     "title": "Món ngon quê Việt",
-    "url": "#/chuyen-muc/mon-ngon-que-viet"
+    "url": "/chuyen-muc/mon-ngon-que-viet"
    }
   ],
   "previous": {
    "title": "MÓN NGON NGÀY TẾT",
-   "url": "#/bai/mon-ngon-ngay-tet"
+   "url": "/bai/mon-ngon-ngay-tet"
   },
   "next": {
    "title": "MÓN NGON GIỮA CHỐN HÀ THÀNH",
-   "url": "#/bai/mon-ngon-giua-chon-ha-thanh"
+   "url": "/bai/mon-ngon-giua-chon-ha-thanh"
   },
   "side": [
    {
     "slug": "lieu-ai-do-co-cam-long",
-    "img": "uploads/2022/05/bunchahanoi-2-696x344.webp"
+    "img": "/uploads/2022/05/bunchahanoi-2-696x344.webp"
    },
    {
     "slug": "bun-cha-ca-quy-nhon",
-    "img": "uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
+    "img": "/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
    },
    {
     "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
-    "img": "uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
+    "img": "/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
    },
    {
     "slug": "doc-dao-dac-san-vung-tay-nguyen",
-    "img": "uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.webp"
+    "img": "/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.webp"
    }
   ],
   "figures": [],
   "recommended": [
    {
     "slug": "hat-gao-lang-ta",
-    "img": "uploads/2019/12/Sua-Gao-Lut-Mekong-Xanh-Hat-Gao-Lang-Ta-04-1-324x160.webp"
+    "img": "/uploads/2019/12/Sua-Gao-Lut-Mekong-Xanh-Hat-Gao-Lang-Ta-04-1-324x160.webp"
    },
    {
     "slug": "goc-am-trong-nha",
-    "img": "uploads/2018/02/P-124-a-324x160.webp"
+    "img": "/uploads/2018/02/P-124-a-324x160.webp"
    },
    {
     "slug": "tro-ve-voi-gia-tri-thuan-khiet",
-    "img": "uploads/2019/01/Bia-web-1600x800-4-324x160.webp"
+    "img": "/uploads/2019/01/Bia-web-1600x800-4-324x160.webp"
    }
   ]
  }

@@ -1,7 +1,7 @@
 {
  "slug": "huong-sac-co-do",
  "title": "HƯƠNG SẮC CỐ ĐÔ",
- "cover": "uploads/2018/02/Mon-Ngon-Que-Viet-Huong-Sac-Co-Do-01.webp",
+ "cover": "/uploads/2018/02/Mon-Ngon-Que-Viet-Huong-Sac-Co-Do-01.webp",
  "date": null,
  "blocks": [
   {
@@ -46,7 +46,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2018/02/Mon-Ngon-Que-Viet-Huong-Sac-Co-Do-02-1.webp",
+   "src": "/uploads/2018/02/Mon-Ngon-Que-Viet-Huong-Sac-Co-Do-02-1.webp",
    "alt": "Món-Ngon-Quê-Việt-Hương-Sắc-Cố-Đô-02",
    "w": 1000,
    "h": 661,
@@ -70,7 +70,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2018/02/Nha-Dam-Thai-Son-Sac-Co-Do-03-1.webp",
+   "src": "/uploads/2018/02/Nha-Dam-Thai-Son-Sac-Co-Do-03-1.webp",
    "alt": "Nha Đam Thái Sơn_ Hương Sắc Cố Đô_03",
    "w": 1350,
    "h": 800,
@@ -133,45 +133,45 @@
   "categories": [
    {
     "title": "Món ngon quê Việt",
-    "url": "#/chuyen-muc/mon-ngon-que-viet"
+    "url": "/chuyen-muc/mon-ngon-que-viet"
    }
   ],
   "previous": null,
   "next": {
    "title": "HẠT NẾP DẺO THƠM",
-   "url": "#/bai/hat-nep-deo-thom"
+   "url": "/bai/hat-nep-deo-thom"
   },
   "side": [
    {
     "slug": "lieu-ai-do-co-cam-long",
-    "img": "uploads/2022/05/bunchahanoi-2-696x344.webp"
+    "img": "/uploads/2022/05/bunchahanoi-2-696x344.webp"
    },
    {
     "slug": "bun-cha-ca-quy-nhon",
-    "img": "uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
+    "img": "/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
    },
    {
     "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
-    "img": "uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
+    "img": "/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
    },
    {
     "slug": "doc-dao-dac-san-vung-tay-nguyen",
-    "img": "uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.webp"
+    "img": "/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.webp"
    }
   ],
   "figures": [],
   "recommended": [
    {
     "slug": "lam-nen-tieng-vong-nghin-xua",
-    "img": "uploads/2018/09/Nha-Dam-Mu-Trom-Thai-Son-Lam-Nen-Tieng-Vong-Ngan-Xua-01-324x160.webp"
+    "img": "/uploads/2018/09/Nha-Dam-Mu-Trom-Thai-Son-Lam-Nen-Tieng-Vong-Ngan-Xua-01-324x160.webp"
    },
    {
     "slug": "huong-que-vuong-van-niu-chan-ai",
-    "img": "uploads/2026/07/Bia-web-1600x800-1-324x160.webp"
+    "img": "/uploads/2026/07/Bia-web-1600x800-1-324x160.webp"
    },
    {
     "slug": "mot-lang-nghe-dep-nhu-co-tich",
-    "img": "uploads/2018/03/Sua-Bap-Nep-Thai-Son-Mot-Lang-Nghe-Dep-Nhu-Co-Tich-002-324x160.webp"
+    "img": "/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Mot-Lang-Nghe-Dep-Nhu-Co-Tich-002-324x160.webp"
    }
   ]
  }

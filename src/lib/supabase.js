@@ -8,7 +8,7 @@ const url = import.meta.env.VITE_SUPABASE_URL;
 const key = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
 
 /* Chưa cấu hình thì là null, trang vẫn chạy bình thường: kiểm tra trước khi dùng.
-   pkce: đăng nhập trả mã qua ?code=..., không đụng phần #/... mà router.js đang dùng.
+   pkce: đăng nhập trả mã qua ?code=..., không dùng phần # trên địa chỉ.
    persistSession: false: phiên đăng nhập (token) chỉ nằm trong RAM của tab, không ghi localStorage / cookie.
    Tải lại trang hoặc đóng tab là phải đăng nhập lại. */
 export const supabase = url && key ? createClient(url, key, { auth: { flowType: "pkce", persistSession: false } }) : null;

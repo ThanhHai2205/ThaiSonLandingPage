@@ -1,7 +1,7 @@
 {
  "slug": "doi-dep-tuoi-duoi-nang-thu-vang",
  "title": "ĐỜI ĐẸP TƯƠI DƯỚI NẮNG THU VÀNG",
- "cover": "uploads/2018/10/Nha-Dam-Thai-Son-Doi-Dep-Tuoi-Duoi-Nang-Thu-Vang_01.webp",
+ "cover": "/uploads/2018/10/Nha-Dam-Thai-Son-Doi-Dep-Tuoi-Duoi-Nang-Thu-Vang_01.webp",
  "date": null,
  "blocks": [
   {
@@ -14,7 +14,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2019/06/Sua-Bap-Thai-Son-Doi-Dep-Tuoi-Duoi-Nang-Thu-Vang_02-1024x684.webp",
+   "src": "/uploads/2019/06/Sua-Bap-Thai-Son-Doi-Dep-Tuoi-Duoi-Nang-Thu-Vang_02-1024x684.webp",
    "alt": "Nha-Đam-Thái-Sơn-Đời-Đẹp-Tươi-Dưới-Nắng-Thu-Vàng_02",
    "w": 1024,
    "h": 684,
@@ -30,7 +30,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2018/10/Sua-Bap-Thai-Son-Doi-Dep-Tuoi-Duoi-Nang-Thu-Vang_03-1-1024x575.webp",
+   "src": "/uploads/2018/10/Sua-Bap-Thai-Son-Doi-Dep-Tuoi-Duoi-Nang-Thu-Vang_03-1-1024x575.webp",
    "alt": "Nha-Đam-Thái-Sơn-Đời-Đẹp-Tươi-Dưới-Nắng-Thu-Vàng_03",
    "w": 1024,
    "h": 575,
@@ -46,7 +46,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2018/10/Mon-Ngon-Que-Viet-Doi-Dep-Tuoi-Duoi-Nang-Thu-Vang-_04-1-1024x646.webp",
+   "src": "/uploads/2018/10/Mon-Ngon-Que-Viet-Doi-Dep-Tuoi-Duoi-Nang-Thu-Vang-_04-1-1024x646.webp",
    "alt": "Món-Ngon-Quê-Việt-Đời-Đẹp-Tươi-Dưới-Nắng-Thu-Vàng-_01",
    "w": 1024,
    "h": 646,
@@ -99,48 +99,48 @@
   "categories": [
    {
     "title": "Trải Nghiệm",
-    "url": "#/chuyen-muc/trai-nghiem/ven-duong"
+    "url": "/chuyen-muc/trai-nghiem/ven-duong"
    }
   ],
   "previous": {
    "title": "DUYÊN DÁNG NHỮNG VẠT ÁO XƯA",
-   "url": "#/bai/duyen-dang-nhung-vat-ao-xua"
+   "url": "/bai/duyen-dang-nhung-vat-ao-xua"
   },
   "next": {
    "title": "NÀO CÙNG LÊN ĐƯỜNG",
-   "url": "#/bai/nao-cung-len-duong"
+   "url": "/bai/nao-cung-len-duong"
   },
   "side": [
    {
     "slug": "ruc-ro-sac-mau-lang-co-lang-lua-van-phuc",
-    "img": "uploads/2023/01/cover-lua-696x348.webp"
+    "img": "/uploads/2023/01/cover-lua-696x348.webp"
    },
    {
     "slug": "pho-nui-cung-nhung-mua-hoa",
-    "img": "uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.webp"
+    "img": "/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-696x344.webp"
    },
    {
     "slug": "trong-nang-mien-cao-mua-vang-da-den",
-    "img": "uploads/2020/09/Sua-Bap-Thai-Son-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.webp"
+    "img": "/uploads/2020/09/Sua-Bap-Thai-Son-Trong-Nang-Mien-Cao-Mua-Vang-Da-Den-01-2-696x344.webp"
    },
    {
     "slug": "tham-xu-hoa-vang-voi-co-xanh",
-    "img": "uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.webp"
+    "img": "/uploads/2020/09/Nha-Dam-Thai-Son-Tham-Xu-Hoa-Vang-Voi-Co-Xanh-01-696x344.webp"
    }
   ],
   "figures": [],
   "recommended": [
    {
     "slug": "duyen-dang-nhung-vat-ao-xua",
-    "img": "uploads/2018/10/Nha-Dam-Thai-Son-Duyen-Dang-Nhung-Vat-Ao-Xua-01-324x160.webp"
+    "img": "/uploads/2018/10/Nha-Dam-Thai-Son-Duyen-Dang-Nhung-Vat-Ao-Xua-01-324x160.webp"
    },
    {
     "slug": "dac-sac-am-thuc-chay",
-    "img": "uploads/2020/04/Mon-Ngon-Que-Viet-Dac-Sac-Am-Thuc-Chay-01-324x160.webp"
+    "img": "/uploads/2020/04/Mon-Ngon-Que-Viet-Dac-Sac-Am-Thuc-Chay-01-324x160.webp"
    },
    {
     "slug": "tim-vui-mot-chon-que",
-    "img": "uploads/2018/07/Sua-Bap-Nep-Thai-Son-Tim-Vui-Mot-Chon-Que-01-324x160.webp"
+    "img": "/uploads/2018/07/Sua-Bap-Nep-Thai-Son-Tim-Vui-Mot-Chon-Que-01-324x160.webp"
    }
   ]
  }

@@ -1,7 +1,7 @@
 {
  "slug": "thom-tho-mau-nang-phuong-nam",
  "title": "THƠM THO MÀU NẮNG PHƯƠNG NAM",
- "cover": "uploads/2018/12/Sua-Bap-Thai-Son_Thom-Tho-Mau-Nang-Phuong-Nam_03.webp",
+ "cover": "/uploads/2018/12/Sua-Bap-Thai-Son_Thom-Tho-Mau-Nang-Phuong-Nam_03.webp",
  "date": null,
  "blocks": [
   {
@@ -22,7 +22,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2018/12/Sua-Bap-Thai-Son_Thom-Tho-Mau-Nang-Phuong-Nam_02.webp",
+   "src": "/uploads/2018/12/Sua-Bap-Thai-Son_Thom-Tho-Mau-Nang-Phuong-Nam_02.webp",
    "alt": "Sữa Bắp Thái Sơn_Thơm Tho Màu Nắng Phương Nam_02",
    "w": 1280,
    "h": 800,
@@ -69,48 +69,48 @@
   "categories": [
    {
     "title": "Món ngon quê Việt",
-    "url": "#/chuyen-muc/mon-ngon-que-viet"
+    "url": "/chuyen-muc/mon-ngon-que-viet"
    }
   ],
   "previous": {
    "title": "MÓN ĂN HUYỀN THOẠI",
-   "url": "#/bai/mon-an-huyen-thoai"
+   "url": "/bai/mon-an-huyen-thoai"
   },
   "next": {
    "title": "MÓN NGON NGÀY TẾT",
-   "url": "#/bai/mon-ngon-ngay-tet"
+   "url": "/bai/mon-ngon-ngay-tet"
   },
   "side": [
    {
     "slug": "lieu-ai-do-co-cam-long",
-    "img": "uploads/2022/05/bunchahanoi-2-696x344.webp"
+    "img": "/uploads/2022/05/bunchahanoi-2-696x344.webp"
    },
    {
     "slug": "bun-cha-ca-quy-nhon",
-    "img": "uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
+    "img": "/uploads/2021/11/Mon-Ngon-Que-Viet-Bun-Cha-Ca-Quy-Nhon-01-696x344.webp"
    },
    {
     "slug": "huong-vi-ngay-xuan-dat-phuong-nam",
-    "img": "uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
+    "img": "/uploads/2021/02/Sua-Bap-Thai-Son-Huong-Vi-Ngay-Xuan-Dat-Phuong-Nam-01-696x344.webp"
    },
    {
     "slug": "doc-dao-dac-san-vung-tay-nguyen",
-    "img": "uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.webp"
+    "img": "/uploads/2020/10/Mon-Ngon-Que-Viet-Doc-Dao-Dac-San-Vung-Tay-Nguyen-01-696x344.webp"
    }
   ],
   "figures": [],
   "recommended": [
    {
     "slug": "pho-nui-cung-nhung-mua-hoa",
-    "img": "uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-324x160.webp"
+    "img": "/uploads/2021/01/Sua-Bap-Nep-Thai-Son-Pho-Nui-Cung-Nhung-Mua-Hoa-01-324x160.webp"
    },
    {
     "slug": "niem-vui-ngay-mua",
-    "img": "uploads/2019/07/Sua-Bap-Thai-Son-Mon-Ngon-Que-Viet-03-324x160.webp"
+    "img": "/uploads/2019/07/Sua-Bap-Thai-Son-Mon-Ngon-Que-Viet-03-324x160.webp"
    },
    {
     "slug": "hat-nep-deo-thom",
-    "img": "uploads/2018/03/Bia-web-1600x800-8-324x160.webp"
+    "img": "/uploads/2018/03/Bia-web-1600x800-8-324x160.webp"
    }
   ]
  }

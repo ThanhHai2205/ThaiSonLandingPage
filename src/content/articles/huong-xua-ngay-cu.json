@@ -1,7 +1,7 @@
 {
  "slug": "huong-xua-ngay-cu",
  "title": "HƯƠNG XƯA NGÀY CŨ",
- "cover": "uploads/2019/01/Sua-Bap-Nep-Thai-Son-Huong-Xua-Ngay-Cu-01.webp",
+ "cover": "/uploads/2019/01/Sua-Bap-Nep-Thai-Son-Huong-Xua-Ngay-Cu-01.webp",
  "date": null,
  "blocks": [
   {
@@ -30,7 +30,7 @@
   },
   {
    "type": "img",
-   "src": "uploads/2018/08/Mon-Ngon-Que-Viet-Huong-Xua-Ngay-Cu-02.webp",
+   "src": "/uploads/2018/08/Mon-Ngon-Que-Viet-Huong-Xua-Ngay-Cu-02.webp",
    "alt": "",
    "w": 1600,
    "h": 1066,
@@ -85,48 +85,48 @@
   "categories": [
    {
     "title": "Lối sống",
-    "url": "#/chuyen-muc/loi-song/xu-huong"
+    "url": "/chuyen-muc/loi-song/xu-huong"
    }
   ],
   "previous": {
    "title": "RA ĐI MUÔN NẺO ĐÓN XUÂN VỀ",
-   "url": "#/bai/ra-di-muon-neo-don-xuan-ve"
+   "url": "/bai/ra-di-muon-neo-don-xuan-ve"
   },
   "next": {
    "title": "TRỞ VỀ VỚI GIÁ TRỊ THUẦN KHIẾT",
-   "url": "#/bai/tro-ve-voi-gia-tri-thuan-khiet"
+   "url": "/bai/tro-ve-voi-gia-tri-thuan-khiet"
   },
   "side": [
    {
     "slug": "huong-que-vuong-van-niu-chan-ai",
-    "img": "uploads/2026/07/Bia-web-1600x800-1-696x348.webp"
+    "img": "/uploads/2026/07/Bia-web-1600x800-1-696x348.webp"
    },
    {
     "slug": "ngon-mai-mon-qua-que",
-    "img": "uploads/2026/07/ngon-mai-mon-qua-que-324x160.webp"
+    "img": "/uploads/2026/07/ngon-mai-mon-qua-que-324x160.webp"
    },
    {
     "slug": "ngot-lam-tinh-que",
-    "img": "uploads/2026/04/ANH-BAI-VIET-696x344.webp"
+    "img": "/uploads/2026/04/ANH-BAI-VIET-696x344.webp"
    },
    {
     "slug": "cung-co-hoa-thay-mau-ao-moi",
-    "img": "uploads/2026/02/anh-2-2-696x344.webp"
+    "img": "/uploads/2026/02/anh-2-2-696x344.webp"
    }
   ],
   "figures": [],
   "recommended": [
    {
     "slug": "mot-lang-nghe-dep-nhu-co-tich",
-    "img": "uploads/2018/03/Sua-Bap-Nep-Thai-Son-Mot-Lang-Nghe-Dep-Nhu-Co-Tich-002-324x160.webp"
+    "img": "/uploads/2018/03/Sua-Bap-Nep-Thai-Son-Mot-Lang-Nghe-Dep-Nhu-Co-Tich-002-324x160.webp"
    },
    {
     "slug": "duyen-dang-nhung-vat-ao-xua",
-    "img": "uploads/2018/10/Nha-Dam-Thai-Son-Duyen-Dang-Nhung-Vat-Ao-Xua-01-324x160.webp"
+    "img": "/uploads/2018/10/Nha-Dam-Thai-Son-Duyen-Dang-Nhung-Vat-Ao-Xua-01-324x160.webp"
    },
    {
     "slug": "am-thuc-xu-hue",
-    "img": "uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1-324x160.webp"
+    "img": "/uploads/2019/11/Mon-Ngon-Que-Viet-Am-Thuc-Xu-Hue-01-1-1-324x160.webp"
    }
   ]
  }
