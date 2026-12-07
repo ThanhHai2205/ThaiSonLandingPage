@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { withBase } from "../../lib/base.js";
 import { supabase } from "../../lib/supabase.js";
 import { refreshContent } from "../../lib/live.js";
 import { removeImages } from "./images.js";
@@ -59,7 +60,7 @@ export default function Posts() {
     <>
       <div className="adm-bar">
         <h1>Bài viết ({shown.length}{shown.length !== rows.length ? `/${rows.length}` : ""})</h1>
-        <a className="adm-btn pri" href="/admin/bai-viet/moi">+ Thêm bài viết</a>
+        <a className="adm-btn pri" href={withBase("/admin/bai-viet/moi")}>+ Thêm bài viết</a>
       </div>
       <div className="adm-filters">
         <input type="search" placeholder="Tìm theo tiêu đề…" value={q} onChange={(e) => setQ(e.target.value)} />
@@ -79,13 +80,13 @@ export default function Posts() {
           <tbody>
             {shown.slice(page * PER, page * PER + PER).map((r) => (
               <tr key={r.id}>
-                <td><a href={`/admin/bai-viet/${r.id}`}>{r.title}</a></td>
+                <td><a href={withBase(`/admin/bai-viet/${r.id}`)}>{r.title}</a></td>
                 <td>{catName[r.category_id] || "—"}</td>
                 <td><span className={`adm-tag ${r.status}`}>{r.status === "published" ? "Đã đăng" : "Nháp"}</span></td>
                 <td>{fmt(r.published_at)}</td>
                 <td className="adm-act">
-                  <a className="adm-btn" href={`/admin/bai-viet/${r.id}`}>Sửa</a>
-                  {r.status === "published" && <a className="adm-btn" href={`/bai/${r.slug}`} target="_blank" rel="noopener">Xem</a>}
+                  <a className="adm-btn" href={withBase(`/admin/bai-viet/${r.id}`)}>Sửa</a>
+                  {r.status === "published" && <a className="adm-btn" href={withBase(`/bai/${r.slug}`)} target="_blank" rel="noopener">Xem</a>}
                   <button type="button" className="adm-btn del" onClick={() => remove(r)}>Xoá</button>
                 </td>
               </tr>

@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { stripBase, withBase } from "./base.js";
 
 /* Định tuyến bằng History API: địa chỉ thật (/bai/<slug>, /chuyen-muc/loi-song ...) để công cụ tìm kiếm
    lập chỉ mục từng trang. Máy chủ phải trả index.html cho mọi đường dẫn (vercel.json, vite dev đã có sẵn). */
@@ -7,7 +8,7 @@ let serverPath = "/";
 export const setServerPath = (p) => { serverPath = p; };
 
 export function parsePath(path = typeof window === "undefined" ? serverPath : window.location.pathname) {
-  const parts = path.split("/").filter(Boolean).map((s) => { try { return decodeURIComponent(s); } catch { return s; } });
+  const parts = stripBase(path).split("/").filter(Boolean).map((s) => { try { return decodeURIComponent(s); } catch { return s; } });
   if (parts[0] === "bai" && parts[1]) return { name: "article", slug: parts[1] };
   if (parts[0] === "chuyen-muc" && parts[1]) return { name: "category", section: parts[1], group: parts[2] || null };
   if (parts[0] === "chinh-sach") return { name: "page", slug: "chinh-sach" };
@@ -20,7 +21,7 @@ const EVENT = "ts:navigate";
 
 /* Chuyển trang không tải lại. replace = thay mục hiện tại trong lịch sử (vd. chuyển hướng) */
 export function navigate(url, { replace = false } = {}) {
-  const u = new URL(url, window.location.origin);
+  const u = new URL(withBase(url), window.location.origin);
   if (u.origin !== window.location.origin) { window.location.href = u.href; return; }
   const to = u.pathname + u.search + u.hash;
   if (to === window.location.pathname + window.location.search + window.location.hash) return;
@@ -33,7 +34,7 @@ export function initRouter() {
   /* Địa chỉ cũ dạng #/bai/<slug> (đã chia sẻ trước đây) → địa chỉ mới /bai/<slug> */
   const legacy = () => {
     const h = window.location.hash;
-    if (h.startsWith("#/")) { window.history.replaceState(null, "", h.slice(1)); window.dispatchEvent(new Event(EVENT)); }
+    if (h.startsWith("#/")) { window.history.replaceState(null, "", withBase(h.slice(1))); window.dispatchEvent(new Event(EVENT)); }
   };
   legacy();
   window.addEventListener("hashchange", legacy);

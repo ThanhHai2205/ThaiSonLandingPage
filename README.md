@@ -8,6 +8,9 @@ npm install
 npm run dev      # chạy thử tại http://localhost:5173
 npm run build    # xuất bản vào thư mục dist/, kèm HTML dựng sẵn cho từng trang (SEO)
 npm run build:spa # chỉ build phần trình duyệt, không dựng sẵn HTML (nhanh hơn)
+# Đặt trang ở thư mục con (GitHub Pages) thì thêm BASE_PATH và SITE_URL, vd. trên PowerShell:
+#   $env:BASE_PATH="ThaiSonLandingPage"; $env:SITE_URL="https://tên.github.io"; npm run build
+# (workflow deploy.yml đã tự đặt hai biến này)
 npm run img -- <ảnh hoặc thư mục> [thư mục đích] [--width=1920] [--crop=324x160]   # đổi ảnh sang WebP
 ```
 

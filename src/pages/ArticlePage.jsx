@@ -3,6 +3,7 @@ import TS, { findPost } from "../content/site.js";
 import { reloadOnce } from "../lib/chunk.js";
 import { navigate } from "../lib/router.js";
 import { preloadedArticle } from "../lib/preload.js";
+import { rebase } from "../lib/base.js";
 import { fetchArticle, imgUrl } from "../lib/live.js";
 import { Post, Posts, SeeAll, allUrl, link, sectionPosts } from "../components/ui.jsx";
 import logoGroup from "../assets/images/brand/logo-thai-son-group.webp";
@@ -63,7 +64,7 @@ export default function ArticlePage({ slug, page = false }) {
     }
     const load = loaders[`../content/articles/${slug}.json`];
     if (!load) { setMissing(true); return; }
-    load().catch(reloadOnce).then((m) => alive && setA(m.default || m)).catch(() => alive && setMissing(true));
+    load().catch(reloadOnce).then((m) => alive && setA(rebase(m.default || m))).catch(() => alive && setMissing(true));
     return () => { alive = false; };
   }, [slug, page]);
 

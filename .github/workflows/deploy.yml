@@ -26,6 +26,9 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
+          # Trang nằm ở https://<tên>.github.io/<tên-repo>/ nên cần BASE_PATH. Dùng tên miền riêng: đặt biến BASE_PATH=/ và SITE_URL=https://tên-miền
+          BASE_PATH: ${{ vars.BASE_PATH || format('/{0}/', github.event.repository.name) }}
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io', github.repository_owner) }}
           VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
           VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY }}
       - uses: actions/upload-pages-artifact@v3

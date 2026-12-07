@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { withBase } from "../../lib/base.js";
 import { supabase } from "../../lib/supabase.js";
 import Categories from "./Categories.jsx";
 import Posts from "./Posts.jsx";
@@ -60,9 +61,9 @@ export default function AdminPage({ route }) {
       <header className="adm-top">
         <strong>Quản trị Thái Sơn</strong>
         <nav>
-          <a href="/admin/bai-viet" className={tab === "bai-viet" ? "on" : undefined}>Bài viết</a>
-          <a href="/admin/danh-muc" className={tab === "danh-muc" ? "on" : undefined}>Danh mục</a>
-          <a href="/">Xem trang web</a>
+          <a href={withBase("/admin/bai-viet")} className={tab === "bai-viet" ? "on" : undefined}>Bài viết</a>
+          <a href={withBase("/admin/danh-muc")} className={tab === "danh-muc" ? "on" : undefined}>Danh mục</a>
+          <a href={withBase("/")}>Xem trang web</a>
         </nav>
         <span className="adm-user">{session.user.email}</span>
         <button type="button" className="adm-btn" onClick={() => supabase.auth.signOut()}>Đăng xuất</button>

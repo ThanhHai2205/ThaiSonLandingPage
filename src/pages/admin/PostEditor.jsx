@@ -1,4 +1,5 @@
 import { Fragment, useEffect, useRef, useState } from "react";
+import { withBase } from "../../lib/base.js";
 import { supabase } from "../../lib/supabase.js";
 import { navigate } from "../../lib/router.js";
 import { imgUrl, refreshContent } from "../../lib/live.js";
@@ -87,7 +88,7 @@ export default function PostEditor({ id }) {
     })();
   }, [id, isNew]);
 
-  if (err && !f) return <p className="adm-err" role="alert">{err} <a href="/admin/bai-viet">Về danh sách</a></p>;
+  if (err && !f) return <p className="adm-err" role="alert">{err} <a href={withBase("/admin/bai-viet")}>Về danh sách</a></p>;
   if (!f || !cats) return <div className="loading" />;
 
   const set = (k, v) => setF((x) => ({ ...x, [k]: v, ...(k === "title" && slugAuto ? { slug: slugify(v) } : {}) }));
@@ -157,7 +158,7 @@ export default function PostEditor({ id }) {
     <div className="adm-editor">
       <div className="adm-bar">
         <h1>{isNew ? "Thêm bài viết" : "Sửa bài viết"}</h1>
-        <a href="/admin/bai-viet" onClick={(e) => { e.preventDefault(); cancel(); }}>← Về danh sách</a>
+        <a href={withBase("/admin/bai-viet")} onClick={(e) => { e.preventDefault(); cancel(); }}>← Về danh sách</a>
       </div>
 
       <section className="adm-card adm-form">

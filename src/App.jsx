@@ -28,6 +28,16 @@ export default function App({ Article = LazyArticle }) {
     window.scrollTo({ top: 0, behavior: "instant" });
   }, [route.name, route.slug, route.section, route.group]);
 
+  /* Trang quản trị không đưa vào công cụ tìm kiếm (robots.txt cũng đã chặn) */
+  useEffect(() => {
+    if (route.name !== "admin") return;
+    const m = document.createElement("meta");
+    m.name = "robots";
+    m.content = "noindex";
+    document.head.append(m);
+    return () => m.remove();
+  }, [route.name]);
+
   if (route.name === "admin") {
     return <Suspense fallback={<div className="loading" />}><Admin route={route} /></Suspense>;
   }

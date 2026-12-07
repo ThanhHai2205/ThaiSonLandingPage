@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { withBase } from "../lib/base.js";
 import TS from "../content/site.js";
 import { ALL, Chev, UPLOADS, allUrl, ext } from "./ui.jsx";
 import logoMonNgon from "../assets/images/brand/logo-mon-ngon-que-viet.webp";
@@ -84,7 +85,7 @@ export default function CatSide({ sid, slug, tree = true }) {
   return (
     <aside className="cat-side">
       <div className="cs-brand">
-        <a className="cs-logo" href="/chuyen-muc/mon-ngon-que-viet"><img src={logoMonNgon} alt="Món ngon quê Việt" width="640" height="640" /></a>
+        <a className="cs-logo" href={withBase("/chuyen-muc/mon-ngon-que-viet")}><img src={logoMonNgon} alt="Món ngon quê Việt" width="640" height="640" /></a>
         <a className="cs-slogan" href={TS.shop} {...ext}><img src={slogan} alt="Uống một bữa ăn ngon lành" width="640" height="609" /></a>
       </div>
       <div className="cs-stick">

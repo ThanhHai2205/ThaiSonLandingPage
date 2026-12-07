@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from "react";
 import TS from "../content/site.js";
+import { rebase, withBase } from "./base.js";
 
 /* Nội dung động từ Supabase. Trang công khai chỉ đọc (fetch thuần, không kéo thư viện Supabase
    vào bản của khách). Dữ liệu dựng lại vào TS.sections đúng dạng cũ nên các trang không phải sửa.
@@ -9,7 +10,7 @@ const KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
 export const hasBackend = Boolean(BASE && KEY);
 
 /* Ảnh: "uploads/..." (ảnh có sẵn của trang) và địa chỉ đầy đủ giữ nguyên; đường dẫn khác là ảnh trong kho Supabase */
-export const imgUrl = (p) => (!p ? "" : p.startsWith("uploads/") ? `/${p}` : /^(https?:|data:|blob:|\/)/.test(p) ? p : `${BASE}/storage/v1/object/public/media/${p}`);
+export const imgUrl = (p) => (!p ? "" : p.startsWith("uploads/") ? withBase(`/${p}`) : p.startsWith("/") ? withBase(p) : /^(https?:|data:|blob:)/.test(p) ? p : `${BASE}/storage/v1/object/public/media/${p}`);
 
 async function rest(query, signal) {
   const r = await fetch(`${BASE}/rest/v1/${query}`, { headers: { apikey: KEY }, signal });
@@ -38,14 +39,14 @@ export function applyContent(data) {
   const byCat = new Map();
   for (const p of posts) {
     const list = byCat.get(p.category_id) || [];
-    list.push({ title: p.title, slug: p.slug, url: `/bai/${p.slug}`, img: imgUrl(p.thumb_path), date: p.published_at || "" });
+    list.push({ title: p.title, slug: p.slug, url: withBase(`/bai/${p.slug}`), img: imgUrl(p.thumb_path), date: p.published_at || "" });
     byCat.set(p.category_id, list);
   }
   const order = (a, b) => a.sort_order - b.sort_order;
   const sections = cats.filter((c) => !c.parent_id).sort(order).map((r) => ({
-    id: r.slug, name: r.name, lead: r.description, url: `/chuyen-muc/${r.slug}`,
+    id: r.slug, name: r.name, lead: r.description, url: withBase(`/chuyen-muc/${r.slug}`),
     groups: cats.filter((c) => c.parent_id === r.id).sort(order).map((g) => ({
-      id: g.id, name: g.name, desc: g.description, slug: g.slug, url: `/chuyen-muc/${r.slug}/${g.slug}`,
+      id: g.id, name: g.name, desc: g.description, slug: g.slug, url: withBase(`/chuyen-muc/${r.slug}/${g.slug}`),
       posts: byCat.get(g.id) || [],
     })),
   }));
@@ -103,5 +104,5 @@ if (hasBackend && typeof window !== "undefined") {
 export async function fetchArticle(slug) {
   const rows = await rest(`posts?select=title,cover_path,content&slug=eq.${encodeURIComponent(slug)}&limit=1`);
   const r = rows[0];
-  return r ? { title: r.title, cover: imgUrl(r.cover_path), blocks: r.content } : null;
+  return r ? { title: r.title, cover: imgUrl(r.cover_path), blocks: rebase(r.content, "blocks") } : null;
 }

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import TS from "../content/site.js";
+import { withBase } from "../lib/base.js";
 
 export { UPLOADS } from "../content/site.js";
 export const ext = { target: "_blank", rel: "noopener noreferrer" };
@@ -130,7 +131,7 @@ export function useTitle(name) {
 
 /* Đường dẫn trang "Xem tất cả": theo mục, hoặc "moi-nhat" = mọi bài */
 export const ALL = "tat-ca";
-export const allUrl = (sid) => `/chuyen-muc/${sid}/${ALL}`;
+export const allUrl = (sid) => withBase(`/chuyen-muc/${sid}/${ALL}`);
 
 /* true khi màn hình khớp media query (vd. điện thoại), tự cập nhật khi xoay / đổi cỡ */
 export function useMedia(query) {

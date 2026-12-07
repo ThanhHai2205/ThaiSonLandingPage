@@ -11,10 +11,14 @@ const ignoredWatch = (file) => {
     || (rel.length === 1 && /\.(jpe?g|png|webp|gif|tiff?)$/i.test(rel[0]));
 };
 
+/* Địa chỉ gốc của trang. Mặc định "/" (tên miền riêng, Vercel). Đặt BASE_PATH=/ThaiSonLandingPage/ khi chạy ở thư mục con (GitHub Pages) */
+const seg = (process.env.BASE_PATH || "").split("/").filter(Boolean).join("/");
+const base = seg ? `/${seg}/` : "/";
+
 export default defineConfig(({ isSsrBuild }) => ({
   plugins: [react()],
-  /* Gốc "/": trang con như /bai/<slug> vẫn tìm đúng file js, css, ảnh */
-  base: "/",
+  /* Địa chỉ tuyệt đối (có / ở đầu): trang con như /bai/<slug> vẫn tìm đúng file js, css, ảnh */
+  base,
   server: { watch: { ignored: ignoredWatch } },
   build: {
     /* Ảnh nhỏ (logo, chữ mục lục) vẫn để file riêng cho trình duyệt lưu đệm */
