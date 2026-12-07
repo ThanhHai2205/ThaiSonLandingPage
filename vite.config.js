@@ -1,5 +1,5 @@
 import path from "node:path";
-import { defineConfig } from "vite";
+import { defineConfig, loadEnv } from "vite";
 import react from "@vitejs/plugin-react";
 
 const root = path.resolve(".");
@@ -11,14 +11,17 @@ const ignoredWatch = (file) => {
     || (rel.length === 1 && /\.(jpe?g|png|webp|gif|tiff?)$/i.test(rel[0]));
 };
 
-/* Địa chỉ gốc của trang. Mặc định "/" (tên miền riêng, Vercel). Đặt BASE_PATH=/ThaiSonLandingPage/ khi chạy ở thư mục con (GitHub Pages) */
-const seg = (process.env.BASE_PATH || "").split("/").filter(Boolean).join("/");
-const base = seg ? `/${seg}/` : "/";
+/* Địa chỉ gốc của trang, đọc từ biến BASE_PATH (.env.local, .env.production hoặc biến môi trường của nơi deploy).
+   Để trống = "/" (tên miền riêng như thaison.vn, Vercel). Thư mục con (GitHub Pages): BASE_PATH=/ten-repo/ */
+const baseFrom = (mode) => {
+  const seg = (loadEnv(mode, process.cwd(), "").BASE_PATH || "").split("/").filter(Boolean).join("/");
+  return seg ? `/${seg}/` : "/";
+};
 
-export default defineConfig(({ isSsrBuild }) => ({
+export default defineConfig(({ mode, isSsrBuild }) => ({
   plugins: [react()],
   /* Địa chỉ tuyệt đối (có / ở đầu): trang con như /bai/<slug> vẫn tìm đúng file js, css, ảnh */
-  base,
+  base: baseFrom(mode),
   server: { watch: { ignored: ignoredWatch } },
   build: {
     /* Ảnh nhỏ (logo, chữ mục lục) vẫn để file riêng cho trình duyệt lưu đệm */
