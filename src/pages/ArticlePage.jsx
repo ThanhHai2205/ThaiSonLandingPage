@@ -2,6 +2,7 @@ import { Fragment, useEffect, useState } from "react";
 import TS, { findPost } from "../content/site.js";
 import { reloadOnce } from "../lib/chunk.js";
 import { navigate } from "../lib/router.js";
+import { preloadedArticle } from "../lib/preload.js";
 import { fetchArticle, imgUrl } from "../lib/live.js";
 import { Post, Posts, SeeAll, allUrl, link, sectionPosts } from "../components/ui.jsx";
 import logoGroup from "../assets/images/brand/logo-thai-son-group.webp";
@@ -44,13 +45,16 @@ function Block({ b, figures = [] }) {
 }
 
 export default function ArticlePage({ slug, page = false }) {
-  const [a, setA] = useState(null);
+  /* Bài đã nhúng sẵn trong HTML dựng lúc build thì dùng luôn, không tải lại (khớp HTML để hydrate) */
+  const [st, setSt] = useState(() => { const p = preloadedArticle(slug); return p ? { slug, a: p } : { slug: null, a: null }; });
+  const a = st.slug === slug ? st.a : null;
+  const setA = (x) => setSt({ slug, a: x });
   const [missing, setMissing] = useState(false);
   const ctx = findPost(slug);
 
   useEffect(() => {
+    if (st.slug === slug) return;
     let alive = true;
-    setA(null);
     setMissing(false);
     /* Bài viết lấy từ Supabase; trang tĩnh (Chính sách) và chế độ dự phòng lấy từ file JSON */
     if (TS.source === "db" && !page) {

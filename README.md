@@ -6,7 +6,8 @@ Mọi nội dung và hình ảnh đều nằm trong dự án; trang không tải
 ```bash
 npm install
 npm run dev      # chạy thử tại http://localhost:5173
-npm run build    # xuất bản vào thư mục dist/
+npm run build    # xuất bản vào thư mục dist/, kèm HTML dựng sẵn cho từng trang (SEO)
+npm run build:spa # chỉ build phần trình duyệt, không dựng sẵn HTML (nhanh hơn)
 npm run img -- <ảnh hoặc thư mục> [thư mục đích] [--width=1920] [--crop=324x160]   # đổi ảnh sang WebP
 ```
 
@@ -39,6 +40,7 @@ public/
   uploads/YYYY/MM/*.webp  ảnh bài viết, ảnh thu nhỏ, banner (giữ cấu trúc thư mục của WordPress cũ)
 src/
   main.jsx, App.jsx      khởi động và định tuyến trang
+  entry-server.jsx       dựng HTML từng trang lúc build (scripts/prerender.mjs gọi file này)
   lib/                   router.js (định tuyến theo địa chỉ thật: /bai/..., /chuyen-muc/...), chunk.js (tự tải lại khi có bản mới), supabase.js (kết nối backend)
   content/
     site.js              chuyên mục, danh mục con, danh sách bài, liên hệ, mạng xã hội

@@ -134,8 +134,8 @@ export const allUrl = (sid) => `/chuyen-muc/${sid}/${ALL}`;
 
 /* true khi màn hình khớp media query (vd. điện thoại), tự cập nhật khi xoay / đổi cỡ */
 export function useMedia(query) {
-  const get = () => typeof window !== "undefined" && window.matchMedia(query).matches;
-  const [on, setOn] = useState(get);
+  /* Lần vẽ đầu luôn false (khớp HTML dựng sẵn); useEffect bên dưới cập nhật ngay sau đó */
+  const [on, setOn] = useState(false);
   useEffect(() => {
     const m = window.matchMedia(query);
     const h = () => setOn(m.matches);

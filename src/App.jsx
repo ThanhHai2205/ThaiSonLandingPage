@@ -1,4 +1,4 @@
-import { Suspense, lazy, useLayoutEffect } from "react";
+import { Suspense, lazy, useEffect, useLayoutEffect } from "react";
 import { Footer, Header, Up } from "./components/Layout.jsx";
 import Home from "./pages/Home.jsx";
 import ShopBadge from "./components/ShopBadge.jsx";
@@ -11,16 +11,20 @@ import { useContentVersion } from "./lib/live.js";
 import { useReveal } from "./lib/reveal.js";
 
 /* Trang bài viết tải riêng khi cần (kèm nội dung bài) */
-const Article = lazy(loadChunk(() => import("./pages/ArticlePage.jsx")));
+const LazyArticle = lazy(loadChunk(() => import("./pages/ArticlePage.jsx")));
 /* Trang quản trị tải riêng (kèm thư viện Supabase), khách không phải tải */
 const Admin = lazy(loadChunk(() => import("./pages/admin/AdminPage.jsx")));
 
-export default function App() {
+/* Máy build không có window, useLayoutEffect chỉ gây cảnh báo ở đó */
+const useIsoLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
+
+/* Article: lúc dựng HTML (entry-server) truyền trang bài vào thẳng, vì renderToString không chờ được trang tải sau */
+export default function App({ Article = LazyArticle }) {
   const route = useRoute();
   useContentVersion(); // nội dung từ Supabase vừa cập nhật thì vẽ lại
   useReveal();
 
-  useLayoutEffect(() => {
+  useIsoLayoutEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
   }, [route.name, route.slug, route.section, route.group]);
 

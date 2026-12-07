@@ -2,7 +2,11 @@ import { useEffect, useState } from "react";
 
 /* Định tuyến bằng History API: địa chỉ thật (/bai/<slug>, /chuyen-muc/loi-song ...) để công cụ tìm kiếm
    lập chỉ mục từng trang. Máy chủ phải trả index.html cho mọi đường dẫn (vercel.json, vite dev đã có sẵn). */
-export function parsePath(path = window.location.pathname) {
+/* Lúc dựng HTML trên máy build không có window: entry-server báo đường dẫn đang dựng */
+let serverPath = "/";
+export const setServerPath = (p) => { serverPath = p; };
+
+export function parsePath(path = typeof window === "undefined" ? serverPath : window.location.pathname) {
   const parts = path.split("/").filter(Boolean).map((s) => { try { return decodeURIComponent(s); } catch { return s; } });
   if (parts[0] === "bai" && parts[1]) return { name: "article", slug: parts[1] };
   if (parts[0] === "chuyen-muc" && parts[1]) return { name: "category", section: parts[1], group: parts[2] || null };

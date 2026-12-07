@@ -31,7 +31,10 @@ export const fetchData = async (signal) => {
 };
 
 /* Dựng lại TS.sections (cùng mảng, cùng dạng với site.js) */
-function apply({ cats, posts }) {
+let current = null; // dữ liệu đang hiển thị, để biết khi nào có thay đổi
+export function applyContent(data) {
+  current = data;
+  const { cats, posts } = data;
   const byCat = new Map();
   for (const p of posts) {
     const list = byCat.get(p.category_id) || [];
@@ -58,14 +61,14 @@ const writeCache = (d) => { try { localStorage.setItem(CACHE, JSON.stringify(d))
 let version = 0;
 const subs = new Set();
 const bump = () => { version++; subs.forEach((f) => f()); };
-export const useContentVersion = () => useSyncExternalStore((f) => { subs.add(f); return () => subs.delete(f); }, () => version);
+export const useContentVersion = () => useSyncExternalStore((f) => { subs.add(f); return () => subs.delete(f); }, () => version, () => 0);
 
 /* Tải lại từ database (sau khi admin sửa, hoặc cập nhật ngầm); chỉ vẽ lại khi dữ liệu có đổi */
 export async function refreshContent() {
   if (!hasBackend) return;
   try {
     const data = await fetchData();
-    if (JSON.stringify(data) !== JSON.stringify(readCache())) { writeCache(data); apply(data); bump(); }
+    if (JSON.stringify(data) !== JSON.stringify(current ?? readCache())) { writeCache(data); applyContent(data); bump(); }
   } catch { /* giữ dữ liệu đang có */ }
 }
 
@@ -73,10 +76,10 @@ export async function refreshContent() {
 export async function initContent() {
   if (!hasBackend) return;
   const cached = readCache();
-  if (cached) { apply(cached); refreshContent(); return; }
+  if (cached) { applyContent(cached); refreshContent(); return; }
   const ctl = new AbortController();
   const timer = setTimeout(() => ctl.abort(), 2500);
-  try { const data = await fetchData(ctl.signal); writeCache(data); apply(data); } catch { /* dùng dữ liệu tĩnh */ }
+  try { const data = await fetchData(ctl.signal); writeCache(data); applyContent(data); } catch { /* dùng dữ liệu tĩnh */ }
   clearTimeout(timer);
 }
 
@@ -86,7 +89,7 @@ export async function initContent() {
 if (hasBackend && typeof window !== "undefined") {
   window.addEventListener("storage", (e) => {
     if (e.key !== CACHE || !e.newValue) return;
-    try { apply(JSON.parse(e.newValue)); bump(); } catch { /* bỏ qua dữ liệu hỏng */ }
+    try { applyContent(JSON.parse(e.newValue)); bump(); } catch { /* bỏ qua dữ liệu hỏng */ }
   });
   let last = Date.now();
   document.addEventListener("visibilitychange", () => {

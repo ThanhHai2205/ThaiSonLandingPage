@@ -11,7 +11,7 @@ const ignoredWatch = (file) => {
     || (rel.length === 1 && /\.(jpe?g|png|webp|gif|tiff?)$/i.test(rel[0]));
 };
 
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   plugins: [react()],
   /* Gốc "/": trang con như /bai/<slug> vẫn tìm đúng file js, css, ảnh */
   base: "/",
@@ -22,8 +22,8 @@ export default defineConfig({
     rollupOptions: {
       output: {
         /* React tách riêng: đổi nội dung trang không làm tải lại thư viện */
-        manualChunks: { react: ["react", "react-dom"] },
+        manualChunks: isSsrBuild ? undefined : { react: ["react", "react-dom"] },
       },
     },
   },
-});
+}));
