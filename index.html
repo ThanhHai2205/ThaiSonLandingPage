@@ -9,7 +9,9 @@
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700%7CRoboto:400,500,600,700&display=swap" rel="stylesheet" />
+    <!-- Font nạp không chặn việc hiện trang (media="print" rồi đổi về "all" khi tải xong); display=swap: chữ hiện ngay bằng font hệ thống -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700%7CRoboto:400,500,600,700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700%7CRoboto:400,500,600,700&display=swap" rel="stylesheet" /></noscript>
   </head>
   <body>
     <div id="root"></div>

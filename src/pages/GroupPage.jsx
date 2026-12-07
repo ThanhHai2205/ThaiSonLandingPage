@@ -12,7 +12,7 @@ export default function GroupPage({ sid, slug }) {
   const g = s?.groups.find((x) => x.slug === slug);
   const all = slug === ALL && (s || sid === "moi-nhat");
   const heading = g ? g.name : all ? (s ? s.name : "Bài viết mới nhất") : null;
-  useTitle(heading);
+  useTitle(all ? (s ? `${s.name} – Tất cả bài viết` : "Tất cả bài viết mới nhất") : heading);
   if (!g && !all) return null;
   const posts = g ? groupPosts(g) : s ? sectionPosts(s) : allPosts();
   return <List key={`${sid}/${slug}`} sid={sid} slug={slug} posts={posts} heading={heading} badge={g?.name} />;
@@ -27,7 +27,7 @@ function List({ sid, slug, posts, heading, badge }) {
     <W className="cat">
       {phone && <CatTree sid={sid} slug={slug} collapsible />}
       <div>
-        <BlockTitle>{heading} ({posts.length} bài)</BlockTitle>
+        <BlockTitle h1>{heading} ({posts.length} bài)</BlockTitle>
         <div className="grid">
           {shown.map((p) => <Post key={p.slug} p={p} badge={badge || findPost(p.slug).group.name} />)}
         </div>

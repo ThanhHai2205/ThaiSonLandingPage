@@ -49,6 +49,7 @@ export default function Home() {
   const [ls, mn, tn] = TS.sections;
   return (
     <W className="home">
+      <h1 className="sr-only">Thái Sơn Foods – Món ngon quê Việt</h1>
       <Slider slides={HERO} w={1100} h={440} className="boxed" />
 
       <div className="split h-latest">

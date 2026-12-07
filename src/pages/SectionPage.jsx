@@ -211,5 +211,5 @@ export default function SectionPage({ id }) {
   const s = section(id);
   useTitle(s?.name);
   const P = SECTIONS[id];
-  return P ? <div className={`sec sec-${id}`}>{<P />}</div> : null;
+  return P ? <div className={`sec sec-${id}`}><h1 className="sr-only">{s.name}</h1><P /></div> : null;
 }

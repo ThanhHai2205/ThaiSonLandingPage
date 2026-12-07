@@ -24,14 +24,16 @@ function Rich({ segs = [] }) {
 }
 
 const Cap = ({ c }) => (c?.length ? <figcaption><Rich segs={c} /></figcaption> : null);
-const Im = ({ im }) => <img src={imgUrl(im.src)} alt={im.alt || ""} width={im.w} height={im.h} loading="lazy" decoding="async" />;
+const Im = ({ im, alt }) => <img src={imgUrl(im.src)} alt={im.alt || alt || ""} width={im.w} height={im.h} loading="lazy" decoding="async" />;
 
-function Block({ b, figures = [] }) {
+/* alt: tên bài, dùng khi ảnh trong bài không có mô tả riêng */
+const plain = (segs) => (segs || []).map((s) => s.t).join("").replace(/\s+/g, " ").trim();
+function Block({ b, figures = [], alt }) {
   switch (b.type) {
     case "p": return <p><Rich segs={b.text} /></p>;
     case "h": { const H = `h${Math.min(Math.max(b.level, 2), 5)}`; return <H><Rich segs={b.text} /></H>; }
-    case "img": return <figure className={`img${figures.includes(b.src) ? " wp-figure" : ""}`}><Im im={b} /><Cap c={b.caption} /></figure>;
-    case "gallery": return <figure><div className="gal">{b.images.map((im) => <Im key={im.src} im={im} />)}</div><Cap c={b.caption} /></figure>;
+    case "img": return <figure className={`img${figures.includes(b.src) ? " wp-figure" : ""}`}><Im im={b} alt={plain(b.caption) || alt} /><Cap c={b.caption} /></figure>;
+    case "gallery": return <figure><div className="gal">{b.images.map((im) => <Im key={im.src} im={im} alt={alt} />)}</div><Cap c={b.caption} /></figure>;
     case "list": { const L = b.ordered ? "ol" : "ul"; return <L>{b.items.map((it, i) => <li key={i}><Rich segs={it} /></li>)}</L>; }
     case "quote": return <blockquote><Rich segs={b.text} /></blockquote>;
     case "hr": return <hr />;
@@ -106,10 +108,10 @@ export default function ArticlePage({ slug, page = false }) {
     <>
       <div className="art" key={slug}>
         <div className="art-main">
-          <img className="art-cover" src={cover} alt={post.title} decoding="async" />
+          <img className="art-cover" src={cover} alt={post.title} decoding="async" fetchpriority="high" />
           <h1>{post.title}</h1>
           <div className="art-cat">Chuyên mục{(layout?.categories || [{ title: g.name, url: g.url }]).map(c => <a key={c.url} href={c.url}>{c.title}</a>)}</div>
-          <div className="body">{a.blocks.map((b, i) => <Block key={i} b={b} figures={layout?.figures} />)}</div>
+          <div className="body">{a.blocks.map((b, i) => <Block key={i} b={b} figures={layout?.figures} alt={post.title} />)}</div>
           <div className="sep" />
           <div className="prevnext">
             <div>{prev && <><span>Bài trước</span><a href={prev.url}>{prev.title}</a></>}</div>

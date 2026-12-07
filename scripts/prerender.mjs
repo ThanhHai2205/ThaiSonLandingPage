@@ -70,6 +70,12 @@ function headTags(url, r) {
   return lines.join("\n");
 }
 
+/* Ảnh đầu trang (slider) là nền CSS nên trình duyệt chỉ biết tới khi dựng xong giao diện: báo trước để tải sớm hơn (LCP) */
+function preloadHero(html) {
+  const m = html.match(/class="slide on" style="background-image:url\(&quot;([^&]+)&quot;\)/);
+  return m ? `    <link rel="preload" as="image" href="${attr(m[1])}" fetchpriority="high" />\n` : "";
+}
+
 /* Dữ liệu có cấu trúc (JSON-LD): thương hiệu, bài viết, đường dẫn chuyên mục */
 function jsonLd(url, r) {
   if (!SITE) return "";
@@ -101,7 +107,7 @@ async function build(url) {
     .replace(/<title>[^<]*<\/title>/, () => `<title>${esc(r.title)}</title>`)
     .replace(/<meta name="description" content="[^"]*" \/>/, () => `<meta name="description" content="${esc(r.description)}" />\n${headTags(url, r)}`)
     .replace('<div id="root"></div>', () => `<div id="root" data-ssr="${esc(withBase(url))}">${r.html}</div>`)
-    .replace("</head>", () => `${jsonLd(url, r)}    <script>window.__PRELOAD__=${jsonForScript(r.preload)}</script>\n  </head>`);
+    .replace("</head>", () => `${preloadHero(r.html)}${jsonLd(url, r)}    <script>window.__PRELOAD__=${jsonForScript(r.preload)}</script>\n  </head>`);
   const file = fileFor(url);
   await fs.mkdir(path.dirname(file), { recursive: true });
   await fs.writeFile(file, html);

@@ -83,10 +83,10 @@ export async function renderPage(url, data) {
   } else if (route.name === "category") {
     const s = section(route.section);
     if (!s && route.section !== "moi-nhat") return null;
-    if (!route.group) { title = s.name; if (s.lead) description = cut(s.lead); meta.crumbs = [HOME, { name: s.name, path: url }]; }
+    if (!route.group) { title = s.name; description = s.lead ? cut(s.lead) : `${s.name} – tuyển chọn bài viết về ${s.groups.map((g) => g.name).join(", ")} từ Thái Sơn Foods.`; meta.crumbs = [HOME, { name: s.name, path: url }]; }
     else if (route.group === ALL) {
       /* Danh sách "Xem tất cả" trùng nội dung với trang chuyên mục: không đưa vào kết quả tìm kiếm, nhưng vẫn cho bot đi theo link */
-      title = s ? s.name : "Bài viết mới nhất";
+      title = s ? `${s.name} – Tất cả bài viết` : "Tất cả bài viết mới nhất";
       meta.noindex = true;
     } else {
       const g = s.groups.find((x) => x.slug === route.group);

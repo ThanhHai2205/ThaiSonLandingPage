@@ -27,8 +27,9 @@ export const Chev = ({ dir = "r" }) => (
 
 /* ---------- Khối ---------- */
 /* solo: tiêu đề đứng riêng (cách khối sau 48px); không solo: nằm trong khối bài (26px) */
-export function BlockTitle({ children, solo, href }) {
-  return <h4 className={solo ? "bt solo" : "bt"}>{href ? <a href={href}>{children}</a> : <span>{children}</span>}</h4>;
+export function BlockTitle({ children, solo, href, h1 }) {
+  const H = h1 ? "h1" : "h4"; // h1: tiêu đề chính của trang (mỗi trang đúng một h1)
+  return <H className={solo ? "bt solo" : "bt"}>{href ? <a href={href}>{children}</a> : <span>{children}</span>}</H>;
 }
 
 /* Ảnh hiển thị bằng nền (giống ảnh trong các khối của trang gốc) */
@@ -45,7 +46,7 @@ export function Post({ p, center, badge, last }) {
   return (
     <div className={`mod${center ? " c" : ""}${last ? " last" : ""}`}>
       <a className="th" href={p.url} title={p.title}>
-        <img src={p.thumbnail || p.img} alt={p.title} loading="lazy" decoding="async" />
+        <img src={p.thumbnail || p.img} alt={p.title} width="324" height="160" loading="lazy" decoding="async" />
         {badge && <span className="badge">{badge}</span>}
       </a>
       <h3><a href={p.url} title={p.title}>{p.title}</a></h3>
